@@ -11,3 +11,8 @@ Every minute must follow the same scheme.
 Orario: 9:30 - 11.30[[BR]]
 '''Oggetto: introdurre le principali questioni riguardo il progetto Computing Server.'''[[BR]]
 Presenti: Oreste, Matteo, Marco, Giorgio. [wiki:minute110202 >] [[BR]]
+
+== [wiki:minute110203 "Date: 03 Feb 2011"] ==
+Orario: 10:15 - 12.30[[BR]]
+'''Oggetto: impostazione del progetto Computing Server.'''[[BR]]
+Presenti: Oreste, Marco, Giorgio, Matteo (parzialmente). [wiki:minute110203 >] [[BR]]
