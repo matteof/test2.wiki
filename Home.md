@@ -7,3 +7,6 @@ Any unauthorized use of the contents of this site is prohibited.''[[BR]][[BR]]
 [[TOC(heading="Table of Contents")]]
 
 Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
+
+[wiki:MinutesOfMeetings "> Minutes of Meetings"]
+
