@@ -30,7 +30,7 @@ Presenti: Oreste, Matteo, Marco, Giorgio. [wiki:minute110207 >]
 
 == [wiki:minute110208 "Data: 08 Feb 2011"] ==
 Orario: 09:45-13:00, 15:15-15:45 [[BR]]
-'''Oggetto: Impostazione libreria !RasterLib e !GeoRasterLib (Accesso ai dati).'''[[BR]]
+'''Oggetto: Design di base della libreria !RasterLib e !GeoRasterLib (Accesso ai dati).'''[[BR]]
 Presenti: Oreste, Marco, Giorgio. [wiki:minute110208 >] 
 [[BR]]
 [[BR]]
