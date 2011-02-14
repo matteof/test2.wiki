@@ -12,4 +12,6 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 [http://www.geoflyer.it/marco/html/class_c_pix_image.html "CPixImage class documentation"]
 
+[wiki:IppDocumentation "> Ipp documentation"]
+
 
