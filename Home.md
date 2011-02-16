@@ -10,7 +10,7 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 [wiki:MinutesOfMeetings "> Minutes of Meetings"]
 
-[http://www.geoflyer.it/marco/html/class_c_pix_image.html "CPixImage class documentation"]
+[wiki:PixImage "> CPixImage class documentation"]
 
 [wiki:IppDocumentation "> Ipp documentation"]
 
