@@ -18,7 +18,11 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 * MxTilecallback Flowchart with mutex/locks shown in evidence: [raw-attachment:tilecallback_very_exploded.edg MxTileCallBack]
 
-* IplTileMgr/IplTileInfo/CTileBuffer  relactions described by class diagram: [raw-attachment:tilebuffer.edg diagrams]
+* IplTileMgr/IplTileInfo/TileBuffer  relactions described by class diagram: [raw-attachment:tilebuffer.edg diagrams]
+
+* CheckFreeMemoryflowchart: [raw-attachment:checkfreememory.edg CheckFreeMemory()]
+
+* IplTileMgr::MxGetBuffer() flowchart: [raw-attachment:getbuffer.edg MxGetBuffer()]
 
 == Study for new RasterIO ==
 
