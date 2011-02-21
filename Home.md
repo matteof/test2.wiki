@@ -20,9 +20,16 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 * IplTileMgr/IplTileInfo/TileBuffer  relactions described by class diagram: [raw-attachment:tilebuffer.edg diagrams]
 
-* CheckFreeMemoryflowchart: [raw-attachment:checkfreememory.edg CheckFreeMemory()]
+=== IplTileMgr ===
 
-* IplTileMgr::MxGetBuffer() flowchart: [raw-attachment:getbuffer.edg MxGetBuffer()]
+* IplTileMgr::CheckFreeMemory() flowchart: [raw-attachment:checkfreememory.edg CheckFreeMemory()]
+
+* IplTileMgr::MxGetBuffer() flowchart: [raw-attachment:mxgetbuffer.edg MxGetBuffer()]
+
+=== IplTileInfo ===
+
+* IplTileMgr::LoadTile() flowchart: [raw-attachment:gettilebuffer.edg gettilebuffer()]
+
 
 == Study for new RasterIO ==
 
