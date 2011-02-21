@@ -28,9 +28,9 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 * IplTileMgr::LoadTile() flowchart: [raw-attachment:gettilebuffer.edg gettilebuffer()]
 
-* MxTilecallback Flowchart with mutex/locks shown in evidence: [raw-attachment:tilecallback_very_exploded.edg MxTileCallBack]
+* MxTilecallback Flowchart with mutex/locks shown in evidence: [raw-attachment:tilecallback_very_exploded.edg MxTileCallBack()]
 
-* IplTileMgr::savetilebuffer() flowchart: [raw-attachment:savetilebuffer.edg savetilebuffer()]
+* IplTileMgr::SaveTileBuffer() flowchart: [raw-attachment:savetilebuffer.edg savetilebuffer()]
 
 
 == Study for new RasterIO ==
