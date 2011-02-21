@@ -16,7 +16,7 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 == Old Geowerks diagrams ==
 
-* IplTileMgr/IplTileInfo/TileBuffer  relactions described by class diagram: [raw-attachment:tilebuffer.edg diagrams]
+* IplTileMgr , IplTileInfo , TileBuffer  relactions described by class diagram: [raw-attachment:tilebuffer.edg diagrams]
 
 === IplTileMgr ===
 
