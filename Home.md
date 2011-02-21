@@ -16,26 +16,15 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 == Old Geowerks diagrams ==
 
-* MxTilecallback Flowchart with mutex/locks shown in evidence:
+* MxTilecallback Flowchart with mutex/locks shown in evidence: [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/tilecallback_very_exploded.edg MxTileCallBack]
 
-[http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/tilecallback_very_exploded.edg MxTileCallBack]
-
-
-[http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/tilecallback_very_exploded.edg MxTileCallBack]
 
 == Study for new RasterIO ==
 
-* Proposed Flowchart for new MxTilecallback:
+* Proposed Flowchart for new MxTilecallback: [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/newtilecallback_very_exploded.edg Proposed MxTileCallBack]
 
-[http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/newtilecallback_very_exploded.edg Proposed MxTileCallBack]
+* DataAccess.edg : [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/DataAccess.edg DataAccess]
 
-* DataAccess.edg  
+* Driver manager class diagram: [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/drivermanager.edg drivermanager]
 
-[http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/DataAccess.edg DataAccess]
-
-* Driver manager class diagram:
-[http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/drivermanager.edg drivermanager]
-
-* RasterLib::Open flowchart
-
-[http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/rasterlib_open.edg RasterLib::Open]
+* RasterLib::Open flowchart: [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/rasterlib_open.edg RasterLib::Open]
