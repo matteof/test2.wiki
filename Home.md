@@ -16,12 +16,12 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 == Old Geowerks diagrams ==
 
-* MxTilecallback Flowchart with mutex/locks shown in evidence: [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/tilecallback_very_exploded.edg MxTileCallBack]
+* MxTilecallback Flowchart with mutex/locks shown in evidence: [raw-attachment:tilecallback_very_exploded.edg MxTileCallBack]
 
 
 == Study for new RasterIO ==
 
-* Proposed Flowchart for new MxTilecallback: [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/newtilecallback_very_exploded.edg Proposed MxTileCallBack]
+* Proposed Flowchart for new MxTilecallback, capbale of concurrent tile loading: [raw-attachment:newtilecallback_very_exploded.edg Proposed MxTileCallBack]
 
 * DataAccess class diagram: [raw-attachment:DataAccess.edg DataAccess]
 
