@@ -18,6 +18,7 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 * MxTilecallback Flowchart with mutex/locks shown in evidence: [raw-attachment:tilecallback_very_exploded.edg MxTileCallBack]
 
+* IplTileMgr/IplTileInfo/CTileBuffer  relactions described by class diagram: [raw-attachment:tilebuffer.edg diagrams]
 
 == Study for new RasterIO ==
 
