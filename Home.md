@@ -26,11 +26,11 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 === IplTileInfo ===
 
-* IplTileMgr::LoadTile() flowchart: [raw-attachment:gettilebuffer.edg gettilebuffer()]
+* IplTileInfo::LoadTile() flowchart: [raw-attachment:gettilebuffer.edg gettilebuffer()]
 
-* MxTilecallback Flowchart with mutex/locks shown in evidence: [raw-attachment:tilecallback_very_exploded.edg MxTileCallBack()]
+* IplTileInfo::MxTilecallback Flowchart with mutex/locks shown in evidence: [raw-attachment:tilecallback_very_exploded.edg MxTileCallBack()]
 
-* IplTileMgr::SaveTileBuffer() flowchart: [raw-attachment:savetilebuffer.edg savetilebuffer()]
+* IplTileInfo::SaveTileBuffer() flowchart: [raw-attachment:savetilebuffer.edg savetilebuffer()]
 
 
 == Study for new RasterIO ==
