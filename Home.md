@@ -23,7 +23,11 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 * Proposed Flowchart for new MxTilecallback: [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/newtilecallback_very_exploded.edg Proposed MxTileCallBack]
 
-* DataAccess.edg : [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/DataAccess.edg DataAccess]
+* DataAccess.edg : 
+{{{
+#!html
+<a href="http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/DataAccess.edg"> DataAccess </a>
+}}}
 
 * Driver manager class diagram: [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/WikiStart/drivermanager.edg drivermanager]
 
