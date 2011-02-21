@@ -28,14 +28,14 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 * IplTileInfo::LoadTile() flowchart: [raw-attachment:gettilebuffer.edg gettilebuffer()]
 
-* IplTileInfo::MxTilecallback Flowchart with mutex/locks shown in evidence: [raw-attachment:tilecallback_very_exploded.edg MxTileCallBack()]
+* IplTileInfo::MxTilecallback flowchart with mutex/locks shown in evidence: [raw-attachment:tilecallback_very_exploded.edg MxTileCallBack()]
 
 * IplTileInfo::SaveTileBuffer() flowchart: [raw-attachment:savetilebuffer.edg savetilebuffer()]
 
 
 == Study for new RasterIO ==
 
-* Proposed Flowchart for new MxTilecallback, capable of concurrent tile loading: [raw-attachment:new_tilecallback_veryexploded.edg Proposed MxTileCallBack]
+* Proposed flowchart with mutex/locks shown in evidence for new MxTilecallback, capable of concurrent tile loading: [raw-attachment:new_tilecallback_veryexploded.edg Proposed MxTileCallBack]
 
 * DataAccess class diagram: [raw-attachment:DataAccess.edg DataAccess]
 
