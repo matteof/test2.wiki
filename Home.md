@@ -21,7 +21,7 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 == Study for new RasterIO ==
 
-* Proposed Flowchart for new MxTilecallback, capbale of concurrent tile loading: [raw-attachment:newtilecallback_very_exploded.edg Proposed MxTileCallBack]
+* Proposed Flowchart for new MxTilecallback, capable of concurrent tile loading: [raw-attachment:new_tilecallback_veryexploded.edg Proposed MxTileCallBack]
 
 * DataAccess class diagram: [raw-attachment:DataAccess.edg DataAccess]
 
