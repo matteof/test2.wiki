@@ -11,5 +11,3 @@ Any unauthorized use of the contents of this site is prohibited.''[[BR]][[BR]]
 [http://software.intel.com/sites/products/documentation/hpc/composerxe/en-us/ippxe/ipp_manual_lnx/IPPI/ippi_appendices/ippi_appB_Intro.htm#ippi_appB_Intro "Interpolation type"]
 
 
-testline
-
