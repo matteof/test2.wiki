@@ -42,3 +42,5 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 * Driver manager class diagram: [raw-attachment:drivermanager.edg drivermanager]
 
 * RasterLib::Open flowchart: [raw-attachment:rasterlib_open.edg RasterLib::Open]
+
+* Hybrid diagram (flow/class) [raw-attachment:ccprocessing.edg Computing Server Processing/Sdk]
