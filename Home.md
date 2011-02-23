@@ -53,7 +53,6 @@ The purpose is to make a core that could be employed to give a unified basis for
 
 * Gis desktop application (Geowerks-like) client for CsSdk, based on a project-based workspace;
 * WMS/WCS/WFS-like OGC web server, based on a concept of workspace defined at configuration time;
-* WPS OGC web server, based on a concept of workspace mainly with the scope of the WPS request life;
-[[Image(ccprocessing.png)]]
+
 [[Image(gwclient_processing.png)]]
 [[Image(wmslike-processing.png)]]
