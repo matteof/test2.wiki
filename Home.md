@@ -52,7 +52,7 @@ In the following discussion, we will make use of the concept of '''Workspace''',
 The purpose is to make a core that could be employed to give a unified basis for the construction of following applications:
 
 * Gis desktop application (Geowerks-like) client for CsSdk, based on a project-based workspace;
-* WMS/WCS/WFS-like OGC web server, based on a concept of workspace defined at configuration time;
+* WMS/WCS/WFS-like OGC web server, based on a concept of workspace defined at configuration time.
 
 [[Image(gwclient_processing.png)]]
 [[Image(wmslike-processing.png)]]
