@@ -43,4 +43,14 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 * RasterLib::Open flowchart: [raw-attachment:rasterlib_open.edg RasterLib::Open]
 
-* Hybrid diagram (flow/class) [raw-attachment:ccprocessing.edg Computing Server Processing/Sdk]
+* Hybrid diagram (flow/class) [raw-attachment:ccprocessing.edg Computing Server Sdk]
+
+== Study for unified architecture wms-like/ wps-like / desktop-client oriented Computing Server SDK ==
+
+In the following discussion, we will make use of the concept of '''Workspace''', i.e: the context for operations, constituted by a collection of layers, their settings and general metadata.
+
+The purpose is to make a core that could be employed to give a unified basis for the construction of following applications:
+
+* Gis desktop application (Geowerks-like) client for CsSdk, based on a project-based workspace;
+* WMS/WCS/WFS-like OGC web server, based on a concept of workspace defined at configuration time;
+* WPS OGC web server, based on a concept of workspace mainly with the scope of the WPS request life;
