@@ -47,7 +47,7 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 == Study for unified architecture wms-like/ wps-like / desktop-client oriented Computing Server SDK ==
 
-In the following discussion, we will make use of the concept of '''Workspace''', i.e: the context for operations, constituted by a collection of layers, their settings and general metadata.
+In the following discussion, we will make use of the concept of '''LayerList''', i.e: a collection of layers.
 
 The purpose is to make a core that could be employed to give a unified basis for the construction of following applications:
 
