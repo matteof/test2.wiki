@@ -59,7 +59,7 @@ The purpose is to make a core that could be employed to give a unified basis for
 
 == Dispatching delle Richieste ed escuzione algoritmi ==
 
-Il dispatcher traduce una richiesta in una invocazione di funzione, servendosi dell' AlgoAuthority che traduce l'identifcativo del processo nel suo puntatore a funzione scriptabile.
+Il dispatcher traduce una richiesta in una invocazione di funzione, servendosi dell' AlgoAuthority che traduce l'identificativo del processo nel suo puntatore a funzione scriptabile.
 La funzione scriptabile wrappa la funzione intrinseca vera e propria ("privata"), su cui si puo' pensare di non imporre vincoli di uniformita'.
 
 L'algoritmo esegue il suo programma associato ad una _certa_ richiesta, questo da' la possibilita' di sapere lo stato e interrompere richieste asincrone.
@@ -72,6 +72,19 @@ La inProgressCallback durante lo svolgimento del calcolo viene invocata periodic
 Questo meccanismo presuppone che ProgressCallback comunichi con il gestore delle richeste in corso per notificargli lo stato di avanzamento ed esser informato circa possibili abort ricevuti dall'esterno.
 
 
+=== Caricamento degli algoritmi ===
+
+L'aggiunta di algoritmi da plugin viene fatta tramite l'invocazione da parte dell' AlgoAuthority di una funzione esposta dal particolare plugin (.dll):
+
+{{{
+// dll
+CcSdkRegisterAlgoPlugin( AlgoAuthority* inAlgoMgr )//// provide the algo install when dll is loaded.
+}}}
+
+il linking dinamico di tale funzione si vuole venga fatto, da parte dell' AlgoAuthority:
+* richesta dell' indirizzo tramite {{{GetProcAddress( algoPluginDllHandle, "CcSdkRegisterAlgoPlugin" );}}}, che deve essere esposta dall dll; 
+* casting al tipo opportuno {{{(int(*)( AlgoAuthority* inAlgoMgr ) }}}
+* invocazione, che provvedera' all'aggiunta degli algoritmi contenuti nella dll, presso la AlgoAuthority;
 
 {{{
 //scriptable Api
@@ -89,8 +102,7 @@ typedef int ProgressCallback( Request* inReqContext, char* outLog, double* outPe
 // private intrinsic API
 int PrivAlgo( Request* inReqContext, Callback* inProgressCallback, ... );
 
-// dll
-CcSdkRegisterAlgoPlugin( AlgoAuthority* inAlgoMgr )//// provide the algo install when dll is loaded.
+
 
 Algo *RetrieveAlgoByName( const string& inAlgo );
 Register( Algo* inAlgo, const string& inAlgoNs, const string& inAlgoId, const string& inAlgoDescription );
