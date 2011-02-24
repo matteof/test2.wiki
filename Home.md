@@ -82,8 +82,8 @@ CcSdkRegisterAlgoPlugin( AlgoAuthority* inAlgoMgr )//// provide the algo install
 }}}
 
 il linking dinamico di tale funzione si vuole venga fatto, da parte dell' AlgoAuthority:
-* richesta dell' indirizzo tramite {{{GetProcAddress( algoPluginDllHandle, "CcSdkRegisterAlgoPlugin" );}}}, che deve essere esposta dall dll; 
-* casting al tipo opportuno {{{(int(*)( AlgoAuthority* inAlgoMgr ) }}}
+* richesta dell' indirizzo tramite {{{ procAddress  = GetProcAddress( algoPluginDllHandle, "CcSdkRegisterAlgoPlugin" );}}}, che deve essere esposta dall dll; 
+* casting al tipo opportuno {{{(int(*)( AlgoAuthority* inAlgoMgr ))( procAddress ) }}}
 * invocazione, che provvedera' all'aggiunta degli algoritmi contenuti nella dll, presso la AlgoAuthority;
 
 {{{
