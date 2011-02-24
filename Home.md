@@ -66,10 +66,11 @@ L'algoritmo esegue il suo programma associato ad una _certa_ richiesta, questo d
 
 La inProgressCallback durante lo svolgimento del calcolo viene invocata periodicamente ed ha il seguente scopo:
 
-* affermare lo stato di progresso del calcolo dell'algoritmo sulla particolare richiesta;
+* esprimere lo stato di progresso del calcolo dell'algoritmo sulla particolare richiesta;
 * verificare che la particolare richiesta non abbia ricevuto ordine di abort;
 
-Questo meccanismo presuppone che ProgressCallback comunichi con il gestore delle richeste in corso per notificargli lo stato di avanzamento ed esser informato circa possibili abort ricevuti dall'esterno.
+Questo meccanismo presuppone che ProgressCallback comunichi con un certo oggetto, il ''gestore delle richeste in corso'', per notificargli lo stato di avanzamento ed esser informato circa possibili abort ricevuti dall'esterno.
+
 
 
 === Caricamento degli algoritmi ===
