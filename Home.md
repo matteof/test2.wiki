@@ -43,9 +43,11 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 * Driver manager class diagram: [raw-attachment:drivermanager.edg drivermanager]
 
+[[Image(drivermanager.png)]]
+
 * RasterLib::Open flowchart: [raw-attachment:rasterlib_open.edg RasterLib::Open]
 
-* Hybrid diagram (flow/class) [raw-attachment:ccprocessing.edg Computing Server Sdk]
+[[Image(rasterlib_open.png)]]
 
 == Study for unified architecture wms-like/ wps-like / desktop-client oriented Computing Server SDK ==
 
