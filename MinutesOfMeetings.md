@@ -35,7 +35,7 @@ Presenti: Oreste, Marco, Giorgio. [wiki:minute110208 >]
 [[BR]]
 [[BR]]
 
-== [wiki:minute110208 "Data: 24 Feb 2011"] ==
+== [wiki:minute110224 "Data: 24 Feb 2011"] ==
 Orario: 16:30-19:30 [[BR]]
 '''Oggetto: Disussione circa: algoritmi/richieste/rasterLib .'''[[BR]]
 Presenti: Oreste, Marco, Giorgio. [wiki:minute110224 >] 
