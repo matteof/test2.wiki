@@ -38,7 +38,7 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 [[Image(sdk.png)]] 
 
-== Study for new RasterIO ==
+== Study for new RasterLib ==
 
 * Proposed flowchart with mutex/locks shown in evidence for new MxTilecallback, capable of concurrent tile loading: [raw-attachment:new_tilecallback_veryexploded.edg Proposed MxTileCallBack]
 
