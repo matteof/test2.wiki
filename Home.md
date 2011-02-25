@@ -39,6 +39,8 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 * Proposed flowchart with mutex/locks shown in evidence for new MxTilecallback, capable of concurrent tile loading: [raw-attachment:new_tilecallback_veryexploded.edg Proposed MxTileCallBack]
 
+[[Image(new_tilecallback_veryexploded.png)]] 
+
 * DataAccess class diagram (proposal with two different driver managers): [raw-attachment:DataAccess.edg DataAccess]
 
 * Driver manager class diagram: [raw-attachment:drivermanager.edg drivermanager]
