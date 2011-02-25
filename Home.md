@@ -34,6 +34,9 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 * IplTileInfo::SaveTileBuffer() flowchart: [raw-attachment:savetilebuffer.edg savetilebuffer()]
 
+==SDK Architecture ==
+
+[[Image(sdk.png)]] 
 
 == Study for new RasterIO ==
 
