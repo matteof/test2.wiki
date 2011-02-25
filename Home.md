@@ -14,13 +14,15 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 [wiki:IppDocumentation "> Ipp documentation"]
 
-== Old Geowerks diagrams ==
+== Legacy Geowerks diagrams ==
 
 * IplTileMgr , IplTileInfo , TileBuffer  relactions described by class diagram: [raw-attachment:tilebuffer.edg diagrams]
 
 === IplTileMgr ===
 
 * IplTileMgr::CheckFreeMemory() flowchart: [raw-attachment:checkfreememory.edg CheckFreeMemory()]
+
+[[Image(checkfreememory.png)]]
 
 * IplTileMgr::MxGetBuffer() flowchart: [raw-attachment:mxgetbuffer.edg MxGetBuffer()]
 
