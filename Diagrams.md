@@ -1,24 +1,24 @@
 == Legacy Geowerks diagrams ==
 
-* IplTileMgr , IplTileInfo , TileBuffer  relactions described by class diagram: [raw-attachment:WikiStart:tilebuffer.edg diagrams]
+* IplTileMgr , IplTileInfo , TileBuffer  relactions described by class diagram: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/tilebuffer.edg diagrams]
 
 
 === IplTileMgr ===
 
-* IplTileMgr::CheckFreeMemory() flowchart: [raw-attachment:WikiStart:checkfreememory.edg CheckFreeMemory()]
+* IplTileMgr::CheckFreeMemory() flowchart: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/checkfreememory.edg CheckFreeMemory()]
 
 [[Image(WikiStart:checkfreememory.png)]]
 
-* IplTileMgr::MxGetBuffer() flowchart: [raw-attachment:mxgetbuffer.edg MxGetBuffer()]
+* IplTileMgr::MxGetBuffer() flowchart: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/mxgetbuffer.edg MxGetBuffer()]
 
 
 === IplTileInfo ===
 
-* IplTileInfo::LoadTile() flowchart: [raw-attachment:WikiStart:gettilebuffer.edg gettilebuffer()]
+* IplTileInfo::LoadTile() flowchart: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/WikiStart:gettilebuffer.edg gettilebuffer()]
 
-* IplTileInfo::MxTilecallback flowchart with mutex/locks shown in evidence: [raw-attachment:WikiStart:tilecallback_very_exploded.edg MxTileCallBack()]
+* IplTileInfo::MxTilecallback flowchart with mutex/locks shown in evidence: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/tilecallback_very_exploded.edg MxTileCallBack()]
 
-* IplTileInfo::SaveTileBuffer() flowchart: [raw-attachment:WikiStart:savetilebuffer.edg savetilebuffer()]
+* IplTileInfo::SaveTileBuffer() flowchart: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/savetilebuffer.edg savetilebuffer()]
 
 ==SDK Architecture ==
 
@@ -26,17 +26,17 @@
 
 == Study for new RasterLib ==
 
-* Proposed flowchart with mutex/locks shown in evidence for new MxTilecallback, capable of concurrent tile loading: [raw-attachment:WikiStart:new_tilecallback_veryexploded.edg Proposed MxTileCallBack]
+* Proposed flowchart with mutex/locks shown in evidence for new MxTilecallback, capable of concurrent tile loading: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/new_tilecallback_veryexploded.edg Proposed MxTileCallBack]
 
 [[Image(WikiStart:new_tilecallback_veryexploded.png)]] 
 
 * DataAccess class diagram (proposal with two different driver managers): [raw-attachment:WikiStart:DataAccess.edg DataAccess]
 
-* Driver manager class diagram: [raw-attachment:WikiStart:drivermanager.edg drivermanager]
+* Driver manager class diagram: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/drivermanager.edg drivermanager]
 
 [[Image(WikiStart:drivermanager.png)]]
 
-* RasterLib::Open flowchart: [raw-attachment:WikiStart:rasterlib_open.edg RasterLib::Open]
+* RasterLib::Open flowchart: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/rasterlib_open.edg RasterLib::Open]
 
 [[Image(WikiStart:rasterlib_open.png)]]
 
