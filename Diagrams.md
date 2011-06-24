@@ -1,46 +1,44 @@
 == Legacy Geowerks diagrams ==
 
-* IplTileMgr , IplTileInfo , TileBuffer  relactions described by class diagram: [raw-attachment:tilebuffer.edg diagrams]
+* IplTileMgr , IplTileInfo , TileBuffer  relactions described by class diagram: [raw-attachment:WikiStart:tilebuffer.edg diagrams]
 
 
 === IplTileMgr ===
 
-* IplTileMgr::CheckFreeMemory() flowchart: [raw-attachment:checkfreememory.edg CheckFreeMemory()]
+* IplTileMgr::CheckFreeMemory() flowchart: [raw-attachment:WikiStart:checkfreememory.edg CheckFreeMemory()]
 
-[[Image(checkfreememory.png)]]
+[[Image(WikiStart:checkfreememory.png)]]
 
 * IplTileMgr::MxGetBuffer() flowchart: [raw-attachment:mxgetbuffer.edg MxGetBuffer()]
 
 
 === IplTileInfo ===
 
-* IplTileInfo::LoadTile() flowchart: [raw-attachment:gettilebuffer.edg gettilebuffer()]
+* IplTileInfo::LoadTile() flowchart: [raw-attachment:WikiStart:gettilebuffer.edg gettilebuffer()]
 
-* IplTileInfo::MxTilecallback flowchart with mutex/locks shown in evidence: [raw-attachment:tilecallback_very_exploded.edg MxTileCallBack()]
+* IplTileInfo::MxTilecallback flowchart with mutex/locks shown in evidence: [raw-attachment:WikiStart:tilecallback_very_exploded.edg MxTileCallBack()]
 
-* IplTileInfo::SaveTileBuffer() flowchart: [raw-attachment:savetilebuffer.edg savetilebuffer()]
-
-
+* IplTileInfo::SaveTileBuffer() flowchart: [raw-attachment:WikiStart:savetilebuffer.edg savetilebuffer()]
 
 ==SDK Architecture ==
 
-[[Image(sdk.png)]] 
+[[Image(WikiStart:sdk.png)]] 
 
 == Study for new RasterLib ==
 
-* Proposed flowchart with mutex/locks shown in evidence for new MxTilecallback, capable of concurrent tile loading: [raw-attachment:new_tilecallback_veryexploded.edg Proposed MxTileCallBack]
+* Proposed flowchart with mutex/locks shown in evidence for new MxTilecallback, capable of concurrent tile loading: [raw-attachment:WikiStart:new_tilecallback_veryexploded.edg Proposed MxTileCallBack]
 
-[[Image(new_tilecallback_veryexploded.png)]] 
+[[Image(WikiStart:new_tilecallback_veryexploded.png)]] 
 
-* DataAccess class diagram (proposal with two different driver managers): [raw-attachment:DataAccess.edg DataAccess]
+* DataAccess class diagram (proposal with two different driver managers): [raw-attachment:WikiStart:DataAccess.edg DataAccess]
 
-* Driver manager class diagram: [raw-attachment:drivermanager.edg drivermanager]
+* Driver manager class diagram: [raw-attachment:WikiStart:drivermanager.edg drivermanager]
 
-[[Image(drivermanager.png)]]
+[[Image(WikiStart:drivermanager.png)]]
 
-* RasterLib::Open flowchart: [raw-attachment:rasterlib_open.edg RasterLib::Open]
+* RasterLib::Open flowchart: [raw-attachment:WikiStart:rasterlib_open.edg RasterLib::Open]
 
-[[Image(rasterlib_open.png)]]
+[[Image(WikiStart:rasterlib_open.png)]]
 
 == Study for unified architecture wms-like/ wps-like / desktop-client oriented Computing Server SDK ==
 
