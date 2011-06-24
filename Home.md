@@ -14,6 +14,8 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 [wiki:IppDocumentation "> Ipp documentation"]
 
+[wiki:Diagrams ">Diagrams"]
+
 == Legacy Geowerks diagrams ==
 
 * IplTileMgr , IplTileInfo , TileBuffer  relactions described by class diagram: [raw-attachment:tilebuffer.edg diagrams]
