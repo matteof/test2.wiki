@@ -14,7 +14,7 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 
 [wiki:IppDocumentation "> Ipp documentation"]
 
-[wiki:Diagrams ">Diagrams"]
+[wiki:Diagrams "> Diagrams"]
 
 
 == Dispatching delle Richieste ed escuzione algoritmi ==
