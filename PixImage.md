@@ -7,4 +7,4 @@ Any unauthorized use of the contents of this site is prohibited.''[[BR]][[BR]]
 [[TOC(heading="Table of Contents")]]
 
 
-[http://www.geoflyer.it/marco/html/class_c_pix_image.html "CPixImage class doxygen documentation"]
+[http://www.geoflyer.it/test/marco/html/class_c_pix_image.html "CPixImage class doxygen documentation"]
