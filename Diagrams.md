@@ -1,3 +1,5 @@
+[[TOC(heading="Table of Contents")]]
+
 == Legacy Geowerks diagrams ==
 
 * IplTileMgr , IplTileInfo , TileBuffer  relactions described by class diagram: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/tilebuffer.edg diagrams]
