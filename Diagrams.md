@@ -20,7 +20,7 @@
 
 * IplTileInfo::SaveTileBuffer() flowchart: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/savetilebuffer.edg savetilebuffer()]
 
-==SDK Architecture ==
+== SDK Architecture ==
 
 [[Image(WikiStart:sdk.png)]] 
 
