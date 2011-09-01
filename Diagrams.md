@@ -26,7 +26,7 @@
 
 [[Image(WikiStart:sdk.png)]] 
 
-== Study for new RasterLib ==
+=== Study for new RasterLib ===
 
 * Proposed flowchart with mutex/locks shown in evidence for new MxTilecallback, capable of concurrent tile loading: [http://www.geoflyer.it/trac/gmd/ComputingServer/raw-attachment/wiki/WikiStart/new_tilecallback_veryexploded.edg Proposed MxTileCallBack]
 
