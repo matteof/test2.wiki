@@ -42,7 +42,7 @@
 
 [[Image(WikiStart:rasterlib_open.png)]]
 
-== Study for unified architecture wms-like/ wps-like / desktop-client oriented Computing Server SDK ==
+=== Study for unified architecture wms-like/ wps-like / desktop-client oriented Computing Server SDK ===
 
 In the following discussion, we will make use of the concept of '''LayerList''', i.e: a collection of layers.
 
