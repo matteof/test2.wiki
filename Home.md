@@ -37,9 +37,9 @@ La libreria {{{(Geo)RasterLib}}} esegue il caricamento dei plugin all'atto della
 
 Un plugin per poter essere caricato e scaricato correttamente dalla RasterLib deve esportare le seguenti funzioni con linking {{{C}}}:
 
-* {{{ int CcSdkDriverRegisterPlugin( void* inModuleHandle ); }}} ha lo scopo di registrarenotificare al plugin la sua registrazione; la libreria RasterLib comunica al plugin il suo handle platform dependent di registrazione (HMODULE per WIN32, void* per linux); e' responsabilita' del plugin mantenere memoria del proprio handle assegnato;
+* {{{ int CcSdkDriverRegisterPlugin( void* inModuleHandle ); }}} ha lo scopo di notificare al plugin la sua registrazione; la libreria RasterLib comunica al plugin il suo handle platform dependent di registrazione (HMODULE per WIN32, void* per linux); e' responsabilita' del plugin mantenere memoria del proprio handle assegnato;
 in tale funzione il plugin registra presso il singleton di libreria CDriverMgr la lista dei drivers esportati (in generale e' ammesso che un plugin esponga piu' di un driver).
-* {{{ int CcSdkDriverUnregisterPlugin(); }}} ha lo scopo di notificare lo scaricamento del plugin;
+* {{{ int CcSdkDriverUnregisterPlugin(); }}} ha lo scopo di notificare l' evento di scaricamento al plugin;
 
 Il plugin {{{GeoRasterLib}}} ha l' ulteriore seguente vincolo: il modulo deve esportare una funzione con linking {{{C}}} di nome{{{CcSdkGeoRasterLibDriverPlugin}}}, in modo da dichiarare alla libreria caricante {{{(GeoRasterLib}}} il fatto che il modulo contiene drivers di tipo geografico; in caso contrario il plugin non sara' riconosciuto come di tipo {{{GeoRasterLib}}} e verra' immediatamente scaricato.
 Si noti che la {{{GeoRasterLib}}}, oltre al caricamento e inizializzazione dei drivers, eseguiti anche dalla sottostante RasterLib, effettua le seguenti ulteriori operazioni di pulizia:
