@@ -31,6 +31,18 @@ La inProgressCallback durante lo svolgimento del calcolo viene invocata periodic
 
 Questo meccanismo presuppone che ProgressCallback comunichi con un certo oggetto, il ''gestore delle richeste in corso'', per notificargli lo stato di avanzamento ed esser informato circa possibili abort ricevuti dall'esterno.
 
+=== Caricamento dei Driver Plugins (Geo)RasterLib ===
+
+Un driver plugin per poter essere caricato correttamente dalla RasterLib deve esportare :
+
+* {{{ int CcSdkDriverRegisterPlugin( void* inModuleHandle ); }}} ha lo scopo di registrarenotificare al plugin la sua registrazione; la libreria RasterLib comunica al plugin il suo handle platform dependent di registrazione (HMODULE per WIN32, void* per linux); e' responsabilita' del plugin mantenere memoria del proprio handle assegnato;
+* {{{ int CcSdkDriverUnregisterPlugin(); }}} ha lo scopo di notificare lo scaricamento del plugin;
+
+Il caricamento delle plugin RasterLib contenenti 
+
+I plugin GeoRasterLib ha l' ulteriori seguente vincolo: il modulo deve esportare una funzione {{{CcSdkGeoRasterLibDriverPlugin}}} in caso constrario il plugin non sara' riconosciuto come di tipo georasterlib e verra' scaricato.
+
+
 
 === Caricamento degli algoritmi ===
 
