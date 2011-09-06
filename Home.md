@@ -35,7 +35,7 @@ Questo meccanismo presuppone che ProgressCallback comunichi con un certo oggetto
 Nel seguito di questa sezione si useranno indifferentemente i termini '''modulo''' e '''plugin''' come sinonimi, mentre il '''driver''' e' il contenuto del plugin che deve essere registrato presso la libreria caricante {{{(Geo)RasterLib}}}.
 La libreria {{{(Geo)RasterLib}}} esegue il caricamento dei plugin all'atto della inizializzazione della libreria, ossia nel metodo: {{{Init(Geo)RasterLib}}}.
 I moduli presi in esame come plugins contenenti drivers devono avere il nome che termina in {{{Driver}}} e devono essere contenuti nelle directory indicate dai metodi, rispettivamente:
-*  per la RasterLib:
+*  per la RasterLib, nella directory {{{inPluginDirectory}}}:
 {{{ 
 int InitRasterLib( const char* diskCachePath,
                          int diskCacheSizeMB, 
@@ -43,7 +43,7 @@ int InitRasterLib( const char* diskCachePath,
                          void* otherParams, 
                          const char* inPluginDirectory); 
 }}}
-* per la GeoRasterLib:
+* per la GeoRasterLib, nella lista di directories {{{inPluginDirectories}}}:
 {{{ 
 int InitGeoRasterLib( const char* inProjDirPath,
                             const char* diskCachePath,
