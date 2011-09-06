@@ -64,7 +64,7 @@ Si noti che la {{{GeoRasterLib}}}, oltre al caricamento e inizializzazione dei d
 * rimuove dalla lista dei drivers disponibili, i drivers non di tipo geografico: si noti che il driver impiegato per la cache puo' venire rimosso dalla lista dei drivers disponibili (se non di tipo geografico), in tal caso non potra' essere usato nelle normali operazioni di gestione dei RasterSource da parte dell' applicazione client, ma viene comunque usato per le operazioni di caching da parte della libreria {{{(Geo)RasterLib}}};
 * scarica i plugins NON segnati come {{{GeoRasterLib}}} (ossia che non esportano la segnatura della funzione {{{CcSdkDriverUnregisterPlugin}}}, eventualmente eccettuato quello che espone il driver di cache (nel caso non sia geografico) ;
 
-E' conveniente, ma ovviamente non necessario, porre in fase di stesura del driver tutto il codice preposto al caricamento/scaricamemento del modulo (ossia le sopraviste funzioni {{{CcSdkDriverRegisterPlugin}}}, {{{CcSdkDriverUnregisterPlugin}}}, l'eventuale {{{CcSdkGeoRasterLibDriverPlugin}}} e l'instanziazione di tutte le variabili gloabli di modulo, in un file a parte, indicativamente {{{ModuleMain.cpp}}}.
+E' conveniente, ma ovviamente non necessario, porre in fase di stesura del driver tutto il codice preposto al caricamento/scaricamemento del modulo (ossia le sopraviste funzioni {{{CcSdkDriverRegisterPlugin}}}, {{{CcSdkDriverUnregisterPlugin}}}, l'eventuale {{{CcSdkGeoRasterLibDriverPlugin}}} e l'instanziazione di tutte le variabili globali di modulo, in un file a parte, indicativamente {{{ModuleMain.cpp}}}.
 
 === Caricamento degli algoritmi ===
 
