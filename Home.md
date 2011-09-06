@@ -31,8 +31,8 @@ La inProgressCallback durante lo svolgimento del calcolo viene invocata periodic
 
 Questo meccanismo presuppone che ProgressCallback comunichi con un certo oggetto, il ''gestore delle richeste in corso'', per notificargli lo stato di avanzamento ed esser informato circa possibili abort ricevuti dall'esterno.
 
-=== Caricamento dei Driver Plugins (Geo)RasterLib ===
-Nel seguito si useranno indifferentemente i termini '''modulo''' e '''plugin''' come sinonimi, mentre il '''driver''' e' il contenuto del plugin che deve essere registrato presso la libreria caricante.
+=== Caricamento dei Plugins contenenti Drivers (Geo)RasterLib ===
+Nel seguito di questa sezione si useranno indifferentemente i termini '''modulo''' e '''plugin''' come sinonimi, mentre il '''driver''' e' il contenuto del plugin che deve essere registrato presso la libreria caricante {{{(Geo)RasterLib}}}.
 La libreria {{{(Geo)RasterLib}}} esegue il caricamento dei plugin all'atto della inizializzazione della libreria, ossia nel metodo: {{{Init(Geo)RasterLib}}}.
 
 Un plugin per poter essere caricato e scaricato correttamente dalla RasterLib deve esportare le seguenti funzioni con linking {{{C}}}:
