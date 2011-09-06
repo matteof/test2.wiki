@@ -17,7 +17,7 @@ Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
 [wiki:Diagrams "> Diagrams"]
 
 
-== Dispatching delle Richieste ed escuzione algoritmi ==
+== Dispatching delle Richieste ed esecuzione algoritmi ==
 
 Il dispatcher traduce una richiesta in una invocazione di funzione, servendosi dell' AlgoAuthority che traduce l'identificativo del processo nel suo puntatore a funzione scriptabile.
 La funzione scriptabile wrappa la funzione intrinseca vera e propria ("privata"), su cui si puo' pensare di non imporre vincoli di uniformita'.
@@ -34,6 +34,14 @@ Questo meccanismo presuppone che ProgressCallback comunichi con un certo oggetto
 === Caricamento dei Plugins contenenti Drivers (Geo)RasterLib ===
 Nel seguito di questa sezione si useranno indifferentemente i termini '''modulo''' e '''plugin''' come sinonimi, mentre il '''driver''' e' il contenuto del plugin che deve essere registrato presso la libreria caricante {{{(Geo)RasterLib}}}.
 La libreria {{{(Geo)RasterLib}}} esegue il caricamento dei plugin all'atto della inizializzazione della libreria, ossia nel metodo: {{{Init(Geo)RasterLib}}}.
+I moduli presi in esame come plugins contenenti drivers devono avere il nome che termina in {{{Driver}}} e devono essere contenuti nelle directory indicate dai metodi, rispettivamente:
+* {{{InitRasterLib( const char* diskCachePath=NULL, int diskCacheSizeMB=NULL, int memoryCacheSizeMB=NULL, void* otherParams=NULL, const char* inPluginDirectory=NULL ); }}} per la RasterLib;
+* {{{InitGeoRasterLib( const char* inProjDirPath,
+                       const char* diskCachePath=NULL,
+                       int diskCacheSizeMB=NULL, 
+                       int memoryCacheSizeMB=NULL, 
+                       void* otherParams=NULL,
+                       const char** inPluginDirectories=NULL ); ) }}} per la GeoRasterLib;
 
 Un plugin per poter essere caricato e scaricato correttamente dalla RasterLib deve esportare le seguenti funzioni con linking {{{C}}}:
 
