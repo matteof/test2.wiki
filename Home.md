@@ -32,19 +32,19 @@ La inProgressCallback durante lo svolgimento del calcolo viene invocata periodic
 Questo meccanismo presuppone che ProgressCallback comunichi con un certo oggetto, il ''gestore delle richeste in corso'', per notificargli lo stato di avanzamento ed esser informato circa possibili abort ricevuti dall'esterno.
 
 === Caricamento dei Driver Plugins (Geo)RasterLib ===
+Nel seguito si useranno indifferentemente i termini '''modulo''' e '''plugin''' come sinonimi, mentre il driver e' il contenuto del plugin che deve essere registrato presso la libreria caricante.
+La libreria {{{(Geo)RasterLib}}} esegue il caricamento dei plugin all'atto della inizializzazione della libreria, ossia nel metodo: {{{Init(Geo)RasterLib}}}.
 
-La {{{(Geo)RasterLib}}} esegue il caricamento dei drivers all'atto della inizializzazione della libreria ossia nel metodo: {{{Init(Geo)RasterLib}}}.
-
-Un driver plugin per poter essere caricato e scaricato correttamente dalla RasterLib deve esportare :
+Un plugin per poter essere caricato e scaricato correttamente dalla RasterLib deve esportare le seguenti funzioni con linking {{{C}}}:
 
 * {{{ int CcSdkDriverRegisterPlugin( void* inModuleHandle ); }}} ha lo scopo di registrarenotificare al plugin la sua registrazione; la libreria RasterLib comunica al plugin il suo handle platform dependent di registrazione (HMODULE per WIN32, void* per linux); e' responsabilita' del plugin mantenere memoria del proprio handle assegnato;
 in tale funzione il plugin registra presso il singleton di libreria CDriverMgr la lista dei drivers esportati (in generale e' ammesso che un plugin esponga piu' di un driver).
 * {{{ int CcSdkDriverUnregisterPlugin(); }}} ha lo scopo di notificare lo scaricamento del plugin;
 
-Il plugin {{{GeoRasterLib}}} ha l' ulteriore seguente vincolo: il modulo deve esportare una funzione con linking C di nome{{{CcSdkGeoRasterLibDriverPlugin}}}, in caso contrario il plugin non sara' riconosciuto come di tipo georasterlib e verra' immediatamente scaricato.
-Si noti che la geoRasterLinb, oltre al caricamento e inizializzazione dei drivers esguiguita anche dalla sottostante RasterLib, effettua una ulteriore operazione di pulizia:
-* rimuove dalla lista dei drivers disponibili, i drivers non di tipo geografico;
-* scarica i plugins NON segnati come geografici (ossia che non esportano la segnatura della funzione {{{CcSdkDriverUnregisterPlugin}}} ;
+Il plugin {{{GeoRasterLib}}} ha l' ulteriore seguente vincolo: il modulo deve esportare una funzione con linking {{{C}}} di nome{{{CcSdkGeoRasterLibDriverPlugin}}}, in modo da dichiarare alla libreria caricante {{{(GeoRasterLib}}} il fatto che il modulo contiene drivers di tipo geografico; in caso contrario il plugin non sara' riconosciuto come di tipo {{{GeoRasterLib}}} e verra' immediatamente scaricato.
+Si noti che la {{{GeoRasterLib}}}, oltre al caricamento e inizializzazione dei drivers, eseguiti anche dalla sottostante RasterLib, effettua le seguenti ulteriori operazioni di pulizia:
+* rimuove dalla lista dei drivers disponibili, i drivers non di tipo geografico: si noti che il driver impiegato per la cache puo' venire rimosso dalla lista dei drivers disponibili (se non di tipo geografico), in tal caso non potra' essere usato nelle normali operazioni di gestione dei RasterSource da parte dell' applicazione client, ma viene comunque usato per le operazioni di caching da parte della libreria {{{(Geo)RasterLib}}};
+* scarica i plugins NON segnati come {{{GeoRasterLib}}} (ossia che non esportano la segnatura della funzione {{{CcSdkDriverUnregisterPlugin}}}, eventualmente eccettuato quello che espone il driver di cache (nel caso non sia geografico) ;
 
 
 === Caricamento degli algoritmi ===
