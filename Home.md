@@ -33,15 +33,16 @@ Questo meccanismo presuppone che ProgressCallback comunichi con un certo oggetto
 
 === Caricamento dei Driver Plugins (Geo)RasterLib ===
 
-Un driver plugin per poter essere caricato correttamente dalla RasterLib deve esportare :
+La {{{(Geo)RasterLib}}} esegue il caricamento dei drivers all'atto della inizializzazione della libreria ossia nel metodo: {{{Init(Geo)RasterLib}}}.
+
+Un driver plugin per poter essere caricato e scaricato correttamente dalla RasterLib deve esportare :
 
 * {{{ int CcSdkDriverRegisterPlugin( void* inModuleHandle ); }}} ha lo scopo di registrarenotificare al plugin la sua registrazione; la libreria RasterLib comunica al plugin il suo handle platform dependent di registrazione (HMODULE per WIN32, void* per linux); e' responsabilita' del plugin mantenere memoria del proprio handle assegnato;
+in tale funzione il plugin registra presso il singleton di libreria CDriverMgr la lista dei drivers esportati (in generale e' ammesso che un plugin esponga piu' di un driver).
 * {{{ int CcSdkDriverUnregisterPlugin(); }}} ha lo scopo di notificare lo scaricamento del plugin;
 
-Il caricamento delle plugin RasterLib contenenti 
-
-I plugin GeoRasterLib ha l' ulteriori seguente vincolo: il modulo deve esportare una funzione {{{CcSdkGeoRasterLibDriverPlugin}}} in caso constrario il plugin non sara' riconosciuto come di tipo georasterlib e verra' scaricato.
-
+Il plugin {{{GeoRasterLib}}} ha l' ulteriore seguente vincolo: il modulo deve esportare una funzione con linking C di nome{{{CcSdkGeoRasterLibDriverPlugin}}}, in caso contrario il plugin non sara' riconosciuto come di tipo georasterlib e verra' immediatamente scaricato.
+Si noti che La geoRasterLinb
 
 
 === Caricamento degli algoritmi ===
