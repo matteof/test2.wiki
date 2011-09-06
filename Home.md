@@ -42,7 +42,9 @@ in tale funzione il plugin registra presso il singleton di libreria CDriverMgr l
 * {{{ int CcSdkDriverUnregisterPlugin(); }}} ha lo scopo di notificare lo scaricamento del plugin;
 
 Il plugin {{{GeoRasterLib}}} ha l' ulteriore seguente vincolo: il modulo deve esportare una funzione con linking C di nome{{{CcSdkGeoRasterLibDriverPlugin}}}, in caso contrario il plugin non sara' riconosciuto come di tipo georasterlib e verra' immediatamente scaricato.
-Si noti che La geoRasterLinb
+Si noti che la geoRasterLinb, oltre al caricamento e inizializzazione dei drivers esguiguita anche dalla sottostante RasterLib, effettua una ulteriore operazione di pulizia:
+* rimuove dalla lista dei drivers disponibili, i drivers non di tipo geografico;
+* scarica i plugins NON segnati come geografici (ossia che non esportano la segnatura della funzione {{{CcSdkDriverUnregisterPlugin}}} ;
 
 
 === Caricamento degli algoritmi ===
