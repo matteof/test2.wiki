@@ -59,11 +59,12 @@ Un plugin per poter essere caricato e scaricato correttamente dalla RasterLib de
 in tale funzione il plugin registra presso il singleton di libreria CDriverMgr la lista dei drivers esportati (in generale e' ammesso che un plugin esponga piu' di un driver).
 * {{{ int CcSdkDriverUnregisterPlugin(); }}} ha lo scopo di notificare l' evento di scaricamento al plugin;
 
-Il plugin {{{GeoRasterLib}}} ha l' ulteriore seguente vincolo: il modulo deve esportare una funzione con linking {{{C}}} di nome{{{CcSdkGeoRasterLibDriverPlugin}}}, in modo da dichiarare alla libreria caricante {{{(GeoRasterLib}}} il fatto che il modulo contiene drivers di tipo geografico; in caso contrario il plugin non sara' riconosciuto come di tipo {{{GeoRasterLib}}} e verra' immediatamente scaricato.
+Il plugin {{{GeoRasterLib}}} ha l' ulteriore seguente vincolo: il modulo deve esportare una funzione con linking {{{C}}} di nome {{{CcSdkGeoRasterLibDriverPlugin}}}, in modo da dichiarare alla libreria caricante {{{(GeoRasterLib}}} il fatto che il modulo contiene drivers di tipo geografico; in caso contrario il plugin non sara' riconosciuto come di tipo {{{GeoRasterLib}}} e verra' immediatamente scaricato.
 Si noti che la {{{GeoRasterLib}}}, oltre al caricamento e inizializzazione dei drivers, eseguiti anche dalla sottostante RasterLib, effettua le seguenti ulteriori operazioni di pulizia:
 * rimuove dalla lista dei drivers disponibili, i drivers non di tipo geografico: si noti che il driver impiegato per la cache puo' venire rimosso dalla lista dei drivers disponibili (se non di tipo geografico), in tal caso non potra' essere usato nelle normali operazioni di gestione dei RasterSource da parte dell' applicazione client, ma viene comunque usato per le operazioni di caching da parte della libreria {{{(Geo)RasterLib}}};
 * scarica i plugins NON segnati come {{{GeoRasterLib}}} (ossia che non esportano la segnatura della funzione {{{CcSdkDriverUnregisterPlugin}}}, eventualmente eccettuato quello che espone il driver di cache (nel caso non sia geografico) ;
 
+E' conveniente, ma ovviamente non necessario, porre in fase di stesura del driver tutto il codice preposto al caricamento/scaricamemento del modulo (ossia le sopraviste funzioni {{{CcSdkDriverRegisterPlugin}}}, {{{CcSdkDriverUnregisterPlugin}}}, l'eventuale {{{CcSdkGeoRasterLibDriverPlugin}}} e l'instanziazione di tutte le variabili gloabli di modulo, in un file a parte, indicativamente {{{ModuleMain.cpp}}}.
 
 === Caricamento degli algoritmi ===
 
