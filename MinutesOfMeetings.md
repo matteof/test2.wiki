@@ -41,3 +41,12 @@ Orario: 16:30-19:30 [[BR]]
 Presenti: Oreste, Marco, Giorgio. [wiki:minute110224 >] 
 [[BR]]
 [[BR]]
+
+== ["Data: 07 Set 2011"] ==
+Orario: 15:00-17:50 [[BR]]
+'''Oggetto: Discussione circa: file di configurazione risorse disponibili, risorse di processo, etc .'''[[BR]]
+Presenti: Oreste, Marco, Giorgio, Matteo. [[BR]]
+Riassunto generale[wiki:minute110907gen >] [[BR]]
+Descrizione formati [wiki:minute110907for >] [[BR]]
+[[BR]]
+[[BR]]
