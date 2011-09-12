@@ -1,6 +1,6 @@
 [[TOC]]
 
-==File di configurazione Workspace==
+== File di configurazione Workspace (project.xml) ==
 {{{
 <?xml version="1.0" encoding="utf-8"?>
 <Project projFile="D:\GEODATA\GeoApp1.gwp">
@@ -10,6 +10,7 @@
   </Relationspace>
   <Workspace>
     <Resource className="CGeoRasterSource" uniqueId="sardegna">
+      <Abstract>Descrizione</Abstract>
       <Format>geogbr</Format>
       <Category>DEM</Category>
       <Url>Z:/REGIONE_SARDEGNA/dem_4m_GB_new.gbr</Url>
@@ -38,7 +39,7 @@
 </Project>
 }}}
 
-== File di confiurazione del process ==
+== File di configurazione del process (process.xml) ==
 {{{
 <?xml version="1.0" encoding="utf-8"?>
 <Process class="Rendering">
