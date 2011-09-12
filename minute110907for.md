@@ -6,7 +6,7 @@
 <Project projFile="D:\GEODATA\GeoApp1.gwp">
   <Version>2.0.10.2</Version>
   <Relationspace>
-    <Relation class="CIsAlpha" id="isalpha" />
+    <Relation class="CHasAlpha" relationId="hasalpha" />
   </Relationspace>
   <Workspace>
     <Resource className="CGeoRasterSource" uniqueId="sardegna">
@@ -32,8 +32,8 @@
     </Resource>
   </Workspace>
   <Relations>
-    <Instance id="isalpha" subject="sardegna">
-      <object id="alpha_layer"></object>
+    <Instance relationId="hasalpha" subject="sardegna">
+      <Object id="alpha_layer"></object>
     </Instance>
   </Relations>
 </Project>
@@ -63,8 +63,8 @@
     <Resource category="DEM" />                  ///<?-- categories di risorse a cui il processo si puo' applicare
   </Resources>
   <Relations>
-    <Instance id="isalpha" subject="sardegna">
-      <object id="alpha_layer2"></object>        ////  
+    <Instance relationId="hasalpha" resourceId="sardegna">
+      <Object resourceId="alpha_layer2"></Object>
     </Instance>
   </Relations>
 </Process>
@@ -101,4 +101,11 @@ come una mappa :
 
 {{{
 map<RelationInstanceId , vector<ResourceId> > mRelations
+}}}
+
+==== Esempio ====
+se si vuol sapere se il layer "sardegna" ha un Alpha (relazione: "hasalpha") :
+
+{{{
+mRelations.find( pair( "sardegna", "hasalpha" ))
 }}}
