@@ -20,7 +20,7 @@
 	</MetaDatum>
       </MetaData>
     </Resource>
-    <Resource ClassName="CGeoRasterSource" UniqueId="alpha_layer">
+    <Resource className="CGeoRasterSource" uniqueId="alpha_layer">
       <Format>geogbr</Format>
       <Category>IMAGE</Category>
       <Url>Z:/REGIONE_SARDEGNA/alpha.gbr</Url>
