@@ -49,19 +49,19 @@
 	    ...
     </MetaDatum>
   </MetaData>
-<Parameters>
-<Param name="param1" value="value1" type="string" />
-<Param name="Rendering" type="xml" >
+  <Parameters>
+    <Param name="param1" value="value1" type="string" />
+    <Param name="Rendering" type="xml" >
 		    ... Nodo XML di desrizione stile di rendering ... magari tramite OGC SLD
-</Param>
-</Parameters>
-<Resources>
-<Resource id="sardegna"/>                    ///?<-- lista delle risorse per id a cui il processo dichiara di potersi applicare
+    </Param>
+  </Parameters>
+  <Resources>
+    <Resource id="sardegna"/>                    ///?<-- lista delle risorse per id a cui il processo dichiara di potersi applicare
 ...
 
                                              ///OPPURE
-<Resource category="DEM" />                  ///<?-- categories di risorse a cui il processo si puo' applicare
-</Resources>
+    <Resource category="DEM" />                  ///<?-- categories di risorse a cui il processo si puo' applicare
+  </Resources>
   <Relations>
     <Instance id="isalpha1">
       <LeftSide>
