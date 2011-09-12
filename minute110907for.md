@@ -52,7 +52,7 @@
 <Parameters>
 <Param name="param1" value="value1" type="string" />
 <Param name="Rendering" type="XMLType" >
-		    ... desrizione stile di rendering ... magari tramite OGC SLD
+		    ... Nodo XML di desrizione stile di rendering ... magari tramite OGC SLD
 </Param>
 </Parameters>
 <Resources>
