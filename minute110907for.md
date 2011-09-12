@@ -23,11 +23,10 @@
     <Resource className="CGeoRasterSource" uniqueId="alpha_layer">
       <Format>geogbr</Format>
       <Category>IMAGE</Category>
-      <Url>Z:/REGIONE_SARDEGNA/alpha.gbr</Url>
+      <Url>http://remote/REGIONE_SARDEGNA/alpha.gbr</Url>
       <MetaData>
-        <MetaDatum id="">
+        <MetaDatum id="defaultCrs">EPSG:3003</MetaDatum> /// in order to provide an override, or default, for remote, or readonly (i.e: cannot add .xml metas) resources.
 		    ...
-	</MetaDatum>
       <MetaData>
     </Resource>
   </Workspace>
@@ -52,7 +51,7 @@
   <Parameters>
     <Param name="param1" value="value1" type="string" />
     <Param name="Rendering" type="xml" >
-		    ... Nodo XML di desrizione stile di rendering ... magari tramite OGC SLD
+		    ... Nodo XML di decsrizione stile di rendering ... magari tramite OGC SLD
     </Param>
   </Parameters>
   <Resources>
