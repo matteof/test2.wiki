@@ -13,6 +13,7 @@
       <Abstract>Descrizione</Abstract>
       <Format>geogbr</Format>
       <Category>DEM</Category>
+      <Category>...</Category>               /// other categories
       <Url>Z:/REGIONE_SARDEGNA/dem_4m_GB_new.gbr</Url>
       <MetaData>
         <MetaDatum id="AbstractMetaDatumInstance">
