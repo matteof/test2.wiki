@@ -59,20 +59,46 @@
     <Resource id="sardegna"/>                    ///?<-- lista delle risorse per id a cui il processo dichiara di potersi applicare
 ...
 
-                                             ///OPPURE
+                                                 ///OPPURE
     <Resource category="DEM" />                  ///<?-- categories di risorse a cui il processo si puo' applicare
   </Resources>
   <Relations>
-    <Instance id="isalpha1">
-      <LeftSide>
-        <Term id="sardegna" />
-      </LeftSide>
-      <RightSide>
-        <Term id="alpha_layer" />
-      </RightSide>
+    <Instance id="isalpha" subject="sardegna">
+      <object id="alpha_layer2"></object>        ////  
     </Instance>
-    <Override id="isalpha"></Override>
   </Relations>
 </Process>
 
+}}}
+
+=== Note ===
+In discussioni successive e' stato definito che l' istanza di relazione e' IDENTIFICATA dalla coppia (pair):
+
+"RISORSA SOGGETTO" , "ID DELLA RELAZIONE"
+
+Una certa risorsa puo' avere solo una istanza di un tipo di relazione.
+
+La risorsa in genere, sara' identificata tramite un ResourceId:
+
+{{{
+typedef string ResourceId;
+}}}
+
+La classe di appartenenza della relazione sara' identificata tramite un RelationId:
+
+
+{{{
+typedef string RelationId;
+}}}
+
+Tale coppia, dal nome convenzionale di RelationInstanceId , sara' rappresentata dalla pair STL:
+
+{{{
+typedef pair<ResourceId,RelationId> RelationInstanceId;
+}}}
+Il contenitore dell'istanze di relazione sara' quindi rappresentatato
+come una mappa :
+
+{{{
+map<RelationInstanceId , vector<ResourceId> > mRelations
 }}}
