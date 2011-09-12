@@ -59,7 +59,7 @@
     <Resource id="sardegna"/>                    ///?<-- lista delle risorse per id a cui il processo dichiara di potersi applicare
 ...
 
-                                                 ///OPPURE
+                                                 ///OPPURE (MUTUAMENTE ESCLUSIVO)
     <Resource category="DEM" />                  ///<?-- categories di risorse a cui il processo si puo' applicare
   </Resources>
   <Relations>
