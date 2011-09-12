@@ -51,7 +51,7 @@
   </MetaData>
 <Parameters>
 <Param name="param1" value="value1" type="string" />
-<Param name="Rendering" type="XMLType" >
+<Param name="Rendering" type="xml" >
 		    ... Nodo XML di desrizione stile di rendering ... magari tramite OGC SLD
 </Param>
 </Parameters>
