@@ -15,7 +15,7 @@ Gli script copieranno le DLL compiate nella cartella indicata dalla variabile di
 
 === Installazione di Degree in Tomcat ===
 Prerequisiti:
- * Java jdk1.6.0_26
+ * Java jdk1.6.0_26 ''Attenzione'' deve essere 32-bit
  * Tomcat 7.0.11 a 32 bit
  * Installazione WAR [attachment:deegree-wps-demo-3.0.4.war]
 
@@ -84,8 +84,8 @@ I parametri vanno da impostare nella dialog di !VisualStudio  sono, fate attenzi
    }}}
  * Environment:[[BR]]
   {{{
-    PATH=%CS_DLL_DIR%;%PATH% 
     CS_LIB_DLL=C:\ComputingServer\ 
+    PATH=%CS_DLL_DIR%;%PATH% 
   }}}
 
 In alternativa ci si può attaccare al processo Tomcat già avviato da Visual Studio.
