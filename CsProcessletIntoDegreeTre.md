@@ -1,8 +1,5 @@
 == Informazione per inserire le CS Processlet nel WPS di Degree 3 ==
 
-=== Definire una cartella per le DLL del computing server ===
-Gli script copieranno le DLL compiate nella cartella indicata dalla variabile di ambiente: '''CS_LIB_DLL'''
-Supponiamo sia C:\ComputingServer\
 
 === Prerequisiti generali ===
 * Definire una cartella per le DLL del computing server.[[BR]] Gli script copieranno le DLL compiate nella cartella indicata dalla variabile di ambiente: '''CS_LIB_DLL''' [[BR]] Supponiamo sia C:\ComputingServer\
@@ -11,13 +8,6 @@ Supponiamo sia C:\ComputingServer\
 * Installare i [\\www.geoflyer.it\WebRoot_Apache\navionics\3dus\runtime\vcredist_x86.exe "Runtime Microsoft"] 
 
 
-=== Prerequisiti generali ===
-* Definire una cartella per le DLL del computing server
-Gli script copieranno le DLL compiate nella cartella indicata dalla variabile di ambiente: '''CS_LIB_DLL'''
-Supponiamo sia C:\ComputingServer\
-
-* Installare [file:\\dati\PcInstaller\DEVEL\IPP\w_ipp_7.0.2.154_ia32.exe IPP]
-* Installare [file:\\www.geoflyer.it\WebRoot_Apache\navionics\3dus\runtime\vcredist_x86.exe "Runtime Microsoft"] 
 
 === Installazione di Degree in Tomcat ===
 Prerequisiti:
