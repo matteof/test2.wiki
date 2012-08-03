@@ -27,9 +27,9 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
 Lanciare Tomcat nuovamente.
 
-=== Parametri opzionale nel web.xml processorDllName nostre Processlet in Degree ===
+=== Parametri opzionale nel web.xml processorDllName in Degree ===
 
-Parametro '''processorDllName'' di context della servlet deegree nel '''web.xml'''.
+Parametro '''processorDllName''' di context della servlet deegree nel '''web.xml'''.
 Consente di selezionare il nome della dll del Processor da caricare nel '''CsReqListener''' in modo da poter caricare la versione di debug.
 Esempio:
 
