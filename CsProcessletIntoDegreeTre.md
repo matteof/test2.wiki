@@ -5,7 +5,10 @@
 == Installazione == 
 
 === Prerequisiti generali ===
-* Definire una cartella per le DLL del computing server.[[BR]] Gli script copieranno le DLL compiate nella cartella indicata dalla variabile di ambiente: '''CS_LIB_DLL''' [[BR]] Supponiamo sia {{{C:\ComputingServer\}}}
+* Definire una cartella per le DLL del computing server.[[BR]] 
+[[Image(Cattura2.PNG)]]
+
+Gli script copieranno le DLL compiate nella cartella indicata dalla variabile di ambiente: '''CS_LIB_DLL''' [[BR]] Supponiamo sia {{{C:\ComputingServer\}}}
 
 * Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP]
 * Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft"] 
@@ -68,9 +71,9 @@ Installare le DLL di debug.
 === Processor C++ ===
 Per debuggare gli algoritmi e le librerie C++ è possibile lanciare Tomcat dove è installato "degree" con le processlet, in debug, direttemente da VisualStudio.
 
-I parametri vanno da impostare nella dialog di VisualStudio 
 [[Image(Cattura.PNG)]]
-sono, fate attenzione hai PATH:
+
+I parametri vanno da impostare nella dialog di !VisualStudio  sono, fate attenzione hai PATH:
  * Command :[[BR]]
   {{{ 
    "C:\Program Files (x86)\Java\jdk1.6.0_26\bin\java.exe" 
