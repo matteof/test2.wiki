@@ -31,6 +31,12 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
 Lanciare Tomcat nuovamente.
 
+
+=== Configurare un workspace ===
+Copiate un [attachment:workspace.xml] in '''CS_DLL_DIR'''.
+Configurare il workspace con i layer e i path corretti.
+
+
 === Parametro opzionale nel web.xml processorDllName in Degree ===
 
 Parametro '''processorDllName''' di context della servlet deegree nel '''web.xml'''.
