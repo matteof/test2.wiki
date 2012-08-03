@@ -1,12 +1,13 @@
-== Informazione per inserire le CS Processlet nel WPS di Degree 3 ==
-
+= Installare e debuggare le CS Processlet nel WPS di Degree 3 =
 [[TOC(heading="Table of Contents")]]
 
+== Installazione == 
+
 === Prerequisiti generali ===
-* Definire una cartella per le DLL del computing server.[[BR]] Gli script copieranno le DLL compiate nella cartella indicata dalla variabile di ambiente: '''CS_LIB_DLL''' [[BR]] Supponiamo sia C:\ComputingServer\
+* Definire una cartella per le DLL del computing server.[[BR]] Gli script copieranno le DLL compiate nella cartella indicata dalla variabile di ambiente: '''CS_LIB_DLL''' [[BR]] Supponiamo sia {{{C:\ComputingServer\}}}
 
 * Installare [\\dati\PcInstaller\DEVEL\IPP\w_ipp_7.0.2.154_ia32.exe IPP]
-* Installare i [\\www.geoflyer.it\WebRoot_Apache\navionics\3dus\runtime\vcredist_x86.exe "Runtime Microsoft"] 
+* Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft"] 
 
 === Installazione di Degree in Tomcat ===
 Prerequisiti:
@@ -23,22 +24,31 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
 === Installazione nostre Processlet in Degree ===
  * Lanciare il bat per copiare le DLL compilate in '''CS_LIB_DLL'''
- * Copiare da NetBeans le classi: CsReqListener.class, CsReqListener$CsRequestProcessor.class in
+
+(I seguenti passi saranno automatizzati in futuro)
+ * Copiare da NetBeans le classi: CsReqListener.class, CsReqListener$CsRequestProcessor.class in[[BR]]
    ''%CATALINA_HOME%\webapps\deegree-wps-demo-3.0.4\WEB-INF\classes\org\deegree\wps\''
- * Copiare la descrizione dei servizi (ad esempio [attachment:GetZ.xml] e [attachment:GetSlope.xml] ) in 
+
+ * Copiare la descrizione dei servizi (ad esempio [attachment:GetZ.xml] e [attachment:GetSlope.xml] ) in [[BR]]
    ''%CATALINA_HOME%\\webapps\deegree-wps-demo-3.0.4\WEB-INF\workspace\processes\''
+
+ * Copiare la pagina di esempio test [attachment:wpsTest.html] in [[BR]]
+   ''%CATALINA_HOME%\webapps\deegree-wps-demo-3.0.4'' ed accedervi al [http://localhost:8080/deegree-wps-demo-3.0.4/wpsTest.html link]
 
 Lanciare Tomcat nuovamente.
 
 
+== Configurare == 
+
 === Configurare un workspace ===
-Copiate un [attachment:workspace.xml] in '''CS_DLL_DIR'''.
+Copiate un [attachment:workspace.xml] in '''CS_DLL_DIR'''.[[BR]]
 Configurare il workspace con i layer e i path corretti.
 
 
 === Parametro opzionale nel web.xml processorDllName in Degree ===
 
 Parametro '''processorDllName''' di context della servlet deegree nel '''web.xml'''.
+
 Consente di selezionare il nome della dll del Processor da caricare nel '''CsReqListener''' in modo da poter caricare la versione di debug.
 Esempio:
 {{{#!xml
