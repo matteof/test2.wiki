@@ -6,7 +6,7 @@
 === Prerequisiti generali ===
 * Definire una cartella per le DLL del computing server.[[BR]] Gli script copieranno le DLL compiate nella cartella indicata dalla variabile di ambiente: '''CS_LIB_DLL''' [[BR]] Supponiamo sia {{{C:\ComputingServer\}}}
 
-* Installare [\\dati\PcInstaller\DEVEL\IPP\w_ipp_7.0.2.154_ia32.exe IPP]
+* Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP]
 * Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft"] 
 
 === Installazione di Degree in Tomcat ===
