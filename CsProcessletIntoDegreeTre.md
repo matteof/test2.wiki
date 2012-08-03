@@ -1,5 +1,6 @@
 = Installare e debuggare le CS Processlet nel WPS di Degree 3 =
 [[TOC(heading="Table of Contents")]]
+[[BR]]
 
 == Installazione == 
 
@@ -23,10 +24,10 @@ Modifiche effettuate su Tomcat per il deploy:
 Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
 === Installazione nostre Processlet in Degree ===
- * Lanciare il bat per copiare le DLL compilate in '''CS_LIB_DLL'''
+ * Lanciare il bat (trovi i batch in DEVEL/Builder/!ComputingServer/installer/) per copiare le DLL compilate in '''CS_LIB_DLL'''
 
 (I seguenti passi saranno automatizzati in futuro)
- * Copiare da NetBeans le classi: CsReqListener.class, CsReqListener$CsRequestProcessor.class in[[BR]]
+ * Copiare dal build di !NetBeans le classi: !CsReqListener.class, !CsReqListener$CsRequestProcessor.class in[[BR]]
    ''%CATALINA_HOME%\webapps\deegree-wps-demo-3.0.4\WEB-INF\classes\org\deegree\wps\''
 
  * Copiare la descrizione dei servizi (ad esempio [attachment:GetZ.xml] e [attachment:GetSlope.xml] ) in [[BR]]
@@ -35,9 +36,9 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
  * Copiare la pagina di esempio test [attachment:wpsTest.html] in [[BR]]
    ''%CATALINA_HOME%\webapps\deegree-wps-demo-3.0.4'' ed accedervi al [http://localhost:8080/deegree-wps-demo-3.0.4/wpsTest.html link]
 
-Lanciare Tomcat nuovamente.
+ * Lanciare Tomcat nuovamente.
 
-
+[[BR]]
 == Configurare == 
 
 === Configurare un workspace ===
@@ -57,3 +58,32 @@ Esempio:
         <param-value>Processor_dbg</param-value>
 </context-param>
 }}}
+
+
+[[BR]]
+== Debug ==
+
+Installare le DLL di debug.
+
+=== Processor C++ ===
+Per debuggare gli algoritmi e le librerie C++ è possibile lanciare Tomcat dove è installato "degree" con le processlet, in debug, direttemente da VisualStudio.
+
+I parametri vanno da impostare nella dialog di VisualStudio 
+[[Image(Cattura.PNG)]]
+sono, fate attenzione hai PATH:
+ * Command :[[BR]]
+  {{{ 
+   "C:\Program Files (x86)\Java\jdk1.6.0_26\bin\java.exe" 
+   }}}
+ * Command Arguments (senza a capo):[[BR]]
+  {{{ 
+-Djava.util.logging.config.file="C:\apache_software_foundation\Tomcat_7.0.11\conf\logging.properties" -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager  -agentlib:jdwp=transport=dt_shmem,address=tomcat_shared_memory_id,server=y,suspend=n  -Djava.endorsed.dirs="C:\apache_software_foundation\Tomcat_7.0.11\endorsed" -classpath "C:\apache_software_foundation\Tomcat_7.0.11\bin\bootstrap.jar;C:\apache_software_foundation\Tomcat_7.0.11\bin\tomcat-juli.jar" -Dcatalina.base="C:\apache_software_foundation\Tomcat_7.0.11" -Dcatalina.home="C:\apache_software_foundation\Tomcat_7.0.11" -Djava.io.tmpdir="C:\apache_software_foundation\Tomcat_7.0.11\temp" org.apache.catalina.startup.Bootstrap  start 
+   }}}
+ * Environment:[[BR]]
+  {{{
+    PATH=%CS_DLL_DIR%;%PATH% 
+    CS_LIB_DLL=C:\ComputingServer\ 
+  }}}
+
+In alternativa ci si può attaccare al processo Tomcat già avviato da Visual Studio.
+
