@@ -41,6 +41,64 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
  * Lanciare Tomcat nuovamente.
 
+=== Problemi di Cross domain scripting === 
+
+Per evitare problemi di Cross domain scripting si può installare il [attachment: cors-filter-1.2.1.jar "CORS Filter"] configurando il web.xml di Degree in maniera opportuna, aggiungere i seguenti nodi:
+
+{{{
+		<filter>
+		<!-- The CORS filter with parameters -->
+		<filter-name>CORS</filter-name>
+		<filter-class>com.thetransactioncompany.cors.CORSFilter</filter-class>
+		
+		<!-- Note: All parameters are options, if ommitted CORS Filter
+		     will fall back to the respective default values.
+		  -->
+		<init-param>
+			<param-name>cors.allowGenericHttpRequests</param-name>
+			<param-value>true</param-value>
+		</init-param>
+		
+		<init-param>
+			<param-name>cors.allowOrigin</param-name>
+			<param-value>*</param-value>
+		</init-param>
+		
+		<init-param>
+			<param-name>cors.supportedMethods</param-name>
+			<param-value>GET, HEAD, POST, OPTIONS</param-value>
+		</init-param>
+		
+		<init-param>
+			<param-name>cors.supportedHeaders</param-name>
+			<param-value>Content-Type, soapaction, X-Requested-With, Origin, Accept</param-value>
+		</init-param>
+		
+		<init-param>
+			<param-name>cors.exposedHeaders</param-name>
+			<param-value>X-Test-1, X-Test-2</param-value>
+		</init-param>
+		
+		<init-param>
+			<param-name>cors.supportsCredentials</param-name>
+			<param-value>true</param-value>
+		</init-param>
+		
+		<init-param>
+			<param-name>cors.maxAge</param-name>
+			<param-value>3600</param-value>
+		</init-param>
+
+	</filter>
+
+	<filter-mapping>
+		<!-- CORS Filter mapping -->
+		<filter-name>CORS</filter-name>
+		<url-pattern>/*</url-pattern>
+	</filter-mapping>
+	
+}}}
+
 [[BR]]
 == Configurare == 
 
