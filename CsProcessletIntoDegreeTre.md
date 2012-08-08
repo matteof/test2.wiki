@@ -127,7 +127,11 @@ Esempio:
 Installare le DLL di debug.
 
 == testprocessor ==
-Nell'environment aggiungere: PATH=%CS_DLL_DIR%:%PATH%
+Nell'environment aggiungere (vedi immagine successiva): 
+  {{{
+    CS_LIB_DLL=C:\ComputingServer\ 
+    PATH=%CS_DLL_DIR%;%PATH% 
+  }}}
 
 
 === Processor C++ ===
