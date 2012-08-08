@@ -126,6 +126,10 @@ Esempio:
 
 Installare le DLL di debug.
 
+== testprocessor ==
+Nell'environment aggiungere: PATH=%CS_DLL_DIR%:%PATH%
+
+
 === Processor C++ ===
 Per debuggare gli algoritmi e le librerie C++ è possibile lanciare Tomcat dove è installato "degree" con le processlet, in debug, direttemente da VisualStudio.
 
