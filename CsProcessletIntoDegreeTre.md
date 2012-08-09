@@ -30,16 +30,25 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
  * Lanciare il bat (trovi i batch in DEVEL/Builder/!ComputingServer/installer/) per copiare le DLL compilate in '''CS_LIB_DLL'''
 
 (I seguenti passi saranno automatizzati in futuro)
- * Copiare dal build di !NetBeans le classi: !CsReqListener.class, !CsReqListener$CsRequestProcessor.class in[[BR]]
+ * Compilare in !NetBeanss il progetto: '''proc_degree3'''
+
+ * Copiare dal build di '''proc_degree3''' le classi: !CsReqListener.class, !CsReqListener$!CsRequestProcessor.class in[[BR]]
    ''%CATALINA_HOME%\webapps\deegree-wps-demo-3.0.4\WEB-INF\classes\org\deegree\wps\''
 
- * Copiare la descrizione dei servizi (ad esempio [attachment:GetZ.xml] e [attachment:GetSlope.xml] ) in [[BR]]
+ * Eliminare (per pulizia e chiarezza) i servizi già definiti in Degree, spostando/eliminando gli .xml presenti in[[BR]]:
    ''%CATALINA_HOME%\\webapps\deegree-wps-demo-3.0.4\WEB-INF\workspace\processes\''
 
- * Copiare la pagina di esempio test [attachment:wpsTest.html] in [[BR]]
-   ''%CATALINA_HOME%\webapps\deegree-wps-demo-3.0.4'' ed accedervi al [http://localhost:8080/deegree-wps-demo-3.0.4/wpsTest.html link]
+ * Copiare la descrizione dei servizi da noi generati dalla cartella principale del progetto '''proc_degree3''' (ad esempio i file !GetZ.xml e !GetSlope.xml] ) in:[[BR]]
+   ''%CATALINA_HOME%\\webapps\deegree-wps-demo-3.0.4\WEB-INF\workspace\processes\''
 
  * Lanciare Tomcat nuovamente.
+
+ * Impostare il filtro CORS (vedi paragrafo successivo).
+
+ * Compilare in !NetBeanss il progetto: '''DbMAP_CsWps'''
+
+ * Test l'URL, la GetCapabilities e la DescribeProcess dall'index.jsp, i servizi potrebbe non essere funzionanti ancora.
+
 
 === Problemi di Cross domain scripting === 
 
@@ -105,6 +114,7 @@ Per evitare problemi di Cross domain scripting si può installare il [attachment
 === Configurare un workspace ===
 Copiate un [attachment:workspace.xml] in '''CS_DLL_DIR'''.[[BR]]
 Configurare il workspace con i layer e i path corretti.
+
 
 
 === Parametro opzionale nel web.xml processorDllName in Degree ===
