@@ -26,8 +26,19 @@ Modifiche effettuate su Tomcat per il deploy:
 
 Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
+=== Compilazione delle nostre Processlet (ComputingServer) ===
+
+ * Scaricare da SVN il progetto:
+  http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12
+
+ * Apri la soluzione "testprocessor":
+   D:\DEVEL\BUILDER\ComputingServer_18.06.12\components\Processor\test\testprocessor.sln
+
+ * Compilare "Processor" oppure "testprocessor".
+ 
+ * Automaticamente nel Custom Build Step, installa le DLL per il server DLLs in %CS_DLL_DIR%, controllare gli errori di copia e di compilazione. 
+
 === Installazione nostre Processlet in Degree ===
- * Lanciare il bat (trovi i batch in DEVEL/Builder/!ComputingServer/installer/) per copiare le DLL compilate in '''CS_LIB_DLL'''
 
 (I seguenti passi saranno automatizzati in futuro)
  * Compilare in !NetBeanss il progetto: '''proc_degree3'''
@@ -47,7 +58,7 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
  * Compilare in !NetBeanss il progetto: '''DbMAP_CsWps'''
 
- * Test l'URL, la GetCapabilities e la DescribeProcess dall'index.jsp, i servizi potrebbe non essere funzionanti ancora.
+ * Test l'URL, la GetCapabilities e la DescribeProcess dall'index.jsp.
 
 
 === Problemi di Cross domain scripting === 
