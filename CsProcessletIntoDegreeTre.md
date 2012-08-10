@@ -150,7 +150,7 @@ Installare le DLL di debug.
 == testprocessor ==
 Nell'environment aggiungere (vedi immagine successiva): 
   {{{
-    CS_LIB_DLL=C:\ComputingServer\ 
+    CS_DLL_DIR=C:\ComputingServer\ 
     PATH=%CS_DLL_DIR%;%PATH% 
   }}}
 
@@ -171,9 +171,8 @@ I parametri vanno da impostare nella dialog di !VisualStudio  sono, fate attenzi
    }}}
  * Environment:[[BR]]
   {{{
-    CS_LIB_DLL=C:\ComputingServer\ 
+    CS_DLL_DIR=C:\ComputingServer\ 
     PATH=%CS_DLL_DIR%;%PATH% 
   }}}
 
 In alternativa ci si può attaccare al processo Tomcat già avviato da Visual Studio.
-
