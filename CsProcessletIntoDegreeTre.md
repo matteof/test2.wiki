@@ -155,8 +155,11 @@ Nell'environment aggiungere (vedi immagine successiva):
   }}}
 
 
-=== Processor C++ ===
-Per debuggare gli algoritmi e le librerie C++ è possibile lanciare Tomcat dove è installato "degree" con le processlet, in debug, direttemente da VisualStudio.
+=== DeployCs ===
+Il progetto (vcproj) DeployCs nella soluzione "testprocessor" si occupa di:
+- compilare tutte le librerie per il 3D Image Server (Cs)
+- copiare le librerie in CS_DLL_DIR
+- se configurato oppurtunamente permette di debuggare gli algoritmi e le librerie C++, lanciando il server Tomcat contenente "degree" e le processlet, in debug, direttemente da VisualStudio.
 
 [[Image(Cattura.PNG)]]
 
