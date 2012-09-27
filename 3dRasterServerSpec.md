@@ -6,8 +6,8 @@
 [[BR]]
 
 === Indicazioni informali ===
- * [attachment:3D server Requisiti new.docx] 
- * [attachment:Modello dati 3D Server.docx]
+ * [attachment:"3D server Requisiti new.docx"] 
+ * [attachment:"Modello dati 3D Server.docx"]
 === Prime specifiche ===
  * [attachment:3DRasterServer_23.05.12.docx] 
 === Integrazioni informali ===
@@ -16,4 +16,9 @@
 [[BR]]
 
 == Pianificazione ==
- * [attachment:3DRasterServer_Planning_22.06.2012.docx] 
+ * [attachment:3DRasterServer_Planning_22.06.2012.docx]
+
+[[BR]]
+[[BR]]
+[[BR]]
+
