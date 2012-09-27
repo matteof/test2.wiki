@@ -1,0 +1,64 @@
+= Librerie del 3D Raster Server =
+
+== Formato DbMAPRaster ==
+
+Cominciando dal basso livello è possibile trovare la libreria (DLL) del nuovo formato in
+<repo>\formats\DbMAPRaster\
+
+Tale libreria è ben documentata oltre ai documenti inviati da te inviati per definire i requisiti (vedi email e trac) ci sono:
+- documentazione delle API in Doxygen (generata automaticamente con la configurazione <repo>\formats\DbMAPRaster\doc\Doxyfile )
+- documentazione del formato DB ( <repo>\formats\DbMAPRaster\doc\Doxyfile\FormatoRaster_3DRasterServer_v103.doc).
+
+== !GeoRasterLib == 
+
+La libreria di base per l'accesso, la copia, la modifica delle immagini georeferenziatesi chiama '''!GeoRasterLib''', è composta da un insieme di DLL.
+
+Le funzionalità che lavorano direttamente sulle immagini sono definite nella libreria base '''!RasterLib'''.
+Le immagini nelle !RasterLib sono tilate ed hanno le piramidi, per efficienza di visualizzazione e per poter supportare dimensioni di lavoro che non entrano in memoria.
+La libreria gestisce la cache delle immagini in memoria, caricamento e rilascio di tile, il caricamento e la cre!azione delle piramidi.
+La RasterLib fornisce accesso diretto ai pixel delle immagini, la copia delle immagini, operazioni di maschera e di filtro sulle immagini, operazioni di ridimensionamento (anche con trasformazioni arbitrarie, Remap) con interpolazione (nearest neighbour, bilineare, bicubica), operazioni matematiche su immagini (somma, differenza, moltiplicazione, media, ecc. pixel a pixel), operazione di trasformazione su intere immagini (semplici shift, lineari e affini).
+Inoltre la !RasterLib mette a disposizioni strutture e classi di utilità fondamentali per scrivere algoritmi che elaborano le immagini: CImageRectizer, CImageBuffer.
+
+L'accesso ai formati supportati direttamente avviene tramite '''!GeoDrivers'''; tali driver sono plugin estendibili, caricati a runtime (quindi possono essere distribuiti a seconda delle esigenze), per l'accesso ai dati di immagini georiferite. In questo momento nel repository sono presenti, il driver per il formato !DbMAPRaster, !GeoTiff e GBR (quello del DbMAP/GeoBuilder). Questo non significa che non si possono importare altri formati (cfr. ImportLib).
+
+Fa inoltre parte del pacchetto !GeoRasterLib, la libreria '''!ProjectionLib''', che consente la trasformazione di coordinate tra tutte le proiezioni supportate da proj4 (lista).
+
+La libreria GeoRasterLib unisce le librerie sopra descritte e fornisce ulteriori funzionalità per lavorare su immagini georeferenziate.
+
+La documentazione di questa importante libreria non è disponibile.
+
+== !RasterEdit == 
+Libreria basata sulla GeoRasterLib, è una DLL che fornisce funzioni di alto livello per modificare le DEM.
+
+== !ImportLib == 
+Libreria basata sulla GeoRasterLib e GDAL, è una DLL che fornisce funzioni  di alto livello per importare raster nei formati nativi della GeoRasaterLib a partire da tutti i formati supportati dalla libreria GDAL (e.g. GeoTiff, Oracle Georaster, Ascii Grid, Surfer Grid, ecc....).
+
+== DbMAPRasterImporter == 
+Un applicativo C++, con interfaccia grafica sviluppata in Qt, che utilizza direttamente la libreria di formato DbMAPRaster per accedere ai raster nel DB e la DLL ImportLib per importare DEM da altri formati al nostro proprietario.
+
+Le immagini attualmente supportate e importate nel DB sono solo DEM, anche se il formato prevede la possibilità di inserire immagini di altro tipo.
+
+
+== Processor == 
+Questa libreria (DLL) è alla base del sistema delle richieste e degli algoritmi plugin.
+Definisce un workspace, ossia l'insieme di risorse su cui gli algoritmi possono lavorare (attualmente le risorse sono DEM), definisce un modello estendibile per le richieste (classe base RequestContext), definisce la classe base da cui devono derivare tutti gli algoritmi (plugin con capacità di processing che possono essere caricati runtime) e implementa un sistema di registrazione degli  algoritmi e di arbitraggio (CAlgoAuthority).
+I parametri in input e output alle richieste possono essere di vario tipo (ad esempio stringhe, interi, vettoriali, ecc.) e la libreria fornisce delle utility per il parsing delle richieste.
+
+Le librerie che effettuano il processing sono chiamate Algos e vengono caricate runtime, in pratica tali algoritmi sono disponibili e ben descritti dagli XML del WPS;
+riportiamo brevemente le librerie plugin e gli algoritmi che implementano:
+
+ * '''!DemAlgos''', implementa gli algoritmi di elaborazione delle DEM, utilizza tra l'altro la libreria RasterEdit:
+    - SetZRect
+    - SetZOnPolygon
+    - SetZOnLine
+    - SetProfileOnLineAlgo
+    - RewindToTime
+    - SetDateTime
+    - GetZ
+    - GetSlope
+    - GetMap (effettua la rasterizzazione)
+    - GetProfile
+
+ * '''!MetaDataAlgos''', implementa gli algoritmi per ottenere i metadati delle risorse nel workspace:
+    - GetLayers
+    - GetDateTime
