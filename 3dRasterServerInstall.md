@@ -4,17 +4,19 @@
 
 == Pacchetti da scaricare ==
 
+ I pacchetti non sono ancora nel nostro sistema di rilasci con versionamento (apprelease), perché la versione è preliminare. In futuro saranno spostati.
+
 === Librerie ===
- * [http://www.geoflyer.it DLL 3D Raster Server]
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsLibDll.rar DLL 3D Raster Server]
 === Servlet ===
- * [http://www.geoflyer.it 3D Raster Servlet]
- * [http://www.geoflyer.it Applicativo web di test]
+ * [http://www.geoflyer.it/abaco/3drasterserver/3dRasterServer_deegree-3.0.4.war 3D Raster Servlet]
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps.war Applicativo web di test]
 === Database ===
  * [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format.backup "Dal repository SVN"]
  * [attachment:Raster_Format.backup "Come attachment"] (attenzione potrebbe non essere aggiornato)
 
 === Dati di esempio ===
- * TODO
+ * [http://www.geoflyer.it/abaco/3drasterserver/Dem_Toscana 32m.tif "DEM Toscana 32m"] (dati riservati)
  
 [[BR]][[BR]]
 
