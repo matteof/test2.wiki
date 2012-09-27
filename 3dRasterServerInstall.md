@@ -74,9 +74,7 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
  * Lanciare pgAdmin (parte del bundle postgres)
  * Creare un database Postgres (non da template PostGIS)
  * Effettuare il restore di "Raster_Format.backup"
-
-=== Aggiornare DB Raster_Format ===
- Solo in caso di nuove versioni
+Aggiornare DB Raster_Format, solo in caso di nuove versioni
  * Lanciare pgAdmin (parte del bundle postgres)
  * Update the database tables with the script: "tables_v102.sql"
 
@@ -95,3 +93,6 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
 == Programma di test ==
  * Accedere all'applicativo web di test [http://localhost:8080/DbMAP_CsWps/]
+
+
+[[BR]][[BR]]
