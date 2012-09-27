@@ -3,14 +3,15 @@ All information contained in this site is privileged, confidential, reserved and
 If you have reached this site in error, please notify the webadmin immediately and leave the site.[[BR]]
 Any unauthorized use of the contents of this site is prohibited.''[[BR]][[BR]]
 
-[[TOC(heading="Table of Contents")]]
 
 = 3D Raster Server =
 
  * [wiki:3dRasterServerSpec Specifiche e documenti] di planning del progetto 3D Raster Server.
  * [wiki:CsProcessletIntoDegreeTre Istruzioni di installazione] 
 
- 
+[[BR]]
+[[BR]]
+
 = Computing Server Project =
 
 Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
