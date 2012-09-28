@@ -9,8 +9,8 @@
 === Librerie ===
  * [http://www.geoflyer.it/abaco/3drasterserver/CsLibDll.rar DLL 3D Raster Server]
 === Servlet ===
- * [http://www.geoflyer.it/abaco/3drasterserver/3dRasterServer_deegree-3.0.4.war 3D Raster Servlet]
- * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps.war Applicativo web di test]
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_0.9.0.rar 3D Raster Servlet]
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_0.9.0.rar Applicativo web di test]
 === Database ===
  * [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format.backup "Dal repository SVN"]
  * [attachment:Raster_Format.backup "Come attachment"] (attenzione potrebbe non essere aggiornato)
