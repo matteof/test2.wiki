@@ -88,6 +88,7 @@ Aggiornare DB Raster_Format, solo in caso di nuove versioni
 === Creare un workspace ===
  * Copiate un [attachment:workspace.xml] in '''CS_DLL_DIR'''.[[BR]]
  * Configurare il workspace con i layer e i path corretti, utilizzare il DbMAPRasterImporter per le informazioni necessarie.
+ * Per caricare uno workspace occorre riavviare Tomcat (al momento).
 
 [[BR]][[BR]]
 
