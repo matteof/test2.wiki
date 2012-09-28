@@ -21,7 +21,7 @@
 [[BR]][[BR]]
 
 == Prerequisiti di sistema == 
-=== Cartella CS_LIB_DLL ===
+=== Cartella CS_DLL_DIR ===
  * Definire una cartella per le DLL del 3D Raster Server.[[BR]]
  Supponiamo sia {{{C:\ComputingServer\}}}
 
@@ -46,7 +46,7 @@ Prerequisiti
 
 === Configurazione Tomcat ===
 Modifiche effettuate su Tomcat per il deploy:
- * Cartella "bin": aggiunto uno start.bat con indicazione delle cartelle JAVA_HOME (oppure JRE_HOME) e CS_LIB_DLL: [attachment:start.bat]
+ * Cartella "bin": aggiunto uno start.bat con indicazione delle cartelle JAVA_HOME (oppure JRE_HOME) e CS_DLL_DIR: [attachment:start.bat]
  * Modificati gli attributi delle cartelle "work" e "webapps": tolto solo lettura, e acconsentito accesso/controllo a tutti gli utenti.
 
 Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
@@ -79,7 +79,7 @@ Aggiornare DB Raster_Format, solo in caso di nuove versioni
  * Update the database tables with the script: "tables_v102.sql"
 
 === DbMAPRasterImporter ===
- * Eseguire il programma DbMAPRasterImporter, in CS_LIB_DLL
+ * Eseguire il programma DbMAPRasterImporter, in CS_DLL_DIR
  * L'interfaccia grafica serve a gestire i raster e importare nel DB ''Raster_Format''.
  * "File->Connect DB", connettersi al DB ''Raster_Format''
  * "Raster->Import", importare i dati di esempio
