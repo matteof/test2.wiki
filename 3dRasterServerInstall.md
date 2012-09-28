@@ -34,7 +34,7 @@
 === DLL distribuite da terza parti ===
 * Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP]
 * Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft"] 
-* Installare [http://www.postgresql.org/download/ "Postgres 32bit"] con estensione PostGIS [http://postgis.refractions.net/download/windows/#postgis-installers "PostGIS 32bit"]
+* Installare [http://www.postgresql.org/download/ "Postgres 9.x 32bit"] con estensione PostGIS [http://postgis.refractions.net/download/windows/pg91/postgis-pg91-setup-1.5.4-2.exe "PostGIS 32bit"]
 
 [[BR]][[BR]]
 
