@@ -12,8 +12,8 @@
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_0.9.0.rar 3D Raster Servlet]
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_0.9.0.rar Applicativo web di test]
 === Database ===
- * [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format.backup "Dal repository SVN"]
- * [attachment:Raster_Format.backup "Come attachment"] (attenzione potrebbe non essere aggiornato)
+ * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format.backup "Dal repository SVN"]
+ * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/ "Documentazione formato"]
 
 === Dati di esempio ===
  * [http://www.geoflyer.it/abaco/3drasterserver/Dem_Toscana 32m.tif "DEM Toscana 32m"] (dati riservati)
