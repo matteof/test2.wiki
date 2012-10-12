@@ -26,11 +26,11 @@ Questa sezione contiene documentazione di design del progetto '''Computing Serve
 
 [wiki:MinutesOfMeetings "> Minutes of Meetings"]
 
-[wiki:PixImage "> CPixImage class documentation"]
+[wiki:GeoRasterLib" > Contiene documenti di design e altra documentazione utile per la libreria 'GeoRasterLib' e le relative librerie di supporto ('RasterLib', 'ProjectionLib'). 
+
 
 [wiki:Processor "> Processor and Algos DLLs"]
 
-[wiki:Diagrams "> Diagrams"]
 
 
 [[BR]]
