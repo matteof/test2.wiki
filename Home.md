@@ -28,7 +28,7 @@ Questa sezione contiene documentazione di design del progetto '''Computing Serve
 
 - [wiki:GeoRasterLib "> GeoRasterLib"]: contiene documenti di design e altra documentazione utile per la libreria !GeoRasterLib e le relative librerie di supporto (!RasterLib, !ProjectionLib). 
 
-- [wiki:DbMAP3D Raster "> DbMAP3D Raster"]. 
+- [wiki:DbMAP3DRaster "> DbMAP3D Raster"]. 
 
 - [wiki:Processor "> Processor and Algos DLLs"].
 
