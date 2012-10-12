@@ -2,6 +2,7 @@
 = Documenti 3D Raster Server =
 [[BR]]
 
+Questa pagina contiene documenti iniziali orientativi e specifiche generali. 
 
 == Requisiti di prodotto ==
 [[BR]]
