@@ -10,3 +10,11 @@ Questa sezione contiene documenti di design e altra documentazione utile per la 
 [wiki:PixImage "> CPixImage class documentation"]
 
 [wiki:Diagrams "> Diagrams"]
+
+
+[[BR]]
+[[BR]]
+
+= Support libraries =
+
+[wiki:IppDocumentation "> Ipp documentation"]
