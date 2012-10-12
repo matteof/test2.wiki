@@ -20,7 +20,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 [[BR]]
 [[BR]]
 
-= Computing Server Project =
+= Computing Server: Design =
 
 Questa sezione contiene documentazione di design del progetto '''Computing Server''' e di tutte le librerie che lo compongono. [[BR]]
 
@@ -28,7 +28,9 @@ Questa sezione contiene documentazione di design del progetto '''Computing Serve
 
 - [wiki:GeoRasterLib "> GeoRasterLib"]: contiene documenti di design e altra documentazione utile per la libreria !GeoRasterLib e le relative librerie di supporto (!RasterLib, !ProjectionLib). 
 
-- [wiki:Processor "> Processor and Algos DLLs"]
+- [wiki:DbMAP3D Raster "> DbMAP3D Raster"]. 
+
+- [wiki:Processor "> Processor and Algos DLLs"].
 
 
 
@@ -41,5 +43,4 @@ Questa sezione contiene documentazione di design del progetto '''Computing Serve
 
 [[BR]]
 [[BR]]
-
 
