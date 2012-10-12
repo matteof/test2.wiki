@@ -34,13 +34,4 @@ Questa sezione contiene documentazione di design del progetto '''Computing Serve
 
 
 
-[[BR]]
-[[BR]]
-
-= Support libraries =
-
-[wiki:IppDocumentation "> Ipp documentation"]
-
-[[BR]]
-[[BR]]
 
