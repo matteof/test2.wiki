@@ -26,7 +26,7 @@ Questa sezione contiene documentazione di design del progetto '''Computing Serve
 
 - [wiki:MinutesOfMeetings "> Minutes of Meetings"]
 
-- [wiki:GeoRasterLib "> GeoRasterLib"] Contiene documenti di design e altra documentazione utile per la libreria !GeoRasterLib e le relative librerie di supporto (!RasterLib, !ProjectionLib). 
+- [wiki:GeoRasterLib "> GeoRasterLib"]: contiene documenti di design e altra documentazione utile per la libreria !GeoRasterLib e le relative librerie di supporto (!RasterLib, !ProjectionLib). 
 
 - [wiki:Processor "> Processor and Algos DLLs"]
 
