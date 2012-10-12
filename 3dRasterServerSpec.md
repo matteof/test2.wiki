@@ -11,15 +11,15 @@
  * [attachment:"Modello dati 3D Server.docx"]
 === Prime specifiche ===
  * [attachment:3DRasterServer_23.05.12.docx] 
-=== Integrazioni informali ===
- * [attachment:INTEGRAZIONI_3DRasterServer_10.09.2012.docx]
-[[BR]]
+
 [[BR]]
 
 == Pianificazione ==
- * [attachment:3DRasterServer_Planning_22.06.2012.docx]
+ * [attachment:3DRasterServer_Planning_22.06.2012.docx] [[BR]]
+   Inviato da Oreste Tommasi a Alberto Iori.
+   
+[[BR]]
 
-[[BR]]
-[[BR]]
-[[BR]]
-
+=== Ulteriori richieste informali di integrazioni ===
+ * [attachment:INTEGRAZIONI_3DRasterServer_10.09.2012.docx] [[BR]] 
+   Documento inviato da Alberto Iori.
