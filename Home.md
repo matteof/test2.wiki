@@ -22,7 +22,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 = Computing Server Project =
 
-Questa e' la pagina ufficiale del progetto '''Computing Server'''. [[BR]]
+Questa sezione contiene documentazione di design del progetto '''Computing Server''' e di tutte le librerie che lo compongono. [[BR]]
 
 [wiki:MinutesOfMeetings "> Minutes of Meetings"]
 
