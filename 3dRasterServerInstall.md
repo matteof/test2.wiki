@@ -7,8 +7,8 @@
  I pacchetti non sono ancora nel nostro sistema di rilasci con versionamento (apprelease), perché la versione è preliminare. In futuro saranno spostati.
 
 === Librerie ===
- * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.0.rar DLL 3D Raster Server]
- * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.5.rar DLL 3D Raster Server con integrazione 3dtk/builder3d ]
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.0.rar DLL 3D Raster Server (0.9.0)]
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.5.rar DLL 3D Raster Server (0.9.5) con integrazione 3dtk/builder3d ]
 
 
 === Servlet ===
