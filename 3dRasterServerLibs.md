@@ -38,8 +38,7 @@ Libreria basata sulla GeoRasterLib e GDAL, è una DLL che fornisce funzioni  di 
 
 
 == 3dToolKit == 
-
-'''TODO'''
+Libreria che fornisce l'acceso e semplici funzionalita' di analisi delle mesh provenienti da dataset prodotti dal DbMapBuilder e dai nuovi dataset prodotti al volo dalla DEM basati su Database.
 
 
 == DbMAPRasterImporter == 
