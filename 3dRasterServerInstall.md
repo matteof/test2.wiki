@@ -80,6 +80,10 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 Aggiornare DB Raster_Format, solo in caso di nuove versioni
  * Lanciare pgAdmin (parte del bundle postgres)
  * Update the database tables with the script: "tables_v102.sql"
+ * Update the database tables with the script: "tables_v103.sql"
+ * Update the database tables with the script: "updateTables_v1.1.0.sql"
+ * Update the database tables with the script: "updateTables_v1.1.1.sql"
+
 
 === DbMAPRasterImporter ===
  * Eseguire il programma DbMAPRasterImporter, in CS_DLL_DIR
