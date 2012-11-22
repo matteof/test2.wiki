@@ -36,6 +36,12 @@ Libreria basata sulla GeoRasterLib, è una DLL che fornisce funzioni di alto liv
 == !ImportLib == 
 Libreria basata sulla GeoRasterLib e GDAL, è una DLL che fornisce funzioni  di alto livello per importare raster nei formati nativi della GeoRasaterLib a partire da tutti i formati supportati dalla libreria GDAL (e.g. GeoTiff, Oracle Georaster, Ascii Grid, Surfer Grid, ecc....).
 
+
+== !3dToolKit == 
+
+'''TODO'''
+
+
 == DbMAPRasterImporter == 
 Un applicativo C++, con interfaccia grafica sviluppata in Qt, che utilizza direttamente la libreria di formato DbMAPRaster per accedere ai raster nel DB e la DLL ImportLib per importare DEM da altri formati al nostro proprietario.
 
