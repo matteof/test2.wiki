@@ -37,7 +37,7 @@ Libreria basata sulla GeoRasterLib, è una DLL che fornisce funzioni di alto liv
 Libreria basata sulla GeoRasterLib e GDAL, è una DLL che fornisce funzioni  di alto livello per importare raster nei formati nativi della GeoRasaterLib a partire da tutti i formati supportati dalla libreria GDAL (e.g. GeoTiff, Oracle Georaster, Ascii Grid, Surfer Grid, ecc....).
 
 
-== !3dToolKit == 
+== 3dToolKit == 
 
 '''TODO'''
 
