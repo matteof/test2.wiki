@@ -73,16 +73,14 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
 == Importare 3D Rasters ==
 
-=== Creare DB Raster_Format ===
+=== DB Raster_Format ===
+
+Creare DB Raster_Format:
  * Lanciare pgAdmin (parte del bundle postgres)
  * Creare un database Postgres (non da template PostGIS)
  * Effettuare il restore di "Raster_Format.backup"
 Aggiornare DB Raster_Format, solo in caso di nuove versioni
- * Lanciare pgAdmin (parte del bundle postgres)
- * Update the database tables with the script: "tables_v102.sql"
- * Update the database tables with the script: "tables_v103.sql"
- * Update the database tables with the script: "updateTables_v1.1.0.sql"
- * Update the database tables with the script: "updateTables_v1.1.1.sql"
+ * Update the database tables with the script: "updateTables_vX.X.X.sql"
 
 
 === DbMAPRasterImporter ===
