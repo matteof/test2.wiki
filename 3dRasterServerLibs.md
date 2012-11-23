@@ -2,15 +2,36 @@
 Questa pagina contiene una sommaria descrizione delle varie librerie che compongono il 3D Raster Server.
 
 [[BR]]
+== Introduzione ==
+Il 3D Raster Server si inserisce in un contesto ampio. Nasce per la gestione storicizzata di DEM (ossia dei raster 3D) e per la loro modifica con procedure server; questo ha portato alla definizione di un formato su DB.
+
+Il formato è accessibile direttamente tramite una DLL di formato, e tramite la !GeoRasterLib, che permette 'varie operazioni' sui raster.[[BR]]
+Utilizzando queste operazioni sono state implementate alcune DLL (Algos) di modifica/aggiornamento/interrogazione delle DEM, che rispettano un protocollo C++ che ne permette la registrazione in una libreria di gestione multithreaded (Processor).
+Il Processor, ossia tutte gli algoritmi a lui collegati, sono esposti tramite WPS, implementato a partire da un server opensource Degree; in pratica abbiamo scritto due classi di bridge tra protocollo WPS e DLL ed inserite in Degree.[[BR]]
+Per caricare i dati, operazione possibile anche tramite server, ma "inefficiente", abbiamo realizzato un programma DbMAPImporter.
+
+Inoltre una libreria permette di generare "al volo" la mesh a partire dal raster della DEM e da uno degli "errori"; tale libreria è il ponte per 3dToolkit aggiornato che riesce quindi ad accedere ai nuovi dati 3D. 
+In futuro sarà possibile restituire la mesh anche in formato standard OGC.
+
+Le librerie di base sono solide, testate e verificate in progetti che lavorano da un anno anche su ingenti quantità di dati (20TB).
+Le librerie di elaborazione (algos) sono adattamenti di algoritmi che abbiamo sviluppato negli anni (alcune presenti nel GeoBuilder dal 2006).
+La libreria di generazione "al volo" della mesh è di nuova concezione, ma utilizza algoritmi sviluppati nel 2004 internamente e per Navionics.
+Le librerie di gestione, instradamento dei processi alcune sono dell'anno scorso, altre nascono nell'integrazione con il WPS.
+Il 3dToolkit è una libreria matura (3 anni) a cui sono state aggiunte poche nuove funzioni per interfacciarsi con il nuovo formato.
+
+
+----
+Segue una breve descrizione delle librerie a partire dal basso livello per arrivare al server.
+
 
 == Formato DbMAPRaster ==
 
 Cominciando dal basso livello è possibile trovare la libreria (DLL) del nuovo formato in
-<repo>\formats\DbMAPRaster\
+[source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster <repo>\formats\DbMAPRaster\]
 
 Tale libreria è ben documentata oltre ai documenti inviati da te inviati per definire i requisiti (vedi email e trac) ci sono:
-- documentazione delle API in Doxygen (generata automaticamente con la configurazione <repo>\formats\DbMAPRaster\doc\Doxyfile )
-- documentazione del formato DB ( <repo>\formats\DbMAPRaster\doc\Doxyfile\FormatoRaster_3DRasterServer_v103.doc).
+- documentazione delle API in Doxygen (generata automaticamente con la configurazione [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/Doxyfile <repo>\formats\DbMAPRaster\doc\Doxyfile] )
+- documentazione del formato DB ( [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc <repo>\formats\DbMAPRaster\doc\FormatoRaster_3DRasterServer_vXXX.doc] ).
 
 == !GeoRasterLib == 
 
@@ -26,15 +47,15 @@ L'accesso ai formati supportati direttamente avviene tramite '''!GeoDrivers'''; 
 
 Fa inoltre parte del pacchetto !GeoRasterLib, la libreria '''!ProjectionLib''', che consente la trasformazione di coordinate tra tutte le proiezioni supportate da proj4 (lista).
 
-La libreria GeoRasterLib unisce le librerie sopra descritte e fornisce ulteriori funzionalità per lavorare su immagini georeferenziate.
+La libreria !GeoRasterLib unisce le librerie sopra descritte e fornisce ulteriori funzionalità per lavorare su immagini georeferenziate.
 
 La documentazione di questa importante libreria non è disponibile.
 
 == !RasterEdit == 
-Libreria basata sulla GeoRasterLib, è una DLL che fornisce funzioni di alto livello per modificare le DEM.
+Libreria basata sulla !GeoRasterLib, è una DLL che fornisce funzioni di alto livello per modificare le DEM.
 
 == !ImportLib == 
-Libreria basata sulla GeoRasterLib e GDAL, è una DLL che fornisce funzioni  di alto livello per importare raster nei formati nativi della GeoRasaterLib a partire da tutti i formati supportati dalla libreria GDAL (e.g. GeoTiff, Oracle Georaster, Ascii Grid, Surfer Grid, ecc....).
+Libreria basata sulla !GeoRasterLib e GDAL, è una DLL che fornisce funzioni  di alto livello per importare raster nei formati nativi della !GeoRasterLib a partire da tutti i formati supportati dalla libreria GDAL (e.g. GeoTiff, Oracle Georaster, Ascii Grid, Surfer Grid, ecc....).
 
 
 == 3dToolKit == 
@@ -42,7 +63,7 @@ Libreria che fornisce l'acceso e semplici funzionalita' di analisi delle mesh pr
 
 
 == DbMAPRasterImporter == 
-Un applicativo C++, con interfaccia grafica sviluppata in Qt, che utilizza direttamente la libreria di formato DbMAPRaster per accedere ai raster nel DB e la DLL ImportLib per importare DEM da altri formati al nostro proprietario.
+Un applicativo C++, con interfaccia grafica sviluppata in Qt, che utilizza direttamente la libreria di formato DbMAPRaster per accedere ai raster nel DB e la DLL ''!ImportLib'' per importare DEM da altri formati al nostro proprietario.
 
 Le immagini attualmente supportate e importate nel DB sono solo DEM, anche se il formato prevede la possibilità di inserire immagini di altro tipo.
 
