@@ -19,7 +19,7 @@
  * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/ "Documentazione formato"]
 
 === Dati di esempio ===
- * [http://www.geoflyer.it/abaco/3drasterserver/Dem_Toscana 32m.tif "DEM Toscana 32m"] (dati riservati)
+ * [http://www.geoflyer.it/abaco/3drasterserver/Dem_Toscana_32m.rar "DEM Toscana 32m"] (dati riservati)
  
 [[BR]][[BR]]
 
