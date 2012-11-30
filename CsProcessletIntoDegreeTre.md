@@ -5,7 +5,9 @@
 == Installazione == 
 
 === Prerequisiti generali ===
-* Definire una cartella per le DLL del computing server.[[BR]] 
+* Definire, a livello di environment, una cartella per le DLL del computing server.[[BR]] 
+L'utente DEVE essere lo stesso su cui Tomcat dovra' girare.
+
 [[Image(Cattura2.PNG)]]
 
 Gli script copieranno le DLL compiate nella cartella indicata dalla variabile di ambiente: '''CS_LIB_DLL''' [[BR]] Supponiamo sia {{{C:\ComputingServer\}}}
