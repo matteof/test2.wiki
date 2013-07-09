@@ -182,7 +182,7 @@ I parametri vanno da impostare nella dialog di !VisualStudio  sono, fate attenzi
 
 In alternativa ci si può attaccare al processo Tomcat già avviato da Visual Studio.
 
-== Trobleshooting ==
+== Troubleshooting ==
 * Se deegree 3.0.4 non parte dopo il deployment verificare che la directory ''temp'' sia presente allo stesso livello di ''bin'' nella directory di Tomcat. Essa e' richiesta nelle operazioni di compilazione al volo. Riferimento :
 
 http://stackoverflow.com/questions/11370855/failed-to-process-jar-jarjndi-localhost-ttsvr-web-inf-lib-activation-jar-nul
