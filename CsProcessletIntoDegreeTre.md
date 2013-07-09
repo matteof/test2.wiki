@@ -181,3 +181,6 @@ I parametri vanno da impostare nella dialog di !VisualStudio  sono, fate attenzi
   }}}
 
 In alternativa ci si può attaccare al processo Tomcat già avviato da Visual Studio.
+
+== Trobleshooting ==
+* Se deegree 3.0.4 non parte dopo il deployment verificare che la directory ''temp'' sia presente allo stesso livello di ''bin'' nella directory di Tomcat. Essa e' richiesta nelle operazioni di compilazione al volo.
