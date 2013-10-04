@@ -98,8 +98,7 @@ Aggiornare DB Raster_Format, solo in caso di nuove versioni
 [[BR]][[BR]]
 
 == Programma di test ==
- * Accedere all'applicativo web di test [http://localhost:8080/DbMAP_CsWps/]
- * DbMAP !CsWps : [http://www.geoflyer.it/stoc3/DbMAP_CsWps/]
+ * Accedere all'applicativo web di test [http://localhost:8080/DbMAP_CsWps/]  ( installazione in funzione DbMAP !CsWps : [http://www.geoflyer.it/stoc3/DbMAP_CsWps/] )
 
 
 [[BR]][[BR]]
