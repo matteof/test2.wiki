@@ -91,3 +91,12 @@ riportiamo brevemente le librerie plugin e gli algoritmi che implementano:
  * '''!MetaDataAlgos''', implementa gli algoritmi per ottenere i metadati delle risorse nel workspace:
     - GetLayers
     - GetDateTime
+
+ * '''!MeshDataAlgos''', implementa gli algoritmi per ottenere il reperimento di mesh a partire da un raster dem e dal raster degli errori.
+
+
+
+ * '''!ProcTxtAlgos''', implementa gli algoritmi per la generazione di texture procedurali a partire da dati vettoriali:
+    - GetProcViewMap
+    - GetProcViewBounds
+
