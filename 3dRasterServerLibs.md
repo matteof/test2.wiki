@@ -101,6 +101,6 @@ riportiamo brevemente le librerie plugin e gli algoritmi che implementano:
 
 
  * '''!ProcTxtAlgos''', implementa gli algoritmi per la generazione di texture procedurali a partire da dati vettoriali:
-    - GetProcViewMap
-    - GetProcViewBounds
+    - GetProcViewMap : ritorna texture generate proceduralmente sul bounding box richiesto;
+    - GetProcViewBounds : ritorna l' area su cui e 'possibile generare proceduralmente le textures.
 
