@@ -7,7 +7,7 @@ Il file workspace.xml fornisce la configurazione delle risorse accessibili per i
 
 === Nodo !DataStore ===
 
-Il nodo Datastore definisca una risorsa di tipo raster impiegabile nell'esecuzione degli algoritmi.
+Il nodo '''Datastore''' definisce una risorsa di tipo raster impiegabile nell'esecuzione degli algoritmi.
 
 es:
 {{{
@@ -22,6 +22,9 @@ Attributi:
  * '''format''' : driver da impiegare ("geogbr", "3drf", "geotiff");
 
 === Nodo Resource ===
+
+Il nodo '''Resource''' definisce una risorsa generica impiegabile nell'esecuzione degli algoritmi.
+
 
 es:
 {{{
