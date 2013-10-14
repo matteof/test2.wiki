@@ -7,6 +7,8 @@ Il file workspace.xml fornisce la configurazione delle risorse accessibili per i
 
 === Nodo !DataStore ===
 
+Il nodo Datastore definisca una risorsa di tipo raster impiegabile nell'esecuzione degli algoritmi.
+
 es:
 {{{
 <DataStore id="mesh_err_21" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=mesh_toscana_err;pkId=21" name="mesh_err_21" format="3drf" />
