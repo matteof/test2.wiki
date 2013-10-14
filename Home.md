@@ -18,6 +18,8 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Workspace "> Configurazione dello workspace."]
 
+[wiki:ProcTxt "> Generazione procedurale di Coverage Textures."] '' new! ''
+
 [[BR]]
 [[BR]]
 
