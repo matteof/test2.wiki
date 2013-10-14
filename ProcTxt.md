@@ -8,14 +8,24 @@ Allo scopo di fornire una generazione procedurale delle texture a partire da dat
 
 === Configurazione del processo '''GetProcViewMap''' ===
 La creazione in tempo reale delle texture necessita di alcune risorse grafiche per la definizione dei vari materiali, tali risorse devono essere configurate tramite un opportuno XML: '''ProceduralTextureDefs.xml'''
-Inoltre si devono configurare i layer da disegnare con i rispettivi materiali costitutivi che ne definiscono lo stile di disegno: '''ProceduralTextureLayerConfig.xml'''
+Inoltre si devono configurare i layer da disegnare definiti da:
+ * sorgente su db;
+ * materiale costitutivo che ne definisce lo stile di disegno;
+Tale definizione dei layers e' contenuta nel file: '''ProceduralTextureLayerConfig.xml'''
+
 Il processo '''GetProcViewMapAlgo''' si aspetta di trovare le risorse di disegno e i suddetti files xml :
  * ProceduralTextureDefs.xml
  * ProceduralTextureLayerConfig.xml
 
 Si devono trovare nella cartella '''rsrc''' contenuta nella directory home del ComputingServer ( valore della variabile environment %CS_DLL_DIR%, tipicamente C:\ComputingServer\ )
  
+==== Caricamento dei dati vettoriali ====
+Il caricamento su db (Postgresql, Oracle) dei dati vettoriali classificati puo' avvenire tramite l' utility ogr2ogr con la stringa seguente:
 
+
+{{{
+ogr2ogr -update -append -f "PostgreSQL" PG:"dbname='%destDB%' host='localhost' port='5432' user='postgres' password='password'" ".\ref_comu_D403.shp" -nlt MULTIPOLYGON -sql "SELECT * FROM ref_comu_D403 " 
+}}}
 
 ==== !ProceduralTextureDefs ====
 
