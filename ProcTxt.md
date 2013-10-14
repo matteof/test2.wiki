@@ -4,6 +4,8 @@
 
 Allo scopo di fornire una generazione procedurale delle texture a partire da dati vettoriali di qualificazione del terreno e' stato creato il processo del Computing Server '''GetProcViewMap'''.
 
+[[Image(proctxt.jpg)]]
+
 === Configurazione del processo '''GetProcViewMap''' ===
 La creazione in tempo reale delle texture necessita di alcune risorse grafiche per la definizione dei vari materiali, tali risorse devono essere configurate tramite un opportuno XML: '''ProceduralTextureDefs.xml'''
 Inoltre si devono configurare i layer da disegnare con i rispettivi materiali costitutivi che ne definiscono lo stile di disegno: '''ProceduralTextureLayerConfig.xml'''
