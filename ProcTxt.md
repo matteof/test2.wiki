@@ -3,17 +3,19 @@
 [[TOC]]
 
 Allo scopo di fornire una generazione procedurale delle texture a partire da dati vettoriali di qualificazione del terreno e' stato creato il processo del Computing Server '''GetProcViewMap'''.
+
+=== Configurazione del processo '''GetProcViewMap''' ===
 La creazione in tempo reale delle texture necessita di alcune risorse grafiche per la definizione dei vari materiali, tali risorse devono essere configurate tramite un opportuno XML: '''ProceduralTextureDefs.xml'''
 Inoltre si devono configurare i layer da disegnare con i rispettivi materiali costitutivi che ne definiscono lo stile di disegno: '''ProceduralTextureLayerConfig.xml'''
 Il processo '''GetProcViewMapAlgo''' si aspetta di trovare le risorse di disegno e i suddetti files xml :
  * ProceduralTextureDefs.xml
  * ProceduralTextureLayerConfig.xml
 
-Si devono trovare nella cartella '''rsrc''' contenuta nella directory home del ComputingServer ( valore della variabile environment %CS_DLL_DIR%, tipicamente C:\ComputingServer )
+Si devono trovare nella cartella '''rsrc''' contenuta nella directory home del ComputingServer ( valore della variabile environment %CS_DLL_DIR%, tipicamente C:\ComputingServer\ )
  
 
 
-=== !ProceduralTextureDefs ===
+==== !ProceduralTextureDefs ====
 
 
 {{{
@@ -412,7 +414,7 @@ Si devono trovare nella cartella '''rsrc''' contenuta nella directory home del C
 
 
 
-=== !ProceduralTextureLayerConfig ===
+==== !ProceduralTextureLayerConfig ====
 
 
 {{{
