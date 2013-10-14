@@ -85,8 +85,9 @@ riportiamo brevemente le librerie plugin e gli algoritmi che implementano:
     - SetDateTime
     - GetZ
     - GetSlope
-    - GetMap (effettua la rasterizzazione)
+    - GetMap : effettua la rasterizzazione.
     - GetProfile
+    - ComputeFloodPolygon : consente di trovare la regione connessa di esondazione a partire da un punto selezionato.
 
  * '''!MetaDataAlgos''', implementa gli algoritmi per ottenere i metadati delle risorse nel workspace:
     - GetLayers
