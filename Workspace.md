@@ -1,4 +1,4 @@
-==Workspace==
+== Workspace ==
 Il file workspace.xml fornisce la configurazione delle risorse accessibili per id al computing server.
 
 
