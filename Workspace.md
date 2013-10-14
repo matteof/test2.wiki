@@ -23,7 +23,12 @@ Attributi:
 
 es:
 {{{
-<DataStore id="mesh_err_21" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=mesh_toscana_err;pkId=21" name="mesh_err_21" format="3drf" />
+<Resource id="toscana_mesh">
+			<Url>postgres/password@PG:192.168.211.101:5432/Raster_Format?name=toscana_mesh;pkId=10</Url>
+			<Name>toscana_mesh</Name>
+			<Format>mesh</Format>
+			<MetaData className="DbMapMeshInfo"/>
+		</Resource>
 }}}
 
 Attributi
@@ -35,7 +40,6 @@ Sottonodi:
  * '''Format''' : tipo di oggetto (es: "Mesh");
  * '''MetaData''': l'attributi '''className''' designa la classe dell'oggetto.
  
-
 == Esempio ==
 
 {{{
