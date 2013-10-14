@@ -8,7 +8,7 @@ Esso deve essere presente nella directory di installazione del ComputingServer (
 
 === Nodo !DataStore ===
 
-Il nodo '''Datastore''' definisce una risorsa di tipo raster impiegabile nell'esecuzione degli algoritmi.
+Il nodo '''Datastore''' definisce una risorsa, erogabile dai drivers e quindi tipicamente di tipo raster, impiegabile nell'esecuzione degli algoritmi.
 
 es:
 {{{
