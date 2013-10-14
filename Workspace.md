@@ -1,6 +1,42 @@
 == Workspace ==
+
+[[TOC]]
+
 Il file workspace.xml fornisce la configurazione delle risorse accessibili per id al computing server.
 
+
+=== Nodo !DataStore ===
+
+es:
+{{{
+<DataStore id="mesh_err_21" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=mesh_toscana_err;pkId=21" name="mesh_err_21" format="3drf" />
+}}}
+
+Attributi:
+
+ * '''id''' : identificativo unico della risorsa del raster;
+ * '''url''' : url della risorsa da aprire da passare al driver (vedi '''format''');
+ * '''name''' : nome umanamente leggibile della risorsa;
+ * '''format''' : driver da impiegare ("geogbr", "3drf", "geotiff");
+
+=== Nodo Resource ===
+
+es:
+{{{
+<DataStore id="mesh_err_21" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=mesh_toscana_err;pkId=21" name="mesh_err_21" format="3drf" />
+}}}
+
+Attributi
+ * '''id''' : identificativo unico della risorsa del raster;
+
+Sottonodi:
+ * '''Url''' : url della risorsa da aprire;
+ * '''Name''' : nome umanamente leggibile della risorsa;
+ * '''Format''' : tipo di oggetto (es: "Mesh");
+ * '''MetaData''': l'attributi '''className''' designa la classe dell'oggetto.
+ 
+
+== Esempio ==
 
 {{{
 <Project>
@@ -44,34 +80,3 @@ Il file workspace.xml fornisce la configurazione delle risorse accessibili per i
 	</Workspace>
 </Project>
 }}}
-
-=== Nodo DataStore ===
-
-es:
-{{{
-<DataStore id="mesh_err_21" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=mesh_toscana_err;pkId=21" name="mesh_err_21" format="3drf" />
-}}}
-
-Attributi:
-
- * '''id''' : identificativo unico della risorsa del raster;
- * '''url''' : url della risorsa da aprire da passare al driver (vedi '''format''');
- * '''name''' : nome umanamente leggibile della risorsa;
- * '''format''' : driver da impiegare ("geogbr", "3drf", "geotiff");
-
-=== Nodo Resource ===
-
-es:
-{{{
-<DataStore id="mesh_err_21" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=mesh_toscana_err;pkId=21" name="mesh_err_21" format="3drf" />
-}}}
-
-Attributi
- * '''id''' : identificativo unico della risorsa del raster;
-
-Sottonodi:
- * '''Url''' : url della risorsa da aprire;
- * '''Name''' : nome umanamente leggibile della risorsa;
- * '''Format''' : tipo di oggetto (es: "Mesh");
- * '''MetaData''': l'attributi '''className''' designa la classe dell'oggetto.
- 
