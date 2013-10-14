@@ -94,7 +94,7 @@ riportiamo brevemente le librerie plugin e gli algoritmi che implementano:
     - GetDateTime
 
  * '''!MeshDataAlgos''', implementa gli algoritmi per ottenere il reperimento di mesh a partire da un raster dem e dal raster degli errori.
-    - GeomindGetMesh
+    - GeomindGetMesh : ritorna porzioni di mesh calcolate al volo a partire dal raster precalcolato degli errori;
     - GeomindGetMeshInfo
     - GeomindUpdateMesh
     - GeomindBuildMesh
