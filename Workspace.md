@@ -3,7 +3,7 @@
 [[TOC]]
 
 Il file workspace.xml fornisce la configurazione delle risorse accessibili per id al computing server.
-Esso deve essere presente nella directory di installazione del ComputingServer (si si aspetta che tale directory sia contenuta nella variabile CS_DLL_DIR ), dove e' presente la libreria Processor.dll (es: C:\ComputingServer\ )
+Esso deve essere presente nella directory di installazione del ComputingServer (ci si aspetta che tale directory sia contenuta nella variabile CS_DLL_DIR ), dove e' presente la libreria Processor.dll (es: C:\ComputingServer\ )
 
 
 === Nodo !DataStore ===
