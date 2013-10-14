@@ -16,7 +16,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:CsProcessletIntoDegreeTre "> Ambiente per debug del codice"]
 
-[wiki:workspace "> Configurazione dello workspace."]
+[wiki:Workspace "> Configurazione dello workspace."]
 
 [[BR]]
 [[BR]]
