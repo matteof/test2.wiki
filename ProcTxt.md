@@ -2,7 +2,7 @@
 
 [[TOC]]
 
-Allo scopo di fornire una generazione procedurale delle texture a partire da dati vettoriali di qualificazione del terreno e' stato creato il processo del Computing Server '''GetProcViewMap'''.
+Allo scopo di fornire una generazione procedurale delle texture a partire da dati vettoriali di classificazione del terreno e' stato creato il processo del Computing Server '''GetProcViewMap'''.
 
 [[Image(proctxt.jpg)]]
 
