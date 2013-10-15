@@ -55,9 +55,17 @@ catalina start
 }}}
 
 === DLL distribuite da terze parti ===
-* Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP] oppure da remoto [http://www.geoflyer.it/navionics/3dus/source/w_ipp_7.0.2.154_ia32.exe IPP]
+
 * Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft"] 
 * Installare [http://www.postgresql.org/download/ "Postgres 9.x 32bit"] con estensione PostGIS [http://postgis.refractions.net/download/windows/pg91/postgis-pg91-setup-1.5.4-2.exe "PostGIS 32bit"]
+* Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP] oppure da remoto [http://www.geoflyer.it/navionics/3dus/source/w_ipp_7.0.2.154_ia32.exe IPP].
+
+Ci si aspetta che dopo l'installazione di IPP la variabile PATH contenga anche le directory delle dll di IPP, del tipo : 
+
+ * C:\Program Files (x86)\Intel\ComposerXE-2011\redist\ia32\ipp
+ * C:\Program Files (x86)\Intel\ComposerXE-2011\redist\ia32\ipp\1033
+
+
 
 [[BR]][[BR]]
 
