@@ -95,6 +95,8 @@ Aggiornare DB Raster_Format, solo in caso di nuove versioni
  * Configurare il workspace con i layer e i path corretti, utilizzare il DbMAPRasterImporter per le informazioni necessarie.
  * Per caricare uno workspace occorre riavviare Tomcat (al momento).
 
+La struttura dello workspace e' discussa [wiki:Workspace ">qui"]
+
 [[BR]][[BR]]
 
 == Programma di test ==
