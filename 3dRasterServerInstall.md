@@ -13,6 +13,11 @@
 
 
 === Servlet ===
+versione 1.0.0
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.0.0.rar 3D Raster Servlet]
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.0.0.rar Applicativo web di test]
+ 
+versione 0.9.0
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_0.9.0.rar 3D Raster Servlet]
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_0.9.0.rar Applicativo web di test]
 === Database ===
