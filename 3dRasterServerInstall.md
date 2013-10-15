@@ -20,6 +20,7 @@
 
 === Dati di esempio ===
  * [http://www.geoflyer.it/abaco/3drasterserver/Dem_Toscana_32m.rar "DEM Toscana 32m"] (dati riservati)
+ * [http://www.geoflyer.it/abaco/3drasterserver/procedural_txt_sample.rar "Dati vettoriali di classificazione del territorio del comune di Empoli"]
  
 [[BR]][[BR]]
 
