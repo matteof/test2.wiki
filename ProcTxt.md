@@ -2,7 +2,7 @@
 
 [[TOC]]
 
-Allo scopo di fornire una generazione procedurale delle texture a partire da dati vettoriali di classificazione del terreno e' stato creato il processo del Computing Server '''GetProcViewMap''' contenuto nel plugin ProcViewAlogs.dll.
+Allo scopo di fornire una generazione procedurale delle texture a partire da dati vettoriali di classificazione del terreno e' stato creato il processo del Computing Server '''GetProcViewMap''' contenuto nel plugin ProcViewAlgos.dll.
 
 [[Image(proctxt.jpg)]]
 
@@ -29,3 +29,34 @@ nella cartella '''rsrc''' contenuta nella directory home del ComputingServer ( v
 === File di configurazione di esempio ===
  * [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/ProcTxt/ProceduralTextureDefs.xml ProceduralTextureDefs.xml]
  * [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/ProcTxt/ProceduralTxtLayerConfig.xml ProceduralTxtLayerConfig.xml]
+
+=== Formato della request WPS ===
+
+La generica request WPS ha il formato:
+
+{{{
+http://host:port/3draster_deegree-wps/services?
+VERSION=1.0.0&
+SERVICE=WPS&
+REQUEST=Execute&
+Identifier=GetProcViewMap&
+DataInputs=bbox=1655984,4839808,1656080,4839904;w=384;h=384&
+RawDataOutput=BinaryOutput
+}}}
+
+
+Con parametri WPS '''bbox''', '''w''', '''h''' che definiscono rispettivamente l'area geografica di rasterizzazionem la width e la height dell'immagine (in formato JPEG) ritornata.
+
+Esempio:
+
+{{{
+http://95.110.188.243:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetProcViewMap&DataInputs=bbox=1655984,4839808,1656080,4839904;
+w=384;h=384&RawDataOutput=BinaryOutput
+}}}
+
+Nell' applicativo ''Web DbMAP_CsWps'' e' presente una pagina .jsp che maschera il protocollo WPS e simula il protocollo WMS reindirizzando e traducendo le chiamate , in modo da rendere utilizzabile tale servizio WPS a client WMS:
+
+Esempio:
+{{{
+http://95.110.188.243:8084/DbMAP_CsWps/proxyWmsProcViewWps.jsp?VERSION=1.1.1&STYLES=&REQUEST=GetMap&EXCEPTIONS=application/vnd.ogc.se_inimage&SRS=none&BGCOLOR=0xffffff&TRANSPARENT=TRUE&LAYERS=empoli&FORMAT=image/jpeg&WIDTH=384&HEIGHT=384&BBOX=1655984,4839808,1656080,4839904&serverUrl=http%3A//95.110.188.243%3A8084/3draster_deegree-wps/&refresh=t1381826859434
+}}}
