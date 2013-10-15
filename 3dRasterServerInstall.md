@@ -8,7 +8,8 @@
 
 === Librerie ===
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.0.rar DLL 3D Raster Server (0.9.0)]
- * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.5.rar DLL 3D Raster Server (0.9.5) con integrazione 3dtk/builder3d ]
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.5.rar DLL 3D Raster Server (0.9.5)] Nuova feature: integrazione 3dtk/builder3d (generazione di mesh dal raster degli errori precalcolati dalla DEM)
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.0.0.rar DLL 3D Raster Server (1.0.0)] Nuove features: processi WPS per generazione procedurale delle textures e generazione di mesh dal raster degli errori precalcolati dalla DEM, calcolo area di esondazione.
 
 
 === Servlet ===
