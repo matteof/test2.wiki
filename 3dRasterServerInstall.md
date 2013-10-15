@@ -26,8 +26,10 @@
 [[BR]][[BR]]
 
 == Prerequisiti di sistema == 
+
+
 === Cartella CS_DLL_DIR ===
- * Definire una cartella per le DLL del 3D Raster Server.[[BR]]
+ * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
  Supponiamo sia {{{C:\ComputingServer\}}}
 
  * Aggiungere una variabile di ambiente che punti a tale cartella.
@@ -35,6 +37,22 @@
 
  * Scopattare in tale cartella il pacchetto " DLL 3D Raster Server"
 
+=== Variabile PATH ===
+
+La variabile d'ambiente PATH deve contenere il percorso della cartella home.
+Ad esempio l'avvio del server puo' essere effettuato come segue:
+
+{{{
+
+set CS_DLL_DIR=C:\ComputingServer\
+
+set PATH=%CS_DLL_DIR%;%PATH%;
+	 
+set JAVA_HOME=C:\apache_software_foundation\jdk1.6.0_26
+
+catalina start
+
+}}}
 
 === DLL distribuite da terze parti ===
 * Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP] oppure da remoto [http://www.geoflyer.it/navionics/3dus/source/w_ipp_7.0.2.154_ia32.exe IPP]
