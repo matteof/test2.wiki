@@ -13,7 +13,7 @@ Inoltre si devono configurare i layer da disegnare definiti da:
  * materiale costitutivo che ne definisce lo stile di disegno;
 Tale definizione dei layers e' contenuta nel file: '''ProceduralTextureLayerConfig.xml'''
 
-Il processo '''GetProcViewMapAlgo''' si aspetta di trovare le risorse di disegno e i suddetti files xml :
+Il processo '''GetProcViewMapAlgo''' si aspetta di trovare convenzionalmente le risorse di disegno e i suddetti files xml :
  * ProceduralTextureDefs.xml
  * ProceduralTextureLayerConfig.xml
 
