@@ -10,8 +10,10 @@ Allo scopo di fornire una generazione procedurale delle texture a partire da dat
 Il caricamento su db (Postgresql, Oracle) dei dati vettoriali classificati (ad esempio: '''ref_comu_D403.shp''' con la classificazione del territorio del Comune di Empoli) puo' avvenire tramite l' utility ogr2ogr con la stringa seguente:
 
 {{{
-ogr2ogr -update -append -f "PostgreSQL" PG:"dbname='%destDB%' host='localhost' port='5432' user='postgres' password='password'" ".\ref_comu_D403.shp" -nlt MULTIPOLYGON -sql "SELECT * FROM ref_comu_D403 " 
+ogr2ogr -update -append -f "PostgreSQL" PG:"dbname='ProcTxtDb' host='localhost' port='5432' user='postgres' password='password'" ".\ref_comu_D403.shp" -nlt MULTIPOLYGON -sql "SELECT * FROM ref_comu_D403 " 
 }}}
+
+
 
 === Configurazione del processo '''GetProcViewMap''' ===
 La creazione in tempo reale delle texture necessita di alcune risorse grafiche per la definizione dei vari materiali, tali risorse devono essere configurate tramite un opportuno XML: '''ProceduralTextureDefs.xml'''
