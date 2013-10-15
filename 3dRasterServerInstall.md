@@ -99,6 +99,13 @@ Aggiornare DB Raster_Format, solo in caso di nuove versioni
 
 La struttura dello workspace e' discussa [wiki:Workspace ">qui"]
 
+
+== Importazione dei dati per la generazione procedurale ==
+
+Per il caricamento dei dati vettoriali si veda [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/ProcTxt#Caricamentodeidativettoriali >qui].
+
+Per la configurazione del processo !GetProcViewMap si veda [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/ProcTxt#ConfigurazionedelprocessoGetProcViewMap >qui],
+
 [[BR]][[BR]]
 
 == Programma di test ==
