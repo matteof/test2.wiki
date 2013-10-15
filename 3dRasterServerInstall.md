@@ -78,7 +78,9 @@ Ci si aspetta che dopo l'installazione di IPP la variabile PATH contenga anche l
 Prerequisiti
  * '''Java jdk1.6.0_26''', '''32-bit'''
  * '''Tomcat''' >= 7.0.11 a '''32 bit'''
- ''Attenzione deve essere 32-bit''
+ ''Attenzione deve essere 32-bit'' poiche' correntemente le dll del computing server sono compilate a 32 bit.
+
+Si noti che il computing server correntemente ha necessita' di almeno 256 MB per cache in memoria, e circa 200 MB per il procedurale, per cui si dovra' limitare la max memoria disponibile alla java virtual machine per lo heap java, poiche' la memoria complessiva non puo' superare i 2GB.
 
 === Configurazione Tomcat ===
 Modifiche effettuate su Tomcat per il deploy:
@@ -140,7 +142,11 @@ Per la configurazione del processo !GetProcViewMap si veda [http://www.geoflyer.
 [[BR]][[BR]]
 
 == Programma di test ==
- * Accedere all'applicativo web di test [http://localhost:8080/DbMAP_CsWps/]  ( installazione in funzione DbMAP !CsWps : [http://www.geoflyer.it/stoc3/DbMAP_CsWps/] )
+ * Accedere all'applicativo web di test [http://localhost:8080/DbMAP_CsWps/]  
+
+Installazioni DbMAP !CsWps di esempio in funzione:
+* Server Aruba  : [http://95.110.188.243:8084/DbMAP_CsWps/]
+* http://www.geoflyer.it/stoc3/DbMAP_CsWps/
 
 
 [[BR]][[BR]]
