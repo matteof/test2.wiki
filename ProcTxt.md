@@ -17,7 +17,7 @@ Il processo '''GetProcViewMapAlgo''' si aspetta di trovare le risorse di disegno
  * ProceduralTextureDefs.xml
  * ProceduralTextureLayerConfig.xml
 
-Si devono trovare nella cartella '''rsrc''' contenuta nella directory home del ComputingServer ( valore della variabile environment %CS_DLL_DIR%, tipicamente C:\ComputingServer\ )
+nella cartella '''rsrc''' contenuta nella directory home del ComputingServer ( valore della variabile environment %CS_DLL_DIR%, tipicamente C:\ComputingServer\ )
  
 ==== Caricamento dei dati vettoriali ====
 Il caricamento su db (Postgresql, Oracle) dei dati vettoriali classificati (ad esempio: '''ref_comu_D403.shp''' con la classificazione del territorio del Comune di Empoli) puo' avvenire tramite l' utility ogr2ogr con la stringa seguente:
