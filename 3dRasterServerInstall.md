@@ -59,7 +59,13 @@ catalina start
 
 }}}
 
-Nelle prossime releases ( > 1.0.0) del ComputingServer questo requisito verra' rimosso.
+Nelle prossime releases ( > 1.0.0) del ComputingServer (Processor.dll > 1.0.0.2) questo requisito verra' rimosso.
+
+Inoltre le DLL ausiliarie potranno trovarsi indifferentemente oltre che nelle directory del PATH anche in:
+
+* ComputingServer
+* ComputingServer\algos
+* ComputingServer\drivers
 
 === DLL distribuite da terze parti ===
 
