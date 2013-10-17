@@ -59,6 +59,8 @@ catalina start
 
 }}}
 
+Nelle prossime releases ( > 1.0.0) del ComputingServer questo requisito verra' rimosso.
+
 === DLL distribuite da terze parti ===
 
 * Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft"] 
