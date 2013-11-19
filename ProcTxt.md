@@ -7,7 +7,7 @@ Allo scopo di fornire una generazione procedurale delle texture a partire da dat
 [[Image(proctxt.jpg)]]
 
 === Caricamento dei dati vettoriali ===
-Il caricamento su db (Postgresql, Oracle) dei dati vettoriali classificati (ad esempio: '''ref_comu_D403.shp''' con la classificazione del territorio del Comune di Empoli) puo' avvenire tramite l' utility ogr2ogr con la stringa seguente:
+Il caricamento su db (Postgresql, Oracle) dei dati vettoriali classificati (ad esempio: '''ref_comu_D403.shp''' con la classificazione del territorio del Comune di Empoli, scaricabile da http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/ProcTxt/procedural_txt_sample.rar ) puo' avvenire tramite l' utility ogr2ogr con la stringa seguente:
 
 {{{
 ogr2ogr -update -append -f "PostgreSQL" PG:"dbname='ProcTxtDb' host='localhost' port='5432' user='postgres' password='password'" ".\ref_comu_D403.shp" -nlt MULTIPOLYGON -sql "SELECT * FROM ref_comu_D403 " 
