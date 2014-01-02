@@ -11,6 +11,7 @@ Questa sezione contiene documenti di design e altra documentazione utile per la 
 
 [wiki:Diagrams "> Diagrams"]
 
+[http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/docs/RasterVariableResolution_Specs.docx "> Raster Variable Resolution: Specifications and Design"]
 
 [[BR]]
 [[BR]]
