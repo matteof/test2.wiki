@@ -13,6 +13,18 @@
 
  * Configurare utente (copia file allegato nella directory "conf")[[BR]]
 
+ * Modificare catalina.bat[[BR]]
+  {{{
+rem ----- Execute The Requested Command ---------------------------------------
+set CS_DLL_DIR=C:\ComputingServer\
+set PATH=%CS_DLL_DIR%:%PATH%
+echo Using PATH:   "%PATH%"
+echo Using CS_DLL_DIR:   "%CS_DLL_DIR%"
+echo Using CATALINA_BASE:   "%CATALINA_BASE%"
+echo Using CATALINA_HOME:   "%CATALINA_HOME%"
+echo Using CATALINA_TMPDIR: "%CATALINA_TMPDIR%"
+}}}
+
  * Copiare degree da Venus:[[BR]]
   {{{ \\venus\E\apache_software_foundation\Tomcat_7.0.11\webapps\stoc3#3draster_deegree-wps }}} [[BR]]
   in [[BR]]
