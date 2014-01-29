@@ -1,3 +1,8 @@
+ * Impostare CS_DLL_DIR e PATH (vedi pagina precedente).
+
+ * Installare JDK a 32bit 
+   {{{\\dati\PcInstaller\DEVEL\JAVA\JDK\jdk-6u26-windows-i586.exe }}}  
+
  * Disinstallare Apache Tomcat di NetBeans[[BR]]
    (Francesco ti consiglierei di disinstallare tutti Tomcat e di usarne uno solo)
 
@@ -14,8 +19,13 @@
    {{{ C:\apache-tomcat-7.0.50\webapps\3draster_deegree-wps }}}  [[BR]]
 
  * Lanciare !NetBeans[[BR]]
- 
- * Configurare nuovo server per il progeto DbMAP_CsWps
+ [[Image(menu.png)]]
+
+ * Aggiungere piattaforma 32bit a Java Platforms[[BR]]
+
+ * Configurare Tomcat 7.0.50 con per usare piattaforma 32bit.[[BR]]
+
+ * Configurare nuovo server per il progeto DbMAP_CsWps[[BR]]
 
  * Aggiungere progetto "proc_degree3"[[BR]]
    Modificare build.xml (2 volte) al posto di
