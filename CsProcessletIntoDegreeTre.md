@@ -4,6 +4,9 @@
 
 == Installazione == 
 
+[QuickCsWpsNetBeansInstall Istruzioni rapide per NetBeans interne a GeoMind][[BR]]
+[[BR]]
+
 === Prerequisiti generali ===
 * Definire, a livello di environment, una cartella per le DLL del computing server.[[BR]] 
 L'utente DEVE essere lo stesso su cui Tomcat dovra' girare.
