@@ -22,10 +22,15 @@
  [[Image(menu.png)]]
 
  * Aggiungere piattaforma 32bit a Java Platforms[[BR]]
+ [[Image(jdk32_1.png)]]
+ [[Image(jdk32_2.png)]]
 
  * Configurare Tomcat 7.0.50 con per usare piattaforma 32bit.[[BR]]
+ [[Image(tomcat_use_jdk32.png)]]
 
  * Configurare nuovo server per il progeto DbMAP_CsWps[[BR]]
+ * Configurare anche piattaforma:
+ [[Image(properties.png)]]
 
  * Aggiungere progetto "proc_degree3"[[BR]]
    Modificare build.xml (2 volte) al posto di
