@@ -2,16 +2,16 @@
    (Francesco ti consiglierei di disinstallare tutti Tomcat e di usarne uno solo)
 
  * Installare Tomcat 7.0.50 [[BR]]
-   \\192.168.211.224\PcInstallerNew\JAVA\ [[BR]]
+   {{{\\192.168.211.224\PcInstallerNew\JAVA\ }}} [[BR]]
    in [[BR]]
-   C:\apache-tomcat-7.0.50[[BR]]
+  {{{ C:\apache-tomcat-7.0.50 }}} [[BR]]
 
  * Configurare utente (copia file allegato nella directory "conf")[[BR]]
 
  * Copiare degree da Venus:[[BR]]
-  \\venus\E\apache_software_foundation\Tomcat_7.0.11\webapps\stoc3#3draster_deegree-wps [[BR]]
+  {{{ \\venus\E\apache_software_foundation\Tomcat_7.0.11\webapps\stoc3#3draster_deegree-wps }}} [[BR]]
   in [[BR]]
-  C:\apache-tomcat-7.0.50\webapps\3draster_deegree-wps[[BR]]
+   {{{ C:\apache-tomcat-7.0.50\webapps\3draster_deegree-wps }}}  [[BR]]
 
  * Lanciare !NetBeans[[BR]]
  
