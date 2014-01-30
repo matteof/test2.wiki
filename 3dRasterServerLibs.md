@@ -86,7 +86,7 @@ riportiamo brevemente le librerie plugin e gli algoritmi che implementano:
     - SetDateTime
     - GetZ
     - GetSlope
-    - GetMap : effettua la rasterizzazione.
+    - GetMap : effettua la rasterizzazione. Esiste uno strato web che maschera l'interfaccia WPS e mostra una interfaccia di tipo WMS.
     - GetProfile
     - ComputeFloodPolygon : consente di trovare la regione connessa di esondazione a partire da un punto selezionato.
 
