@@ -45,11 +45,13 @@ SERVICE=WPS&
 REQUEST=Execute&
 Identifier=GetProcViewMap&
 DataInputs=bbox=1655984,4839808,1656080,4839904;w=384;h=384&
-RawDataOutput=BinaryOutput
+RawDataOutput=BinaryOutput&
+where=cod_variet=655
 }}}
 
 
 Con parametri WPS '''bbox''', '''w''', '''h''' che definiscono rispettivamente l'area geografica di rasterizzazionem la width e la height dell'immagine (in formato JPEG) ritornata.
+Il parametro '''opzionale''' where consente di definire una condizione SQL per filtrare i vettoriali da utilizzare. Nell' semplice esempio sopra visto, solo i vettoriali con  il iltro "cod_variet=655" saranno disegnati. Si noti che la condizione "where" e' arbitraria.
 
 Esempio:
 
