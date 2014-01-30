@@ -32,6 +32,8 @@ nella cartella '''rsrc''' contenuta nella directory home del ComputingServer ( v
  * [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/ProcTxt/ProceduralTextureDefs.xml ProceduralTextureDefs.xml]
  * [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/ProcTxt/ProceduralTxtLayerConfig.xml ProceduralTxtLayerConfig.xml]
 
+[ProcTxtConf Istruzioni per la configurazione]
+
 === Formato della request WPS ===
 
 La generica request WPS ha il formato:
