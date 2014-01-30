@@ -28,6 +28,8 @@ I RVR si integrano con la gestione dei raster storici (si veda [http://www.geofl
 
 === Dem a risoluzione variabile ===
 
+[[Image(rvr_demo.png)]]
+
 === Generazione di mesh da Dem a risoluzione variabile ===
 == Riferimenti ==
 
