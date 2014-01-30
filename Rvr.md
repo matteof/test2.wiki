@@ -22,7 +22,7 @@ dove s è la risoluzione originale e n è un numero intero (il rapporto di scala
 
 
 == Relazione con la gestione dei raster storici ==
-I RVR si integrano con la gestione dei raster storici, e devono applicarsi gli stessi concetti, sia per la modifica, sia per l’accesso.  Questo significa che, ad esempio, aprendo un RVR ad una certa data, la situazione di risoluzione variabile e' quella presente per la data specificata.  
+I RVR si integrano con la gestione dei raster storici (si veda [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/FormatoRaster_3DRasterServer_v111.doc Formato Raster Geografici per 3D Raster Server]), e devono applicarsi gli stessi concetti, sia per la modifica, sia per l’accesso.  Questo significa che, ad esempio, aprendo un RVR ad una certa data, la situazione di risoluzione variabile e' quella presente per la data specificata.  
 
 == Esempi ==
 
@@ -31,5 +31,7 @@ I RVR si integrano con la gestione dei raster storici, e devono applicarsi gli s
 === Generazione di mesh da Dem a risoluzione variabile ===
 == Riferimenti ==
 
-* [[http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/docs/RasterVariableResolution_Specs.docx Raster Variable Resolution:
-Specifications and Design]]
+* [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/docs/RasterVariableResolution_Specs.docx Raster Variable Resolution:
+Specifications and Design]
+
+* [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/FormatoRaster_3DRasterServer_v111.doc Formato Raster Geografici per 3D Raster Server]
