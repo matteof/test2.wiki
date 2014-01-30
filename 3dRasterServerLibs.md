@@ -95,10 +95,11 @@ riportiamo brevemente le librerie plugin e gli algoritmi che implementano:
     - GetDateTime
 
  * '''!MeshDataAlgos''', implementa gli algoritmi per ottenere il reperimento di mesh a partire da un raster dem e dal raster degli errori.
-    - GeomindGetMesh : ritorna porzioni di mesh calcolate al volo a partire dal raster precalcolato degli errori;
-    - GeomindGetMeshInfo
-    - GeomindUpdateMesh
-    - GeomindBuildMesh
+    - GetMesh : ritorna porzioni di mesh calcolate al volo a partire dal raster precalcolato degli errori;
+    - GetMeshInfo
+    - UpdateMesh
+    - BuildMesh
+    - GetFullMesh : ritorna porzioni di mesh calcolate al volo direttamente a partire dal raster DEM anche a risoluzione variabile tramite triangolazione di Delaunay.
 
 
  * '''!ProcTxtAlgos''', implementa gli algoritmi per la generazione di texture procedurali a partire da dati vettoriali:
