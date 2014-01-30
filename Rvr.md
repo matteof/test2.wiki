@@ -34,6 +34,9 @@ I RVR si integrano con la gestione dei raster storici (si veda [http://www.geofl
 
 [[Image(multimesh.png)]]
 
+Il processo WPS GetFullMesh consente di ricavare la mesh non semplificata dalla Dem tramite una completa triangolazione di Delaunay.
+In tal modo e' possibile preservare le regioni dettagliate presenti nei raster a risoluzione variabile, come nell'esempio.
+
 == Riferimenti ==
 
 * [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/docs/RasterVariableResolution_Specs.docx Raster Variable Resolution: Specifications and Design]
