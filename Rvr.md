@@ -30,6 +30,9 @@ I RVR si integrano con la gestione dei raster storici (si veda [http://www.geofl
 
 [[Image(rvr_demo.png)]]
 
+In questo raster con risoluzione nativa di 32 m/px sono state effettuate operazioni di manipolazione della DEM (scavi e invasi) a risoluzione piu' spinta : 2 m/px.
+Nello screenshot in questione sono presnti aree a 16m/px, 8m/px e 2m/px.
+
 === Generazione di mesh da Dem a risoluzione variabile ===
 
 [[Image(multimesh.png)]]
