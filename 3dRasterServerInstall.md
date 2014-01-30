@@ -10,9 +10,14 @@
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.0.rar DLL 3D Raster Server (0.9.0)]
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.5.rar DLL 3D Raster Server (0.9.5)] Nuova feature: integrazione 3dtk/builder3d (generazione di mesh dal raster degli errori precalcolati dalla DEM)
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.0.0.rar DLL 3D Raster Server (1.0.0)] Nuovi processi WPS per: [wiki:ProcTxt generazione procedurale delle textures]; generazione di mesh dal raster degli errori precalcolati dalla DEM; calcolo area di esondazione su DEM.
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.0.rar DLL 3D Raster Server (1.1.0)] Supporto Raster a Risoluzione Variabile; Nuovi processi WPS per: generazione di mesh dalla DEM senza semplificazione; Estesa Visualizzazione procedurale [wiki:ProcTxt generazione procedurale delle textures].
 
 
 === Servlet ===
+versione 1.1.0
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.0.rar 3D Raster Servlet]
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.0.rar Applicativo web di test]
+
 versione 1.0.0
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.0.0.rar 3D Raster Servlet]
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.0.0.rar Applicativo web di test]
