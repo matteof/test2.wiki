@@ -31,7 +31,6 @@ I RVR si integrano con la gestione dei raster storici (si veda [http://www.geofl
 === Generazione di mesh da Dem a risoluzione variabile ===
 == Riferimenti ==
 
-* [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/docs/RasterVariableResolution_Specs.docx Raster Variable Resolution:
-Specifications and Design]
+* [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/docs/RasterVariableResolution_Specs.docx Raster Variable Resolution: Specifications and Design]
 
 * [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/FormatoRaster_3DRasterServer_v111.doc Formato Raster Geografici per 3D Raster Server]
