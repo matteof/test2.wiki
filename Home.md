@@ -22,7 +22,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Rvr "> Raster a risoluzione variabile."] '' new! ''
 
-[wiki:GetFullMesh"> Generazione al volo di mesh da DEM senza semplificazione."] '' new! ''
+[wiki:GetFullMesh "> Generazione al volo di mesh da DEM senza semplificazione (GetFullMesh) ."] '' new! ''
 
 [[BR]]
 [[BR]]
