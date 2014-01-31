@@ -51,7 +51,7 @@ where=cod_variet=655
 
 
 Con parametri WPS '''bbox''', '''w''', '''h''' che definiscono rispettivamente l'area geografica di rasterizzazionem la width e la height dell'immagine (in formato JPEG) ritornata.
-Il parametro '''opzionale''' where consente di definire una condizione SQL per filtrare i vettoriali da utilizzare. Nell' semplice esempio sopra visto, solo i vettoriali con  il iltro "cod_variet=655" saranno disegnati. Si noti che la condizione "where" e' arbitraria.
+Il parametro '''opzionale''' where consente di definire una condizione SQL per filtrare i vettoriali da utilizzare. Nel semplice esempio sopra visto, solo i vettoriali soddisfacenti il filtro "cod_variet=655" saranno disegnati. Si noti che la condizione "where" e' SQL arbitraria.
 
 Esempio:
 
