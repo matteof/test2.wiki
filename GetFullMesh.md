@@ -73,7 +73,9 @@ Esempio:
 
 * SOLO PER DEBUGGING : xyz (utile con Global mapper o Gnuplot)
 
-Si riporta di seguito solo un frammento esemplificativo
+Si tratta di una mesh srotolata a comporre un vettore di triangoli in formato testuale xyz.
+Si riporta di seguito solo un frammento esemplificativo:
+
 {{{
 2320008.144985 4658176.882841 54.632172
 2320072.144985 4658176.882841 58.918365
