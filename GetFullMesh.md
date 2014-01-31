@@ -42,13 +42,16 @@ Si noti che il parametro '''resolution''' non definisce esattamente il passo dei
 * possono essere presenti diverse risoluzioni nella area richiesta, nel caso di DEM a risoluzione variabile; si veda http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/Rvr
 * in genere la risoluzione individua il livello di DEM da cui ricavare la mesh a meno di una tolleranza; es: se si richiede resolution=4.5 m/px e sono presenti i livelli della DEM a risoluzione 4  m/px e 8 m/px, l'algoritmo scegliera' il livello a 4 m/px. I triangoli avranno pertanto un passo di 4 m/px (o multiplo diquesto nel caso RVR). Se si richiede resolution = 7 m/px la risoluzione scelta sara' quella a 8 m/px ( e conseguentemente i triangoli avranno un passo di 8 m/px). 
 
-
 === Formati di output ===
 Sono stati implementati i seguenti formati:
 
 * custom testuale
 
+E' il default.
+
 Esempio:
+
+http://127.0.0.1:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetFullMesh&DataInputs=bbox=2320000,4658176,2320600,4658848;maxPoints=200;source=workspace:guidonia1m;dateTime=2012,9,20,0,0,0&RawDataOutput=rawMesh
 
 {{{
 fullTriangulation
@@ -62,7 +65,10 @@ fullTriangulation
 100 101 91,90 100 91,101 102 92,91 101 92,102 103 93,92 102 93,103 104 94,93 103 94,104 105 95,94 104 95,105 106 96,95 105 96,106 107 97,96 106 97,107 108 98,97 107 98,108 109 99,98 108 99,90 91 81,80 90 81,91 92 82,81 91 82,92 93 83,82 92 83,93 94 84,83 93 84,94 95 85,84 94 85,95 96 86,85 95 86,96 97 87,86 96 87,97 98 88,87 97 88,98 99 89,88 98 89,80 81 71,70 80 71,81 82 72,71 81 72,82 83 73,72 82 73,83 84 74,73 83 74,84 85 75,74 84 75,85 86 76,75 85 76,86 87 77,76 86 77,87 88 78,77 87 78,88 89 79,78 88 79,70 71 61,60 70 61,71 72 62,61 71 62,72 73 63,62 72 63,73 74 64,63 73 64,74 75 65,64 74 65,75 76 66,65 75 66,76 77 67,66 76 67,77 78 68,67 77 68,78 79 69,68 78 69,60 61 51,50 60 51,61 62 52,51 61 52,62 63 53,52 62 53,63 64 54,53 63 54,64 65 55,54 64 55,65 66 56,55 65 56,66 67 57,56 66 57,67 68 58,57 67 58,68 69 59,58 68 59,50 51 41,40 50 41,51 52 42,41 51 42,52 53 43,42 52 43,53 54 44,43 53 44,54 55 45,44 54 45,55 56 46,45 55 46,56 57 47,46 56 47,57 58 48,47 57 48,58 59 49,48 58 49,40 41 31,30 40 31,41 42 32,31 41 32,42 43 33,32 42 33,43 44 34,33 43 34,44 45 35,34 44 35,45 46 36,35 45 36,46 47 37,36 46 37,47 48 38,37 47 38,48 49 39,38 48 39,30 31 21,20 30 21,31 32 22,21 31 22,32 33 23,22 32 23,33 34 24,23 33 24,34 35 25,24 34 25,35 36 26,25 35 26,36 37 27,26 36 27,37 38 28,27 37 28,38 39 29,28 38 29,20 21 11,10 20 11,21 22 12,11 21 12,22 23 13,12 22 13,23 24 14,13 23 14,24 25 15,14 24 15,25 26 16,15 25 16,26 27 17,16 26 17,27 28 18,17 27 18,28 29 19,18 28 19,10 11 1,0 10 1,11 12 2,1 11 2,12 13 3,2 12 3,13 14 4,3 13 4,14 15 5,4 14 5,15 16 6,5 15 6,16 17 7,6 16 7,17 18 8,7 17 8,18 19 9,8 18 9
 110
 }}}
+
 * json
+
+http://127.0.0.1:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetFullMesh&DataInputs=bbox=2320000,4658176,2320600,4658848;maxPoints=200;source=workspace:guidonia1m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=rawMesh
 
 Esempio:
 {{{
@@ -72,6 +78,8 @@ Esempio:
 }}}
 
 * SOLO PER DEBUGGING : xyz (utile con Global mapper o Gnuplot)
+
+http://127.0.0.1:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetFullMesh&DataInputs=bbox=2320000,4658176,2320600,4658848;maxPoints=200;source=workspace:guidonia1m;dateTime=2012,9,20,0,0,0;format=xyz&RawDataOutput=rawMesh
 
 Si tratta di una mesh srotolata a comporre un vettore di triangoli in formato testuale xyz.
 Si riporta di seguito solo un frammento esemplificativo:
