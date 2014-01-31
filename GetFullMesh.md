@@ -52,7 +52,7 @@ E' il default.
 
 Esempio:
 
-http://127.0.0.1:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetFullMesh&DataInputs=bbox=2320000,4658176,2320600,4658848;maxPoints=200;source=workspace:guidonia1m;dateTime=2012,9,20,0,0,0&RawDataOutput=rawMesh
+http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetFullMesh&DataInputs=bbox=2320000,4658176,2320600,4658848;maxPoints=200;source=workspace:guidonia1m;dateTime=2012,9,20,0,0,0&RawDataOutput=rawMesh
 
 {{{
 fullTriangulation
@@ -69,7 +69,7 @@ fullTriangulation
 
 * json
 
-http://127.0.0.1:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetFullMesh&DataInputs=bbox=2320000,4658176,2320600,4658848;maxPoints=200;source=workspace:guidonia1m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=rawMesh
+http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetFullMesh&DataInputs=bbox=2320000,4658176,2320600,4658848;maxPoints=200;source=workspace:guidonia1m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=rawMesh
 
 Esempio:
 {{{
@@ -80,7 +80,7 @@ Esempio:
 
 * SOLO PER DEBUGGING : xyz (utile con Global mapper o Gnuplot)
 
-http://127.0.0.1:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetFullMesh&DataInputs=bbox=2320000,4658176,2320600,4658848;maxPoints=200;source=workspace:guidonia1m;dateTime=2012,9,20,0,0,0;format=xyz&RawDataOutput=rawMesh
+http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetFullMesh&DataInputs=bbox=2320000,4658176,2320600,4658848;maxPoints=200;source=workspace:guidonia1m;dateTime=2012,9,20,0,0,0;format=xyz&RawDataOutput=rawMesh
 
 Si tratta di una mesh srotolata a comporre un vettore di triangoli in formato testuale xyz.
 Si riporta di seguito solo un frammento esemplificativo:
