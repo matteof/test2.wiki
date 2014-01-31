@@ -38,7 +38,7 @@ I parametri WPS (DataInputs=...) hanno il significato seguente:
 </ows:Exception></ows:ExceptionReport>
 }}}
 
-Si noti che il parametro '''resolution''' non definisce esattamente il passo dei triangoli ritornati (e quindi il numero max di triangoli ritornati) per i seguenti motivi:
+Si noti che il parametro '''resolution''' non definisce esattamente il passo dei triangoli ritornati (e quindi l' esatto numero di triangoli ritornati) per i seguenti motivi:
 * possono essere presenti diverse risoluzioni nella area richiesta, nel caso di DEM a risoluzione variabile; si veda http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/Rvr
 * in genere la risoluzione individua il livello di DEM da cui ricavare la mesh a meno di una tolleranza; es: se si richiede resolution=4.5 m/px e sono presenti i livelli della DEM a risoluzione 4  m/px e 8 m/px, l'algoritmo scegliera' il livello a 4 m/px. I triangoli avranno pertanto un passo di 4 m/px (o multiplo diquesto nel caso RVR). Se si richiede resolution = 7 m/px la risoluzione scelta sara' quella a 8 m/px ( e conseguentemente i triangoli avranno un passo di 8 m/px). 
 Pertanto se si esige di avere comunque una risposta ma che anche rispetti il vincolo sul massimo numero di vertici si dovra' OMETTERE il parametro resolution.
