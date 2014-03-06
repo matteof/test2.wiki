@@ -68,9 +68,9 @@ http://95.110.188.243:8084/DbMAP_CsWps/proxyWmsProcViewWps.jsp?VERSION=1.1.1&STY
 }}}
 
 == AdditionalFilterString e i parametri di bind ==
-E' stato introdotto il concetto di AdditionalFilterString, frammento sql da concatenare alla clausola where della definizione del layer con parametri liberi sostuitibili a livello di richiesta, tramite il parametro opzionale '''paramMap''', che fornisce l'associazione <parametro di bind> = <valore>  da sostituire nella additionalFilterString.
+E' stato introdotto il concetto di AdditionalFilterString, frammento sql da concatenare alla clausola ''where'' della definizione del layer con parametri di bind a livello di richiesta, tramite il parametro opzionale '''paramMap''', che fornisce l'associazione <parametro di bind> = <valore>  da sostituire nella additionalFilterString.
 
-I parametri liberi sono designati nella definizione della additionalFilterString da opportuni placemark della forma: 
+I parametri di bind sono designati nella definizione della additionalFilterString da opportuni placemark della forma: 
 
 {{{
 $$nome-parametro$$. 
@@ -125,7 +125,7 @@ che si tradurra' in :
 </ows:ExceptionReport>
 }}}
 
-Inoltre la stringa paramMap NON puo' contenere i caratteri ";" e "@" in quanto gia' utilizzati dal protocollo WPS, ma se fossero necessari nella definizione di paramMap, e' supportato il decoding automatico della paramMap da ''base64'' (nella codifca ''base64' non compare il carattere ":").
+Inoltre la stringa paramMap NON puo' contenere i caratteri ";" e "@" in quanto gia' utilizzati dal protocollo WPS, ma se fossero necessari nella definizione di paramMap, e' supportato il decoding automatico della paramMap da ''base64'' (nella codifca ''base64'' non compare il carattere ":").
 Ad esempio sarebbe accettabile che la precedente richiesta WPS venissa modificata nel modo seguente :
 
 {{{
