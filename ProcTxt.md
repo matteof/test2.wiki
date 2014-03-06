@@ -46,19 +46,14 @@ REQUEST=Execute&
 Identifier=GetProcViewMap&
 DataInputs=bbox=1655984,4839808,1656080,4839904;w=384;h=384&
 RawDataOutput=BinaryOutput&
-where=cod_variet=655
+source=workspace=empoli&
+separator=,
+paramMap=a:1,b:2&
 }}}
 
 
 Con parametri WPS '''bbox''', '''w''', '''h''' che definiscono rispettivamente l'area geografica di rasterizzazionem la width e la height dell'immagine (in formato JPEG) ritornata.
-Il parametro '''opzionale''' where consente di definire una condizione SQL per filtrare i vettoriali da utilizzare. Nel semplice esempio sopra visto, solo i vettoriali soddisfacenti il filtro "cod_variet=655" saranno disegnati. Si noti che la condizione "where" e' SQL arbitraria.
-
-Esempio:
-
-{{{
-http://95.110.188.243:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetProcViewMap&DataInputs=bbox=1655984,4839808,1656080,4839904;
-w=384;h=384&RawDataOutput=BinaryOutput
-}}}
+Il parametro opzionale '''paramMap''' consente di definire una condizione SQL per filtrare i vettoriali da utilizzare, il parametro opzionale '''separator''' serve a spcificare il formato del valore del parametro '''paramMap'''. Ambedue i parametri verranno spiegati nella successiva sezione.
 
 Nell' applicativo ''Web DbMAP_CsWps'' e' presente una pagina .jsp che maschera il protocollo WPS e simula il protocollo WMS reindirizzando e traducendo le chiamate , in modo da rendere utilizzabile tale servizio WPS a client WMS:
 
