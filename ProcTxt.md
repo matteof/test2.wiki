@@ -141,6 +141,15 @@ Nel caso il decoding fallisca viene sollevato un errore OWS:
 }}}
 
 * l' '''additionalFilterString''' e' specificabile a livello di VectorSource, nell' xml di configurazione del layer: questo significa che i layer che abbisognano della STESSA'additionalFilterString devono usare lo STESSO VectorSource. Indicativamente una possibile configurazione potra' essere: un VectorSource SENZA additionalFilterString e uno o piu' VectorSource con la propria additionalFilterString.
-*se '''additionalFilterString'''e' malformata la visualizzazione fallisce:
-*se l'associazione non avviene perche' il parametro non e' passato: si visualizza come se '''additionalFilterString''' NON ci fosse.
-*se nella '''paramMap''' un certo parametro viene associato  piu' volte, solo la prima occorrenza di associazione viene considerata.
+* se '''additionalFilterString'''e' malformata la visualizzazione fallisce:
+{{{
+<ows:ExceptionReport xsi:schemaLocation="http://www.opengis.net/ows/1.1 http://schemas.opengis.net/ows/1.1.0/owsExceptionReport.xsd" version="1.1.0">
+    <ows:Exception exceptionCode="ComputingServerError">
+        <ows:ExceptionText>
+            GenericErr Additional filter string error: No matching token delimiter "$$"
+        </ows:ExceptionText>
+    </ows:Exception>
+</ows:ExceptionReport>
+}}}
+* se l'associazione non avviene perche' il parametro non e' passato: si visualizza come se '''additionalFilterString''' NON ci fosse.
+* se nella '''paramMap''' un certo parametro viene associato  piu' volte, solo la prima occorrenza di associazione viene considerata.
