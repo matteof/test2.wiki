@@ -47,12 +47,23 @@ Pertanto se si esige di avere comunque una risposta ma che anche rispetti il vin
 === Poligono di clipping ===
 E' possibile clippare la mesh con un poligono specificato dal parametro polygon: si tratta di un poligono con un contorno esterno e 0 o piu' buchi.
 
+Ad esempio consideraimo il poligono in formato WKT:
+{{{
+POLYGON((2321496.644985 4650528.882841, 2326744.644985 4653760.882841, 2326872.644985 4646176.882841, 2324760.644985 4647904.882841, 2326200.644985 4650208.882841, 2325432.644985 4652384.882841, 2323512.644985 4650656.882841, 2325080.644985 4649120.882841, 2324696.644985 4648096.882841, 2323416.644985 4648832.882841, 2321496.644985 4650528.882841))
+}}}
+
 === Clipping fine ===
 [[Image(fine.jpg)]]
-
+richiesta:
+{{{
+http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetFullMesh&DataInputs=polygon=POLYGON%28%282321496.644985%204650528.882841,%202326744.644985%204653760.882841,%202326872.644985%204646176.882841,%202324760.644985%204647904.882841,%202326200.644985%204650208.882841,%202325432.644985%204652384.882841,%202323512.644985%204650656.882841,%202325080.644985%204649120.882841,%202324696.644985%204648096.882841,%202323416.644985%204648832.882841,%202321496.644985%204650528.882841%29%29;maxPoints=200000;source=workspace:guidonia1m;resolution=64;format=xyz;wantClip=true&RawDataOutput=rawMesh
+}}
 === Clipping rozzo (non ci sono triangoli generati dal clipping) ===
 [[Image(coarse.jpg)]]
-
+richiesta:
+{{{
+http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetFullMesh&DataInputs=polygon=POLYGON%28%282321496.644985%204650528.882841,%202326744.644985%204653760.882841,%202326872.644985%204646176.882841,%202324760.644985%204647904.882841,%202326200.644985%204650208.882841,%202325432.644985%204652384.882841,%202323512.644985%204650656.882841,%202325080.644985%204649120.882841,%202324696.644985%204648096.882841,%202323416.644985%204648832.882841,%202321496.644985%204650528.882841%29%29;maxPoints=200000;source=workspace:guidonia1m;resolution=64;format=xyz&RawDataOutput=rawMesh
+}}
 === Formati di output ===
 Sono stati implementati i seguenti formati:
 
