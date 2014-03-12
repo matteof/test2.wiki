@@ -27,7 +27,7 @@ I parametri WPS (DataInputs=...) hanno il significato seguente:
 * (obbligatorio) '''maxPoints''' indica il numero max di vertici; in nessun caso verra' tornato un numero di vertici superiore;
 * (opzionale) '''format''' indica il fomrato di output desiderato (vedi nel seguito)
 * (opzionale) '''resolution''' indica la risoluzione della DEM da impiegare per produrre la mesh (ossia il passo dei triangoli della mesh); Se '''resolution''' non e' indicata, verra' scelta il livello di risoluzione della DEM tale che il numero di vertici ritornati sia inferiore a '''maxPoints'''. Se e' indicata e il numero di vertici ritornato e' superiore a '''maxPoints''' si ha una condizione di errore WPS:
-* (opzionale) '''wantClip''' indica se il clipping verso il poligono deve essere effettuato grossolano (i triangoli a cavallo del bordo vengono presi per intero) o fine ( i triangoli a cavllo del bordo vengono clippati sul poligono, generando un numero potenzialmente grande di triangoli).
+* (opzionale) '''wantClip''' indica se il clipping verso il poligono deve essere effettuato grossolano (i triangoli a cavallo del bordo vengono presi per intero) o fine ( i triangoli a cavallo del bordo vengono clippati sul poligono, generando un numero potenzialmente grande di triangoli).
 {{{
 <ows:ExceptionReport xsi:schemaLocation="http://www.opengis.net/ows/1.1 http://schemas.opengis.net/ows/1.1.0/owsExceptionReport.xsd" version="1.1.0">
    <ows:Exception exceptionCode="NoApplicableCode">
@@ -46,6 +46,10 @@ Pertanto se si esige di avere comunque una risposta ma che anche rispetti il vin
 
 === Poligono di clipping ===
 E' possibile clippare la mesh con un poligono specificato dal parametro polygon: si tratta di un poligono con un contorno esterno e 0 o piu' buchi.
+
+[[Image(fine)]]
+
+[[Image(coarse)]]
 
 === Formati di output ===
 Sono stati implementati i seguenti formati:
