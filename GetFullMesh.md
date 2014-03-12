@@ -21,12 +21,13 @@ DataInputs=bbox=2320000,4658176,2320600,4658848;maxPoints=200000;source=workspac
 I parametri WPS (DataInputs=...) hanno il significato seguente:
 
 * (obbligatorio) '''source'''  indica la DEM da impiegare;
-* (obbligatorio) '''bbox'''definisce l'area geografica;
+* (opzionale) '''bbox''' definisce l'area geografica rettangolare; 
+* (opzionale) '''polygon''' definisce l'area geografica contenuta nel poligono specificato in formato WKT; ALMENO UNO DEI DUE PARAMETRI ( '''bbox''', '''polygon''') deve essere presente;
 * (opzionale) '''dateTime''' indica la sezione storica della DEM storicizzata da impiegare. Se la Dem non e' storicizzata, non verra' impiegata;
 * (obbligatorio) '''maxPoints''' indica il numero max di vertici; in nessun caso verra' tornato un numero di vertici superiore;
 * (opzionale) '''format''' indica il fomrato di output desiderato (vedi nel seguito)
 * (opzionale) '''resolution''' indica la risoluzione della DEM da impiegare per produrre la mesh (ossia il passo dei triangoli della mesh); Se '''resolution''' non e' indicata, verra' scelta il livello di risoluzione della DEM tale che il numero di vertici ritornati sia inferiore a '''maxPoints'''. Se e' indicata e il numero di vertici ritornato e' superiore a '''maxPoints''' si ha una condizione di errore WPS:
-
+* (opzionale) '''wantClip''' indica se il clipping verso il poligono deve essere effettuato grossolano (i triangoli a cavallo del bordo vengono presi per intero) o fine ( i triangoli a cavllo del bordo vengono clippati sul poligono, generando un numero potenzialmente grande di triangoli).
 {{{
 <ows:ExceptionReport xsi:schemaLocation="http://www.opengis.net/ows/1.1 http://schemas.opengis.net/ows/1.1.0/owsExceptionReport.xsd" version="1.1.0">
    <ows:Exception exceptionCode="NoApplicableCode">
@@ -42,6 +43,9 @@ Si noti che il parametro '''resolution''' non definisce esattamente il passo dei
 * possono essere presenti diverse risoluzioni nella area richiesta, nel caso di DEM a risoluzione variabile; si veda http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/Rvr
 * in genere la risoluzione individua il livello di DEM da cui ricavare la mesh a meno di una tolleranza; es: se si richiede resolution=4.5 m/px e sono presenti i livelli della DEM a risoluzione 4  m/px e 8 m/px, l'algoritmo scegliera' il livello a 4 m/px. I triangoli avranno pertanto un passo di 4 m/px (o multiplo diquesto nel caso RVR). Se si richiede resolution = 7 m/px la risoluzione scelta sara' quella a 8 m/px ( e conseguentemente i triangoli avranno un passo di 8 m/px). 
 Pertanto se si esige di avere comunque una risposta ma che anche rispetti il vincolo sul massimo numero di vertici si dovra' OMETTERE il parametro resolution.
+
+=== Poligono di clipping ===
+E' possibile clippare la mesh con un poligono specificato dal parametro polygon: si tratta di un poligono con un contorno esterno e 0 o piu' buchi.
 
 === Formati di output ===
 Sono stati implementati i seguenti formati:
