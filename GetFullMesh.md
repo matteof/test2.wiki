@@ -47,8 +47,10 @@ Pertanto se si esige di avere comunque una risposta ma che anche rispetti il vin
 === Poligono di clipping ===
 E' possibile clippare la mesh con un poligono specificato dal parametro polygon: si tratta di un poligono con un contorno esterno e 0 o piu' buchi.
 
+=== Clipping fine ===
 [[Image(fine.jpg)]]
 
+=== Clipping rozzo (non ci sono triangoli generati dal clipping) ===
 [[Image(coarse.jpg)]]
 
 === Formati di output ===
