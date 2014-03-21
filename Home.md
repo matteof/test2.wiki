@@ -24,6 +24,8 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:GetFullMesh "> Generazione al volo di mesh da DEM senza semplificazione (GetFullMesh) ."] '' new! ''
 
+[wiki:GetAverageHeightSlopeAzimuth "> Funzioni di misurazione della dem mediate su poligono (GetAverageHeight, GetAverageSlope, GetAverageAzimuth) ."] '' new! ''
+
 [[BR]]
 [[BR]]
 
