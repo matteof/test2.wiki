@@ -36,7 +36,8 @@ I parametri WPS (DataInputs=...) hanno il significato seguente:
          Error in CGetFullMeshAlgo->GetFullMesh. CBuilder3d errorcode=21
          source in workspace :postgres/password@PG:192.168.211.101:5432/Raster_Format?name=guidonia1m;pkId=114;rwmode=r;dateTime=2012,9,20,0,0,0
    </ows:ExceptionText>
-</ows:Exception></ows:ExceptionReport>
+</ows:Exception>
+</ows:ExceptionReport>
 }}}
 
 Si noti che il parametro '''resolution''' non definisce esattamente il passo dei triangoli ritornati (e quindi l' esatto numero di triangoli ritornati) per i seguenti motivi:
