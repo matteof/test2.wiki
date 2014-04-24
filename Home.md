@@ -26,7 +26,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:GetAverageHeightSlopeAzimuth "> Funzioni di misurazione della dem mediate su poligono (GetAverageHeight, GetAverageSlope, GetAverageAzimuth) ."] 
 
-[wiki:Hydtrology "> Funzioni per l'idrografia esondazione, linea di deflusso, bacino della diga(ComputeFlood, CalcFlowLine, CalcDikeBasin) ."] '' new! ''
+[wiki:Hydrology "> Funzioni per l'idrografia esondazione, linea di deflusso, bacino della diga(ComputeFlood, CalcFlowLine, CalcDikeBasin) ."] '' new! ''
 
 [[BR]]
 [[BR]]
