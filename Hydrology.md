@@ -3,7 +3,13 @@
 [[TOC]]
 
 == Calcolo area di esondazione ==
+{{{
 
+}}}
+
+{{{
+
+}}}
 == Calcolo della linea di deflusso ==
 
 {{{
