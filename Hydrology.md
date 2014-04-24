@@ -6,5 +6,7 @@
 
 == Calcolo della linea di deflusso ==
 
+[[Image(downflow.jpg)]]
+
 == Calcolo del bacino di una diga ==
 
