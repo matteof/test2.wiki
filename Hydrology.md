@@ -14,6 +14,8 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVIC
 ...
 1721360.5 4680240.5 0)))"}
 }}}
+
+[[Image(flood.jpg)]]
 == Calcolo della linea di deflusso ==
 
 {{{
