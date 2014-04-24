@@ -18,3 +18,8 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVIC
 
 == Calcolo del bacino di una diga ==
 
+[[Image(dike1.jpg)]]
+Definizione della diga
+
+[[Image(dike2.jpg)]]
+Calcolo del bacino della diga
