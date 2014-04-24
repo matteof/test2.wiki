@@ -20,11 +20,13 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:ProcTxt "> Generazione procedurale di Coverage Textures."]
 
-[wiki:Rvr "> Raster a risoluzione variabile."] '' new! ''
+[wiki:Rvr "> Raster a risoluzione variabile."] 
 
-[wiki:GetFullMesh "> Generazione al volo di mesh da DEM senza semplificazione (GetFullMesh) ."] '' new! ''
+[wiki:GetFullMesh "> Generazione al volo di mesh da DEM senza semplificazione (GetFullMesh) ."] 
 
-[wiki:GetAverageHeightSlopeAzimuth "> Funzioni di misurazione della dem mediate su poligono (GetAverageHeight, GetAverageSlope, GetAverageAzimuth) ."] '' new! ''
+[wiki:GetAverageHeightSlopeAzimuth "> Funzioni di misurazione della dem mediate su poligono (GetAverageHeight, GetAverageSlope, GetAverageAzimuth) ."] 
+
+[wiki:Hydtrology "> Funzioni per l'idrografia esondazione, linea di deflusso, bacino della diga(ComputeFlood, CalcFlowLine, CalcDikeBasin) ."] '' new! ''
 
 [[BR]]
 [[BR]]
