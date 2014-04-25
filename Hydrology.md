@@ -21,9 +21,7 @@ La funzione ritorna la geometria poligonale in formato wkt della area di esondaz
 
 === Esempi ===
 
-*formato raw text
-
-== Calcolo area di esondazione ==
+Calcolo area di esondazione in formato raw text;
 
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&srid=EPSG:3003&DataInputs=x=1625936.5;y=4831261.30078125;h=1;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
 
@@ -36,6 +34,7 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVIC
 }}}
 
 [[Image(flood.jpg)]]
+
 ==  !CalcFlowLine==
 
 Calcolo della linea di deflusso DEM a partire dal punto passato in input. 
@@ -52,7 +51,7 @@ La funzione ritorna la geometria in formato wkt della linea di deflusso.
 
 === Esempi ===
 
-*formato raw text
+Calcolo della linea di deflusso in formato raw text:
 
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcFlowLine&DataInputs=x=1711280.5;y=4750723.69921875;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
 
@@ -69,10 +68,10 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVIC
 
 == !CalcDikeBasin ==
 
-Calcola del bacino di una diga a partire da una polilinea di due o tre punti passata in input.
+Calcolo del bacino di una diga a partire da una polilinea di due o tre punti passata in input.
 Se la linea di input ha tre punti, il terzo punto (idealmente formante un angolo circa retto con il segmento dato dai primi due punti, che definisce lo sbarramento della diga) determina da che parte della diga va effettuto l'invaso.
 
-== Parametri ==
+=== Parametri ===
 
 * source: identificativo della DEM su cui effettuare il calcolo;
 * points: coordinate separate da virgola di due o tre punti; il terzo punto (se presente) determina da che parte della diga va effettuto l'invaso;
@@ -80,7 +79,9 @@ Se la linea di input ha tre punti, il terzo punto (idealmente formante un angolo
 * format (opzionale): in cui si desidera la risposta (raw-text o json);
 * wantHoles (opzionale): se = 1 il poligono di output non conterra' buchi;
 
-== Esempi ==
+=== Esempi ===
+
+Calcolo del bacino di una diga in formato raw text:
 
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcDikeBasin&&DataInputs=points=LINESTRING%281644560.5%204756720.5009765625,%201649168.5%204751984.5009765625%29;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
 
