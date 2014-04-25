@@ -68,3 +68,13 @@ La copia tramite CP puo' essere effettuta programmaticamente tramite la funzione
 
 Almeno uno dei casi tra gcpInputFile , gcpInputCsv, parametri srcX, srcY, dstX, dstY deve essere presente altrimenti sara' impossibile costruire la trasformazione tra le mappe.
 
+==== Formato CSV ===
+Il formato del documento per le coppie dei GCPs e' di tipo CSV e precisamente:
+{{{
+srcX1,srcY1 dstX1,dstY1
+srcX1,srcY1 dstX1,dstY1
+srcX1,srcY1 dstX1,dstY1
+...
+...
+srcXn,srcYn dstXn,dstYn
+}}}
