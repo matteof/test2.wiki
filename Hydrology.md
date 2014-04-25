@@ -14,9 +14,10 @@ La funzione ritorna la geometria poligonale in formato wkt della area di esondaz
 * x: ascissa del punto da cui nasce la linea di deflusso;
 * y: ordinata del punto da cui nasce la linea di deflusso;
 * maxRange (opzionale): distanza massima entro la quale si vuole effettuare il calcolo;
-* format (opzionale): in cui si desidera la risposta (raw-text o json);
 * h : altezza dell'acqua relativa al punto di esondazione;
-* tolerance (opzionale) : specica la tolleranza da impiegare nel processo di vettorializzazione della area di esondazione.
+* tolerance (opzionale) : specica la tolleranza da impiegare nel processo di vettorializzazione della area di esondazione;
+* format (opzionale): in cui si desidera la risposta (raw-text o json);
+* wantHoles (opzionale): se = 1 il poligono di output non conterra' buchi.
 
 === Esempi ===
 
@@ -68,11 +69,20 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVIC
 
 == !CalcDikeBasin ==
 
-Calcola del bacino di una diga a partire da una poliliena di due o tre punti passata in input.
-Se la linea ha re punti il terzo punto serve a determinare da che parte della diga va effettuto l'invaso.
+Calcola del bacino di una diga a partire da una polilinea di due o tre punti passata in input.
+Se la linea di input ha tre punti, il terzo punto (idealmente formante un angolo circa retto con il segmento dato dai primi due punti, che definisce lo sbarramento della diga) determina da che parte della diga va effettuto l'invaso.
+
+== Parametri ==
+
+* source: identificativo della DEM su cui effettuare il calcolo;
+* points: coordinate separate da virgola di due o tre punti; il terzo punto (se presente) determina da che parte della diga va effettuto l'invaso;
+* maxRange (opzionale): distanza massima entro la quale si vuole effettuare il calcolo;
+* format (opzionale): in cui si desidera la risposta (raw-text o json);
+* wantHoles (opzionale): se = 1 il poligono di output non conterra' buchi;
+
+== Esempi ==
 
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcDikeBasin&&DataInputs=points=LINESTRING%281644560.5%204756720.5009765625,%201649168.5%204751984.5009765625%29;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
-
 
 {{{
 {"geom": "MULTIPOLYGON (((1646576.5 4763088.5 0,..
