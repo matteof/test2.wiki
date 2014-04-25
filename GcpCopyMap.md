@@ -43,9 +43,14 @@ All'apertura, la view GCP notifica alla view destinazione che l'ha caricata la s
 Questo significa che i picking effettuati con il marker sulla view destinazione vengono notificati alla view GCP. 
 Inoltre su tale view e' presente, oltre lo stato del pick effettutato sulla view destinazione, anche il pick effettutato sulla GCP stessa.
 In tal modo la view GCP ha a disposizione una coppia di punti, uno sulla view destinazione e uno sulla view GCP che puo' essere aggiunta alla lista delle coppie Ground Control Point che definiscono la trasformazione tra dem destinazione e sorgente.
+
+[[Image(gcp1.jpg)]]
+
 Tale coppia e' mostrata sopra la mappa sorgente; accanto e' disponibile il comando per l'inserimento esplicito di tale coppia nella lista delle coppie GCP.
 La lista puo' essere cancellata con opportuno comando o editata a mano, tramite comando che apre una text-area con il contenuto della lista.
-In linea di principio si puo' pensare di usae la suddetta text-area per salvare su file o impostare da file la lista delle coppie GCP.
+
+[[Image(gcp2.jpg)]]
+In linea di principio si puo' pensare di usare la suddetta text-area per salvare su file o impostare da file la lista delle coppie GCP.
 Quando la lista delle coppie GPCe e' ritenuta soddisfacente si puo' effettuare la copia tramite la funzione WPS GcpCopyMap.
 
 === !GcpCopyMap ===
