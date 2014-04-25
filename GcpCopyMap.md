@@ -14,7 +14,7 @@ Al termine, in caso di successo, la pagina con la view della dem destinazione ve
 
 [[Image(upload1.jpg)]]
 
-=== CopyMap ===
+=== !CopyMap ===
 
 ==== Parametri ====
 
@@ -42,6 +42,6 @@ Quando la lista delle coppie GPCe e' ritenuta soddisfacente si puo' effettuare l
 
 
 
-=== GcpCopyMap ===
+=== !GcpCopyMap ===
 
 ==== Parametri ====
