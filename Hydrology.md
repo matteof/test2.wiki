@@ -17,7 +17,8 @@ La funzione ritorna la geometria poligonale in formato wkt della area di esondaz
 * h : altezza dell'acqua relativa al punto di esondazione;
 * tolerance (opzionale) : specica la tolleranza da impiegare nel processo di vettorializzazione della area di esondazione;
 * format (opzionale): in cui si desidera la risposta (raw-text o json);
-* wantHoles (opzionale): se = 1 il poligono di output non conterra' buchi.
+* wantHoles (opzionale): se = 1 il poligono di output non conterra' buchi;
+* zmin (opzionale): definisce la altezza assoluta al di sotto del quale NON verra' effettuato il calcolo dell'esondazione, tipicamente perche' considerata gia' sotto il livello del mare.
 
 === Esempi ===
 
