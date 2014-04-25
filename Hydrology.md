@@ -2,10 +2,29 @@
 
 [[TOC]]
 
+==  !ComputeFloodPolygon ==
+
+Calcolo l'area di esondazionesu una DEM a partire dal punto passato in input. 
+
+La funzione ritorna la geometria poligonale in formato wkt della area di esondazione.
+
+=== Parametri ===
+
+* source: identificativo della DEM su cui effettuare il calcolo;
+* x: ascissa del punto da cui nasce la linea di deflusso;
+* y: ordinata del punto da cui nasce la linea di deflusso;
+* maxRange (opzionale): distanza massima entro la quale si vuole effettuare il calcolo;
+* format (opzionale): in cui si desidera la risposta (raw-text o json);
+* h : altezza dell'acqua relativa al punto di esondazione;
+* tolerance (opzionale) : specica la tolleranza da impiegare nel processo di vettorializzazione della area di esondazione.
+
+=== Esempi ===
+
+*formato raw text
+
 == Calcolo area di esondazione ==
-{{{
+
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&srid=EPSG:3003&DataInputs=x=1625936.5;y=4831261.30078125;h=1;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
-}}}
 
 {{{
 {"geom": "MULTIPOLYGON (((1572432.5 4887472.5 0,1572624.5 4887440.5 0,1572720.5 4887312.5 0,1572880.5 4887376.5 0,1573040.5 4887024.5 0,1573200.5 4887184.5 0,
@@ -16,11 +35,26 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVIC
 }}}
 
 [[Image(flood.jpg)]]
-== Calcolo della linea di deflusso ==
+==  !CalcFlowLine==
 
-{{{
+Calcolo della linea di deflusso DEM a partire dal punto passato in input. 
+
+La funzione ritorna la geometria in formato wkt della linea di deflusso.
+
+=== Parametri ===
+
+* source: identificativo della DEM su cui effettuare il calcolo;
+* x: ascissa del punto da cui nasce la linea di deflusso;
+* y: ordinata del punto da cui nasce la linea di deflusso;
+* maxRange (opzionale): distanza massima entro la quale si vuole effettuare il calcolo;
+* format (opzionale): in cui si desidera la risposta (raw-text o json);
+
+=== Esempi ===
+
+*formato raw text
+
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcFlowLine&DataInputs=x=1711280.5;y=4750723.69921875;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
-}}}
+
 
 {{{
 {"geom": "LINESTRING (1711280.5 4750736.5 0,
@@ -32,11 +66,13 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVIC
 
 [[Image(downflow.jpg)]]
 
-== Calcolo del bacino di una diga ==
+== !CalcDikeBasin ==
 
-{{{
+Calcola del bacino di una diga a partire da una poliliena di due o tre punti passata in input.
+Se la linea ha re punti il terzo punto serve a determinare da che parte della diga va effettuto l'invaso.
+
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcDikeBasin&&DataInputs=points=LINESTRING%281644560.5%204756720.5009765625,%201649168.5%204751984.5009765625%29;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
-}}}
+
 
 {{{
 {"geom": "MULTIPOLYGON (((1646576.5 4763088.5 0,..
