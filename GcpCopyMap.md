@@ -15,8 +15,16 @@ Al termine, in caso di successo, la pagina con la view della dem destinazione ve
 [[Image(upload1.jpg)]]
 
 === !CopyMap ===
+La copia diretta puo' essere effettuta programmaticamente tramite la funzione WPS !CopyMap 
 
 ==== Parametri ====
+
+* source : path assoluto o ID del raster sorgente;
+* destination : path assoluto o ID del raster dem destinazione;
+* dstBox: area di interesse sul raster destinazione;
+* upradeRes (opzionale) : se =1 e la destinazione e' di tipo RVR, prima della copia essa viene upgradata nella area di interesse alla risoluzione della dem sorgente;
+
+Ritorna "ok" se non ci sono stati errori.
 
 == Copia sulla DEM tramite Ground Control Point==
 
@@ -40,8 +48,18 @@ La lista puo' essere cancellata con opportuno comando o editata a mano, tramite 
 In linea di principio si puo' pensare di usae la suddetta text-area per salvare su file o impostare da file la lista delle coppie GCP.
 Quando la lista delle coppie GPCe e' ritenuta soddisfacente si puo' effettuare la copia tramite la funzione WPS GcpCopyMap.
 
-
-
 === !GcpCopyMap ===
+La copia tramite CP puo' essere effettuta programmaticamente tramite la funzione WPS !GcpCopyMap 
 
 ==== Parametri ====
+
+* source : path assoluto o ID del raster sorgente;
+* destination : path assoluto o ID del raster dem destinazione;
+* dstBox: area di interesse sul raster destinazione;
+* upradeRes (opzionale) : se =1 e la destinazione e' di tipo RVR, prima della copia essa viene upgradata nella area di interesse alla risoluzione della dem sorgente;
+* gcpInputFile (opzionale): path assoluto ad un  documento testuale delle coppie GCP;
+* gcpInputCsv  (opzionale): documento testuale delle coppie GCP;
+* srcX, srcY, dstX, dstY (opzionale): lista delle coordinate dei punti GCP sorgente e destinazione;
+
+Almeno uno dei casi tra gcpInputFile , gcpInputCsv, parametri srcX, srcY, dstX, dstY deve essere presente altrimenti sara' impossibile costruire la trasformazione tra le mappe.
+
