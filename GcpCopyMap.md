@@ -1,6 +1,19 @@
 = Copia su DEM con e senza Ground Control Point =
 
 E' stata esposta l'interfaccia web per accedere alle funzionalita' di copia diretta e tramite Ground Control Point sulla DEM.
+I formati supportati da specifica sono i seguenti:
+
+||= '''Formato file''' =|| '''Estensione''' ||
+|| !GeoTiff ||  .tif  ||
+|| !ArcInfo ASCII Grid ||  .asc  ||
+|| !ArcInfo ASCII Grid ||  .grd  ||
+|| !ArcInfo Binary Grid ||  .adf  ||
+|| USGS ASCII DEM/CDED ||  .dem  ||
+|| SRTM DEM ||  .hgt  ||
+|| Floating point File ||  .flt  ||
+
+In pratica risulteranno importabili tutti i file supportati da GDAL.
+
 
 [[TOC]]
 
