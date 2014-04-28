@@ -3,7 +3,7 @@
 E' stata esposta l'interfaccia web per accedere alle funzionalita' di copia diretta e tramite Ground Control Point sulla DEM.
 I formati supportati da specifica sono i seguenti:
 
-||= '''Formato file''' =|| '''Estensione''' ||
+||= '''Formato file''' =||= '''Estensione''' =||
 || !GeoTiff ||  .tif  ||
 || !ArcInfo ASCII Grid ||  .asc  ||
 || !ArcInfo ASCII Grid ||  .grd  ||
