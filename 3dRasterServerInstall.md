@@ -18,8 +18,8 @@
 
 versione 1.1.2 - 1.1.3 (fix)
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.2.rar 3D Raster Servlet]
- * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.2.rar Applicativo web di test]
- * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.3.rar Applicativo web di test]
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.2.rar Applicativo web di test 1.1.2]
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.3.rar Applicativo web di test 1.1.3]
 
 versione 1.1.1
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.1.rar 3D Raster Servlet]
