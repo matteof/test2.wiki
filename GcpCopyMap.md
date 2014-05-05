@@ -41,7 +41,7 @@ Ritorna "ok" se non ci sono stati errori.
 
 == Copia sulla DEM tramite Ground Control Point==
 
-Se il flag "Use GCP" e' checkato,, la copia necessitera' della definizione dei round Conrol Point. Pertanto:
+Se il flag "Use GCP" e' checkato, la copia necessitera' della definizione dei round Conrol Point. Pertanto:
 * verra' uploadato il file scelto tiff, dem, zip ... sul server in una opportuna cartella temporanea; l'archivio zip ha senso se la dem da copiare consiste di piu' files : ad esempio .tfw , tif e .prj nel caso di TIFF non  GEOTIFF, oppure adf e cosi' via;
 * se l'archivio zip verra' scompattato nella suddetta cartella temporanea;
 * verra' invocata la funzione di conversione da dem temporanea a dem in formato GBR con costruzione della piramide per scopi di visualizzazone nel Computing Server; tale dem intermedia e' contenuta nell directory temporanea;
