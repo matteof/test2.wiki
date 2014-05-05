@@ -45,7 +45,7 @@ Se il flag "Use GCP" e' checkato, la copia necessitera' della definizione dei ro
 * verra' uploadato il file scelto tiff, dem, zip ... sul server in una opportuna cartella temporanea; l'archivio zip ha senso se la dem da copiare consiste di piu' files : ad esempio .tfw , tif e .prj nel caso di TIFF non  GEOTIFF, oppure adf e cosi' via;
 * se l'archivio zip verra' scompattato nella suddetta cartella temporanea;
 * verra' invocata la funzione di conversione da dem temporanea a dem in formato GBR con costruzione della piramide per scopi di visualizzazone nel Computing Server; tale dem intermedia e' contenuta nell directory temporanea;
-* le sopraviste fasi sono visibili tramite una opportuna finestra di log che da'lo stato corrente dell'operazione.
+* le sopraviste fasi sono visibili tramite una opportuna finestra di log che da' lo stato corrente dell'operazione.
 *Al termine della conversione, in caso di successo, la finestra di log carica una nuova view visualizzante la dem sorgente; questa view e' una versione customizzata della view standard del Computing Server al fine di inserire i Ground Control Point;
 * quando i Ground Control Point sono stati inseriti (vedi sezione successiva) si puo' effettuare la copia con tali GCP;
 * Al termine dell copia con GCP la view destinazione viene refreshata, la view GCP viene chiusa, la directory temporanea viene cancellata.
@@ -91,3 +91,23 @@ srcX1,srcY1 dstX1,dstY1
 ...
 srcXn,srcYn dstXn,dstYn
 }}}
+
+
+== Funzioni di Utilita' ==
+
+=== !CreateGbr ===
+
+La funzione !CreateGbr consente di creare un rastersource di tipo gbr dotato di piramide, copiandoci il contenuto di un rastersource sorgente.
+Un rastersource gbr con piramide e' utile se risulta necessario visualizzare ampie porzioni a bassa risoluzione di rastersource di grandi dimensioni, non e' necessario per : 
+
+* visualizzare piccoli rastersource;
+* visualizzare piccole porzioni di grandi rastersource al massimo livello di risoluzione;
+* copiare direattamente da un rastersource sorgente a rastersource destinazione;
+* copiare con Ground Control Points da un rastersource sorgente a rastersource destinazione;
+
+==== Parametri ====
+
+* source : path assoluto o ID del raster sorgente;
+* destination (opzionale): path assoluto o ID del raster dem destinazione.
+
+Se destination non e' specificato, e il sorgente e' specificato tramite path assoluto, il path al file .gbr viene creato nella stessa directory del sorgente, con lo stesso nome ed estenionse cambiata in .gbr.
