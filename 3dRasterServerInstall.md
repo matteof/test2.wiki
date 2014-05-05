@@ -16,8 +16,10 @@
 * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.3.rar DLL 3D Raster Server (1.1.3)] Fixes.
 === Servlet ===
 
-versione 1.1.2
+versione 1.1.2 - 1.1.3 (fix)
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.2.rar 3D Raster Servlet]
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.2.rar Applicativo web di test]
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.3.rar Applicativo web di test]
 
 versione 1.1.1
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.1.rar 3D Raster Servlet]
