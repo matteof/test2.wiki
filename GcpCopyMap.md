@@ -144,3 +144,10 @@ La richiesta ''function=!SetMap'', effettua l'upload della dem su server, eventu
 Se almeno uno tra i parametri ''gcpCsvFile'' e ''gcpCsvInput'' e' presente, viene effettuata la copia con GCP sul destinazione, altrimenti la copia diretta.
 Al termine della copia sul destinazione la directory temporanea viene cancellata.
 
+=== ''function=!cleanupTempDir'' ===
+
+La richiesta ''function=!cleanupTempDir'', effettua la cancellazione della directory temporanea contenente il file di cui viene fornito il path.
+Se tale directory non e' una directory temporanea di tomcat, la cancellazione non viene effettuata.
+
+==== Parametri ====
+* ''tempFile'' indica il path assoluto del file temporaneo da cancellare. La directory temporanea che lo contiene viene distrutta.
