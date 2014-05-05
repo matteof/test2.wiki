@@ -12,7 +12,8 @@
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.0.0.rar DLL 3D Raster Server (1.0.0)] Nuovi processi WPS per: [wiki:ProcTxt generazione procedurale delle textures]; generazione di mesh dal raster degli errori precalcolati dalla DEM; calcolo area di esondazione su DEM.
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.0.rar DLL 3D Raster Server (1.1.0)] Supporto Raster a Risoluzione Variabile; Nuovi processi WPS per: generazione di mesh dalla DEM senza semplificazione; Estesa Visualizzazione procedurale [wiki:ProcTxt generazione procedurale delle textures].
 * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.1.rar DLL 3D Raster Server (1.1.1)] Migliorata importazione e gestione raster RVR Oracle. Fixes.
-
+* [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.2.rar DLL 3D Raster Server (1.1.2)] Nuovi processi WPS per: misurazione mediata su poligono di altezza, pendenza, esposizione; calcolo linea di deflusso, e bacino della diga; Copia con upload su dem con e senza GCP.
+* [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.3.rar DLL 3D Raster Server (1.1.3)] Fixes.
 === Servlet ===
 
 versione 1.1.1
