@@ -14,6 +14,7 @@
 * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.1.rar DLL 3D Raster Server (1.1.1)] Migliorata importazione e gestione raster RVR Oracle. Fixes.
 * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.2.rar DLL 3D Raster Server (1.1.2)] Nuovi processi WPS per: misurazione mediata su poligono di altezza, pendenza, esposizione; calcolo linea di deflusso, e bacino della diga; Copia con upload su dem con e senza GCP.
 * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.3.rar DLL 3D Raster Server (1.1.3)] Fixes.
+
 === Servlet ===
 
 versione 1.1.2 - 1.1.3 (fix)
