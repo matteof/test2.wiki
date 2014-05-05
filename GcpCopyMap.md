@@ -112,14 +112,14 @@ Un rastersource gbr con piramide e' utile se risulta necessario visualizzare amp
 
 Se destination non e' specificato, e il sorgente e' specificato tramite path assoluto, il path al file .gbr viene creato nella stessa directory del sorgente, con lo stesso nome ed estensione cambiata in .gbr.
 
-== Jsp di upload DoUpload.jsp ==
+== Jsp di upload !DoUpload.jsp ==
 
 E' stata aggiunta al client DbMap CsWPs la pagina DoUpload.jsp che ha lo scopo di gestire l'upload sul server dell' archivio contenente la dem.
 Tutte le operazioni su server vengono fatte in una directory temporanea di tomcat.
 
 === ''function=!GenerateGcp'' === 
 
-=== Parametri ===
+==== Parametri ====
 
 * ''inputMap'' : ''input'' di tipo ''file'' contenente il binario del file da uploadare;
 * ''redirect'' : se diverso da 0 al termine dell' upload effettua la redirezione sulla view_gcp.jsp aperta sul sorgente al fine di poter settare i Ground Control Points;
@@ -131,7 +131,7 @@ Se almeno uno tra i parametri ''gcpCsvFile'' e ''gcpCsvInput'' e' presente viene
 
 La richiesta ''function=!SetMap'', effettua l'upload della dem su server, eventuale unzip e la copia (con o senza GCP) della dem sorgente sul destinazione.
 
-=== Parametri ===
+==== Parametri ====
 
 * ''upgradeRes'' (opzionale) se ="1" il destinazione viene upgradato alla risoluzione del sorgente prima di effettuare la copia;
 * ''gcpCsvFile'' (opzionale) ''input'' di tipo ''file'' contenente il documento csv dei Ground Control Point;
@@ -140,6 +140,6 @@ La richiesta ''function=!SetMap'', effettua l'upload della dem su server, eventu
 * ''destMap'' :  path assoluto o id del rastersource destinazione.
 * ''redirect'' : se diverso da 0 al termine della copia effettua la redirezione sulla view.jsp aperta sul destinazione;
 
-Se almeno uno tra i parametri ''gcpCsvFile'' e ''gcpCsvInput'' e' presente viene effettuata la copia con GCP sul destinazione, altrimenti la copia diretta.
+Se almeno uno tra i parametri ''gcpCsvFile'' e ''gcpCsvInput'' e' presente, viene effettuata la copia con GCP sul destinazione, altrimenti la copia diretta.
 Al termine della copia sul destinazione la directory temporanea viene cancellata.
 
