@@ -168,7 +168,7 @@ Per la configurazione del processo !GetProcViewMap si veda [http://www.geoflyer.
  * Accedere all'applicativo web di test [http://localhost:8080/DbMAP_CsWps/]  
 
 Installazioni DbMAP !CsWps di esempio in funzione:
-* Server Aruba  : [http://95.110.188.243:8084/DbMAP_CsWps/]
+* Server Aruba (defunct)  : [http://95.110.188.243:8084/DbMAP_CsWps/]
 * http://www.geoflyer.it/stoc3/DbMAP_CsWps/
 
 
