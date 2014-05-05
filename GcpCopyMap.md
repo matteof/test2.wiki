@@ -119,13 +119,14 @@ Tutte le operazioni su server vengono fatte in una directory temporanea di tomca
 
 === ''function=!GenerateGcp'' === 
 
+Effettua l'upload della dem sorgente in una cartella temporanea di tomcat (effettua l' unzip se necessario). 
+Dopo l'upload, produce un rastersource gbr a partire dalla dem uploadata in modo da poter permetter il settings delle coppie GCPs.
+
 ==== Parametri ====
 
 * ''inputMap'' : ''input'' di tipo ''file'' contenente il binario del file da uploadare;
-* ''redirect'' : se diverso da 0 al termine dell' upload effettua la redirezione sulla view_gcp.jsp aperta sul sorgente al fine di poter settare i Ground Control Points;
+* ''redirect'' : se diverso da 0 al termine dell' upload effettua la redirezione sulla view_gcp.jsp aperta al fine di visualizzare il rastersource gbr prodotto dal sorgente e poter cosi' settare i Ground Control Points;
 * ''destMap'' :  path assoluto o id del rastersource destinazione.
-
-Se almeno uno tra i parametri ''gcpCsvFile'' e ''gcpCsvInput'' e' presente viene effettuata la copia con GCP sul destinazione, altrimenti la copia diretta.
 
 === ''function=!SetMap'' ===
 
