@@ -93,7 +93,7 @@ srcXn,srcYn dstXn,dstYn
 }}}
 
 
-== Appenice ==
+== Appendice ==
 
 === Funzione WPS di Utilita' !CreateGbr ===
 
