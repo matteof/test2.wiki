@@ -20,9 +20,9 @@ In pratica risulteranno importabili tutti i file supportati da GDAL.
 == Copia diretta sulla DEM ==
 Se il flag "Use GCP" e' non checkato, la copia sara' diretta. Pertanto:
 * verra' uploadato il file scelto tiff, dem, zip ... sul server in una opportuna cartella temporanea; l'archivio zip ha senso se la dem da copiare consiste di piu' files : ad esempio .tfw , tif e .prj nel caso di TIFF non  GEOTIFF, oppure adf e cosi' via;
-* se l'archivio zip verra' scompattato nella suddetta cartella temporanea ;
+* se di tipo .zip, l'archivio zip verra' scompattato nella suddetta cartella temporanea;
 * verra' invocata la funzione di copia da dem temporanea a dem destinazione del Computing Server;
-* Le sopraviste fasi sono visibili tramite una opportuna finestra di log che da'lo stato corrente dell'operazione.
+* Le sopraviste fasi sono visibili tramite una opportuna finestra di log che da' lo stato corrente dell'operazione.
 Al termine, in caso di successo, la pagina con la view della dem destinazione verra' refreshata, la finestra di log viene chiusa, la directory temporanea viene cancellata.
 
 [[Image(upload1.jpg)]]
@@ -35,7 +35,7 @@ La copia diretta puo' essere effettuta programmaticamente tramite la funzione WP
 * source : path assoluto o ID del raster sorgente;
 * destination : path assoluto o ID del raster dem destinazione;
 * dstBox: area di interesse sul raster destinazione;
-* upradeRes (opzionale) : se =1 e la destinazione e' di tipo RVR, prima della copia essa viene upgradata nella area di interesse alla risoluzione della dem sorgente;
+* upradeRes (opzionale) : se = 1 e la destinazione e' di tipo RVR, prima della copia essa viene upgradata nella area di interesse alla risoluzione della dem sorgente;
 
 Ritorna "ok" se non ci sono stati errori.
 
@@ -43,7 +43,7 @@ Ritorna "ok" se non ci sono stati errori.
 
 Se il flag "Use GCP" e' checkato,, la copia necessitera' della definizione dei round Conrol Point. Pertanto:
 * verra' uploadato il file scelto tiff, dem, zip ... sul server in una opportuna cartella temporanea; l'archivio zip ha senso se la dem da copiare consiste di piu' files : ad esempio .tfw , tif e .prj nel caso di TIFF non  GEOTIFF, oppure adf e cosi' via;
-* se l'archivio zip verra' scompattato nella suddetta cartella temporanea ;
+* se l'archivio zip verra' scompattato nella suddetta cartella temporanea;
 * verra' invocata la funzione di conversione da dem temporanea a dem in formato GBR con costruzione della piramide per scopi di visualizzazone nel Computing Server; tale dem intermedia e' contenuta nell directory temporanea;
 * le sopraviste fasi sono visibili tramite una opportuna finestra di log che da'lo stato corrente dell'operazione.
 *Al termine della conversione, in caso di successo, la finestra di log carica una nuova view visualizzante la dem sorgente; questa view e' una versione customizzata della view standard del Computing Server al fine di inserire i Ground Control Point;
