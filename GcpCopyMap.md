@@ -95,12 +95,11 @@ srcXn,srcYn dstXn,dstYn
 
 == Servizio di caricamento DEM temporanee !TempDemMgr ==
 
-E' stata aggiunta al pacchetto 3d raster server il servizio !TempDemMgr che implementa:
-* caricamento dell' archivio contenente la dem: esso puo' essere un file singolo oppure un archivio in formato zip (nel qual caso viene effettuato unzip nella directory temporanea di upload); permette opzionalmente inoltre di convertire la dem nel piu' comodo (per scopi di visualizzazione) formato gbr con piramide; la conversione in formato gbr e' disabilitabile; ritorna il path del rastersource temporaneo (dem originale, o convertita in gbr);
-* cancellazione della directory temporanea;
+E' stata aggiunto al pacchetto 3d raster server il servizio !TempDemMgr che implementa:
+* caricamento dell' archivio contenente la dem: esso puo' essere un file singolo oppure un archivio in formato zip (nel qual caso viene effettuato unzip nella directory temporanea di upload); permette opzionalmente inoltre di convertire la dem nel formato gbr con piramide, piu' comodo per scopi di visualizzazione (vedi sotto); la conversione in formato gbr e' disabilitabile; ritorna il path del rastersource temporaneo (dem originale, o convertita in gbr) da impiegare per ulteriori operazioni con il Computing Server;
+* cancellazione di directory temporanea;
 
-Se si e' vericato un errore viene ritornato un documento xml con la descrizione dell'errore.
-Altrimenti la risposta e' di tipo plain/text, mentre il contenuto e' specifico della richiesta.
+Se si e' vericato un errore, viene ritornato un documento xml con la descrizione dell'errore, altrimenti la risposta e' di tipo plain/text, il contenuto e' specifico della richiesta.
 Tutte le operazioni su server vengono fatte in una directory temporanea di tomcat.
 
 === ''function=!UploadTempFile'' ===
@@ -110,14 +109,13 @@ Tutte le operazioni su server vengono fatte in una directory temporanea di tomca
 * ''inputMap'' : ''input'' di tipo ''file'' contenente il binario del file da uploadare;
 * ''wantGbr'' : (default=1) se uguale a 0 la conversione verso DEM in formato gbr e' disabilitata.
 
-Ritorna il path del rastersource temporaneo (dem originale uploadata, o sua conversione in gbr).
+Ritorna il path del rastersource temporaneo (dem originale uploadata, o sua conversione in gbr) da impiegare per ulteriori operazioni con il Computing Server.
 
 === ''function=!CleanupTempDir'' ===
 
 ==== Parametri ====
 
 * ''tempFile'' : path assoluto di file temporaneo, la cartella che lo contiene viene cancellata. Deve essere contenuto dentro una cartella temporanea di Tomcat, altrimenti la cancellazione non viene effettuata.
-
 
 === Nota sul formato Gbr con piramide ===
 
@@ -137,7 +135,7 @@ Un raster gbr con piramide e' utile se risulta necessario visualizzare ampie por
 
 === Funzione WPS di Utilita' !CreateGbr ===
 
-La funzione !CreateGbr consente di creare un rastersource di tipo gbr dotato di piramide, copiandoci il contenuto di un rastersource sorgente.
+La funzione !CreateGbr consente di creare un rastersource di tipo gbr dotato di piramide, copiandovi il contenuto di un rastersource sorgente.
 
 ==== Parametri ====
 
