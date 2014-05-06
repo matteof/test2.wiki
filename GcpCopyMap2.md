@@ -1,6 +1,6 @@
 [[TOC]]
 
-= API WEB/WPS =
+= Upload e copia : API WEB/WPS =
 
 == Funzione WPS !CopyMap ==
 La copia diretta puo' essere effettuta programmaticamente tramite la funzione WPS !CopyMap 
