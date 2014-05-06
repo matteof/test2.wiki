@@ -4,43 +4,7 @@
 
 Per le interfaccia client Web DbMap CsWps si veda: [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap DbMAP CsWps: Upload e copia]
 
-== Funzione WPS !CopyMap ==
-La copia diretta puo' essere effettuta programmaticamente tramite la funzione WPS !CopyMap 
 
-=== Parametri ===
-
-* source : path assoluto o ID del raster sorgente;
-* destination : path assoluto o ID del raster dem destinazione;
-* dstBox: area di interesse sul raster destinazione;
-* upradeRes (opzionale) : se = 1 e la destinazione e' di tipo RVR, prima della copia essa viene upgradata nella area di interesse alla risoluzione della dem sorgente;
-
-Ritorna "ok" se non ci sono stati errori.
-
-== Funzione WPS !GcpCopyMap ==
-La copia tramite GCP puo' essere effettuta programmaticamente tramite la funzione WPS !GcpCopyMap 
-
-=== Parametri ===
-
-* source : path assoluto o ID del raster sorgente;
-* destination : path assoluto o ID del raster dem destinazione;
-* dstBox: area di interesse sul raster destinazione;
-* upradeRes (opzionale) : se =1 e la destinazione e' di tipo RVR, prima della copia essa viene upgradata nella area di interesse alla risoluzione della dem sorgente;
-* gcpInputFile (opzionale): path assoluto ad un  documento testuale delle coppie GCP;
-* gcpInputCsv  (opzionale): documento testuale delle coppie GCP;
-* srcX, srcY, dstX, dstY (opzionale): lista delle coordinate dei punti GCP sorgente e destinazione;
-
-Almeno uno dei casi tra gcpInputFile, gcpInputCsv, parametri srcX, srcY, dstX, dstY deve essere presente altrimenti sara' impossibile costruire la trasformazione tra le mappe.
-
-==== Formato CSV ====
-Il formato del documento per le coppie dei GCPs e' di tipo CSV e precisamente:
-{{{
-srcX1,srcY1 dstX1,dstY1
-srcX1,srcY1 dstX1,dstY1
-srcX1,srcY1 dstX1,dstY1
-...
-...
-srcXn,srcYn dstXn,dstYn
-}}}
 
 == Servizio di caricamento DEM temporanee !TempDemMgr ==
 
@@ -92,3 +56,42 @@ La funzione !CreateGbr consente di creare un rastersource di tipo gbr dotato di 
 * destination (opzionale): path assoluto o ID del raster dem destinazione.
 
 Se destination non e' specificato, e il sorgente e' specificato tramite path assoluto, il path al file .gbr viene creato nella stessa directory del sorgente, con lo stesso nome ed estensione cambiata in .gbr.
+
+
+== Funzione WPS !CopyMap ==
+La copia diretta puo' essere effettuta programmaticamente tramite la funzione WPS !CopyMap 
+
+=== Parametri ===
+
+* source : path assoluto o ID del raster sorgente;
+* destination : path assoluto o ID del raster dem destinazione;
+* dstBox: area di interesse sul raster destinazione;
+* upradeRes (opzionale) : se = 1 e la destinazione e' di tipo RVR, prima della copia essa viene upgradata nella area di interesse alla risoluzione della dem sorgente;
+
+Ritorna "ok" se non ci sono stati errori.
+
+== Funzione WPS !GcpCopyMap ==
+La copia tramite GCP puo' essere effettuta programmaticamente tramite la funzione WPS !GcpCopyMap 
+
+=== Parametri ===
+
+* source : path assoluto o ID del raster sorgente;
+* destination : path assoluto o ID del raster dem destinazione;
+* dstBox: area di interesse sul raster destinazione;
+* upradeRes (opzionale) : se =1 e la destinazione e' di tipo RVR, prima della copia essa viene upgradata nella area di interesse alla risoluzione della dem sorgente;
+* gcpInputFile (opzionale): path assoluto ad un  documento testuale delle coppie GCP;
+* gcpInputCsv  (opzionale): documento testuale delle coppie GCP;
+* srcX, srcY, dstX, dstY (opzionale): lista delle coordinate dei punti GCP sorgente e destinazione;
+
+Almeno uno dei casi tra gcpInputFile, gcpInputCsv, parametri srcX, srcY, dstX, dstY deve essere presente altrimenti sara' impossibile costruire la trasformazione tra le mappe.
+
+==== Formato CSV ====
+Il formato del documento per le coppie dei GCPs e' di tipo CSV e precisamente:
+{{{
+srcX1,srcY1 dstX1,dstY1
+srcX1,srcY1 dstX1,dstY1
+srcX1,srcY1 dstX1,dstY1
+...
+...
+srcXn,srcYn dstXn,dstYn
+}}}
