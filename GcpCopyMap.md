@@ -35,6 +35,8 @@ In pratica risulteranno importabili tutti i file supportati da GDAL.
 
 == Copia sulla DEM tramite Ground Control Point ==
 
+[[Image(gcp1.jpg)]]
+
 Con riferimento alla funzionalita' di upload presente nel client DbMap CsWps, se il flag "Use GCP" e' checkato, la copia necessitera' della definizione dei Ground Conrol Point. Pertanto:
 * verra' uploadato il file scelto tiff, dem, zip ... sul server in una opportuna cartella temporanea; l'archivio zip ha senso se la dem da copiare consiste di piu' files : ad esempio .tfw , tif e .prj nel caso di TIFF non  GEOTIFF, oppure adf e cosi' via;
 * se l'archivio e' di tipo zip, verra' scompattato nella suddetta cartella temporanea;
@@ -51,7 +53,7 @@ Questo significa che i picking effettuati con il marker sulla view destinazione 
 Inoltre su tale view e' presente, oltre lo stato del pick effettutato sulla view destinazione, anche il pick effettutato sulla GCP stessa.
 In tal modo la view GCP ha a disposizione una coppia di punti, uno sulla view destinazione e uno sulla view GCP che puo' essere aggiunta alla lista delle coppie Ground Control Point che definiscono la trasformazione tra dem destinazione e sorgente.
 
-[[Image(gcp1.jpg)]]
+[[Image(gcp3.jpg)]]
 
 Tale coppia e' mostrata sopra la mappa sorgente; accanto e' disponibile il comando per l'inserimento esplicito '''Add Gcp''' di tale coppia nella lista delle coppie GCP.
 La lista puo' essere cancellata con l' opportuno comando ''Clear'' o editata a mano, tramite il comando ''View CSV Gcps'' che apre una text-area con il contenuto della lista.
