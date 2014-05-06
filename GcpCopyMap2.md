@@ -69,7 +69,7 @@ Non e' necessario che i raster sorgente e destinazione siano nello stesso sistem
 * dstBox: area di interesse sul raster destinazione;
 * upradeRes (opzionale) : se = 1 e la destinazione e' di tipo RVR, prima della copia essa viene upgradata nella area di interesse alla risoluzione della dem sorgente;
 
-Ritorna "ok" se non ci sono stati errori.
+Ritorna in formato plain/text "ok", se non ci sono stati errori.
 
 == API WPS !GcpCopyMap ==
 La copia tramite GCP da un raster sorgente ad un raster destinazione puo' essere effettuta programmaticamente tramite la API WPS !GcpCopyMap 
@@ -86,6 +86,8 @@ Non e' necessario che i raster sorgente e destinazione siano nello stesso sistem
 * srcX, srcY, dstX, dstY (opzionale): lista delle coordinate dei punti GCP sorgente e destinazione;
 
 Almeno uno dei casi tra gcpInputFile, gcpInputCsv, parametri srcX, srcY, dstX, dstY deve essere presente altrimenti sara' impossibile costruire la trasformazione tra le mappe.
+
+Ritorna in formato plain/text "ok", se non ci sono stati errori.
 
 === Nota sul formato CSV ===
 Il formato del documento per le coppie dei GCPs e' di tipo CSV e precisamente:
