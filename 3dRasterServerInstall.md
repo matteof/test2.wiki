@@ -19,12 +19,12 @@
 
 versione 1.1.3
 
- * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.3.rar 3D Raster Servlet : esposizione API upload DEM temporanee ]
- * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.3.rar Applicativo web di test 1.1.3]
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.3.rar 3D Raster Servlet ] : nuove API upload in 3d RasterServer, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2 vedi qui]
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.3.rar Applicativo client web 1.1.3]
 
 versione 1.1.2
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.2.rar 3D Raster Servlet]
- * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.2.rar Applicativo web di test 1.1.2 upload DEM temporanee ]
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.2.rar Applicativo client web di test 1.1.2] : upload DEM temporanee [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap vedi qui]
 
 versione 1.1.1
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.1.rar 3D Raster Servlet]
