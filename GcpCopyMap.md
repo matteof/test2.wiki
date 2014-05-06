@@ -57,8 +57,9 @@ Tale coppia e' mostrata sopra la mappa sorgente; accanto e' disponibile il coman
 La lista puo' essere cancellata con opportuno comando o editata a mano, tramite comando che apre una text-area con il contenuto della lista.
 
 [[Image(gcp2.jpg)]]
-Si puo' pensare di usare la suddetta text-area per salvare su file o impostare da file la lista delle coppie GCP.
-Quando la lista delle coppie GPCe e' ritenuta soddisfacente si puo' effettuare la copia tramite la funzione WPS GcpCopyMap.
+
+Si puo' usare la suddetta text-area per salvare su file o impostare da file la lista delle coppie GCP.
+Quando la lista delle coppie GPCe e' ritenuta soddisfacente si puo' effettuare la copia tramite la funzione WPS [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2#APIWPSGcpCopyMap GcpCopyMap].
 
 
 == Appendice  ==
