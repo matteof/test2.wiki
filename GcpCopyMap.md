@@ -3,6 +3,9 @@
 
 = DbMAP CsWps: Upload e copia =
 
+Per le API WEB/WPS si veda: [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2 Upload e copia API]
+
+
 == Copia su DEM con e senza Ground Control Point ==
 
 E' stata esposta l'interfaccia web per accedere alle funzionalita' di copia diretta e tramite Ground Control Point sulla DEM.
