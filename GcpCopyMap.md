@@ -59,3 +59,44 @@ La lista puo' essere cancellata con opportuno comando o editata a mano, tramite 
 [[Image(gcp2.jpg)]]
 Si puo' pensare di usare la suddetta text-area per salvare su file o impostare da file la lista delle coppie GCP.
 Quando la lista delle coppie GPCe e' ritenuta soddisfacente si puo' effettuare la copia tramite la funzione WPS GcpCopyMap.
+
+
+== Jsp di upload !DoUpload.jsp ==
+
+E' stata aggiunta al client DbMap CsWPs la pagina DoUpload.jsp che ha lo scopo di gestire l'upload sul server dell' archivio contenente la dem.
+Tutte le operazioni su server vengono fatte in una directory temporanea di tomcat.
+
+=== ''function=!GenerateGcp'' === 
+
+Effettua l'upload della dem sorgente in una cartella temporanea di tomcat (effettua l' unzip se necessario). 
+Dopo l'upload, produce un rastersource gbr a partire dalla dem uploadata in modo da poter permetter il settings delle coppie GCPs.
+
+==== Parametri ====
+
+* ''inputMap'' : ''input'' di tipo ''file'' contenente il binario del file da uploadare;
+* ''redirect'' : se diverso da 0 al termine dell' upload effettua la redirezione sulla view_gcp.jsp aperta al fine di visualizzare il rastersource gbr prodotto dal sorgente e poter cosi' settare i Ground Control Points;
+* ''destMap'' :  path assoluto o id del rastersource destinazione.
+
+=== ''function=!SetMap'' ===
+
+La richiesta ''function=!SetMap'', effettua l'upload della dem su server, eventuale unzip e la copia (con o senza GCP) della dem sorgente sul destinazione.
+
+==== Parametri ====
+
+* ''upgradeRes'' (opzionale) se ="1" il destinazione viene upgradato alla risoluzione del sorgente prima di effettuare la copia;
+* ''gcpCsvFile'' (opzionale) ''input'' di tipo ''file'' contenente il documento csv dei Ground Control Point;
+* ''gcpCsvInput'' (opzionale) testo contenente il documento csv dei Ground Control Point;
+* ''inputMap'' : ''input'' di tipo ''file'' contenente il binario del file da uploadare; dopo l'upload se si tratta di uno zip esso viene unzippato;
+* ''destMap'' :  path assoluto o id del rastersource destinazione.
+* ''redirect'' : se diverso da 0 al termine della copia effettua la redirezione sulla view.jsp aperta sul destinazione;
+
+Se almeno uno tra i parametri ''gcpCsvFile'' e ''gcpCsvInput'' e' presente, viene effettuata la copia con GCP sul destinazione, altrimenti la copia diretta.
+Al termine della copia sul destinazione la directory temporanea viene cancellata.
+
+=== ''function=!CleanupTempDir'' ===
+
+La richiesta ''function=!cleanupTempDir'', effettua la cancellazione della directory temporanea contenente il file di cui viene fornito il path.
+Se tale directory non e' una directory temporanea di tomcat, la cancellazione non viene effettuata.
+
+==== Parametri ====
+* ''tempFile'' indica il path assoluto del file temporaneo da cancellare. La directory temporanea che lo contiene viene distrutta.
