@@ -108,7 +108,7 @@ Tutte le operazioni su server vengono fatte in una directory temporanea di tomca
 ==== Parametri ====
 
 * ''inputMap'' : ''input'' di tipo ''file'' contenente il binario del file da uploadare;
-* ''wantGbr'' : (default=1) se uguale a 0 la conversion in DEM in formato gbr e' disabilitata.
+* ''wantGbr'' : (default=1) se uguale a 0 la conversione verso DEM in formato gbr e' disabilitata.
 
 Ritorna il path del rastersource temporaneo (dem originale uploadata, o sua conversione in gbr).
 
