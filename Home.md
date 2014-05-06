@@ -30,7 +30,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:GcpCopyMap "> Interfaccia client Web DbMAP CsWps per la copia su DEM con e senza Ground Control Point ."] '' new! ''
 
-[wiki:GcpCopyMap2 "> Funzioni per la copia su DEM con e senza Ground Control Point ."] '' new! ''
+[wiki:GcpCopyMap2 "> API WEB/WPS per la copia su DEM con e senza Ground Control Point ."] '' new! ''
 
 [[BR]]
 [[BR]]
