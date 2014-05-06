@@ -46,9 +46,9 @@ Un raster gbr con piramide e' utile se risulta necessario visualizzare ampie por
 * copiare direattamente da un rastersource sorgente a rastersource destinazione;
 * copiare con Ground Control Points da un rastersource sorgente a rastersource destinazione;
 
-== Funzione WPS di Utilita' !CreateGbr ==
+== API WPS di Utilita' !CreateGbr ==
 
-La funzione !CreateGbr consente di creare un rastersource di tipo gbr dotato di piramide, copiandovi il contenuto di un rastersource sorgente.
+L' API !CreateGbr consente di creare un rastersource di tipo gbr dotato di piramide, copiandovi il contenuto di un rastersource sorgente.
 
 === Parametri ===
 
@@ -58,8 +58,8 @@ La funzione !CreateGbr consente di creare un rastersource di tipo gbr dotato di 
 Se destination non e' specificato, e il sorgente e' specificato tramite path assoluto, il path al file .gbr viene creato nella stessa directory del sorgente, con lo stesso nome ed estensione cambiata in .gbr.
 
 
-== Funzione WPS !CopyMap ==
-La copia diretta puo' essere effettuta programmaticamente tramite la funzione WPS !CopyMap 
+== API WPS !CopyMap ==
+La copia diretta puo' essere effettuta programmaticamente tramite la API WPS !CopyMap 
 
 === Parametri ===
 
@@ -70,8 +70,8 @@ La copia diretta puo' essere effettuta programmaticamente tramite la funzione WP
 
 Ritorna "ok" se non ci sono stati errori.
 
-== Funzione WPS !GcpCopyMap ==
-La copia tramite GCP puo' essere effettuta programmaticamente tramite la funzione WPS !GcpCopyMap 
+== API WPS !GcpCopyMap ==
+La copia tramite GCP da un raster sorgente ad un raster destinazione puo' essere effettuta programmaticamente tramite la API WPS !GcpCopyMap 
 
 === Parametri ===
 
