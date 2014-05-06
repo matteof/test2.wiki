@@ -60,6 +60,7 @@ Se destination non e' specificato, e il sorgente e' specificato tramite path ass
 
 == API WPS !CopyMap ==
 La copia diretta puo' essere effettuta programmaticamente tramite la API WPS !CopyMap 
+Non e' necessario che i raster sorgente e destinazione siano nello stesso sistema di coordinate.
 
 === Parametri ===
 
@@ -72,6 +73,7 @@ Ritorna "ok" se non ci sono stati errori.
 
 == API WPS !GcpCopyMap ==
 La copia tramite GCP da un raster sorgente ad un raster destinazione puo' essere effettuta programmaticamente tramite la API WPS !GcpCopyMap 
+Non e' necessario che i raster sorgente e destinazione siano nello stesso sistema di coordinate.
 
 === Parametri ===
 
