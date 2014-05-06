@@ -2,6 +2,8 @@
 
 = Upload e copia : API WEB/WPS =
 
+Per le interfaccia client Web DbMap CsWps si veda: [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap Upload e copia]
+
 == Funzione WPS !CopyMap ==
 La copia diretta puo' essere effettuta programmaticamente tramite la funzione WPS !CopyMap 
 
@@ -13,7 +15,6 @@ La copia diretta puo' essere effettuta programmaticamente tramite la funzione WP
 * upradeRes (opzionale) : se = 1 e la destinazione e' di tipo RVR, prima della copia essa viene upgradata nella area di interesse alla risoluzione della dem sorgente;
 
 Ritorna "ok" se non ci sono stati errori.
-
 
 == Funzione WPS !GcpCopyMap ==
 La copia tramite GCP puo' essere effettuta programmaticamente tramite la funzione WPS !GcpCopyMap 
@@ -28,7 +29,7 @@ La copia tramite GCP puo' essere effettuta programmaticamente tramite la funzion
 * gcpInputCsv  (opzionale): documento testuale delle coppie GCP;
 * srcX, srcY, dstX, dstY (opzionale): lista delle coordinate dei punti GCP sorgente e destinazione;
 
-Almeno uno dei casi tra gcpInputFile , gcpInputCsv, parametri srcX, srcY, dstX, dstY deve essere presente altrimenti sara' impossibile costruire la trasformazione tra le mappe.
+Almeno uno dei casi tra gcpInputFile, gcpInputCsv, parametri srcX, srcY, dstX, dstY deve essere presente altrimenti sara' impossibile costruire la trasformazione tra le mappe.
 
 ==== Formato CSV ====
 Il formato del documento per le coppie dei GCPs e' di tipo CSV e precisamente:
