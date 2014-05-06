@@ -1,9 +1,9 @@
 
 [[TOC]]
 
-= DbMAP CsWps: Upload e copia =
+= Upload e copia : DbMAP !CsWps=
 
-Per le API WEB/WPS si veda: [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2 Upload e copia API]
+Per le API WEB/WPS si veda: [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2 Upload e copia WEB/WPS]
 
 
 == Copia su DEM con e senza Ground Control Point ==
