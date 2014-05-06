@@ -61,7 +61,7 @@ Si puo' pensare di usare la suddetta text-area per salvare su file o impostare d
 Quando la lista delle coppie GPCe e' ritenuta soddisfacente si puo' effettuare la copia tramite la funzione WPS GcpCopyMap.
 
 
-== Jsp di upload !DoUpload.jsp ==
+== Appendice : Jsp di upload !DoUpload.jsp ==
 
 E' stata aggiunta al client DbMap CsWPs la pagina DoUpload.jsp che ha lo scopo di gestire l'upload sul server dell' archivio contenente la dem.
 Tutte le operazioni su server vengono fatte in una directory temporanea di tomcat.
