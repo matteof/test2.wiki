@@ -56,7 +56,7 @@ L' API !CreateGbr consente di creare un rastersource di tipo gbr dotato di piram
 * destination (opzionale): path assoluto o ID del raster dem destinazione.
 
 Se destination non e' specificato, e il sorgente e' specificato tramite path assoluto, il path al file .gbr viene creato nella stessa directory del sorgente, con lo stesso nome ed estensione cambiata in .gbr.
-
+Ritorna in formato plain/text "ok", se non ci sono stati errori.
 
 == API WPS !CopyMap ==
 La copia diretta puo' essere effettuta programmaticamente tramite la API WPS !CopyMap 
