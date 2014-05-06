@@ -63,4 +63,4 @@ Quando la lista delle coppie GPCe e' ritenuta soddisfacente si puo' effettuare l
 
 == Appendice  ==
 
-Per ulteriori informazioni [GcpCopyMap3 qui].
+Per ulteriori informazioni, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap3 vedi qui].
