@@ -1,6 +1,18 @@
-= Copia su DEM con e senza Ground Control Point =
+
+[[TOC]]
+
+== Copia su DEM con e senza Ground Control Point ==
 
 E' stata esposta l'interfaccia web per accedere alle funzionalita' di copia diretta e tramite Ground Control Point sulla DEM.
+
+=== Copia diretta sulla DEM ===
+Se il flag "Use GCP" e' non checkato, la copia sara' diretta. Pertanto:
+* verra' uploadato il file scelto tiff, dem, zip ... sul server in una opportuna cartella temporanea; l'archivio zip ha senso se la dem da copiare consiste di piu' files : ad esempio .tfw , tif e .prj nel caso di TIFF non  GEOTIFF, oppure adf e cosi' via;
+* se di tipo .zip, l'archivio zip verra' scompattato nella suddetta cartella temporanea;
+* verra' invocata la funzione di copia da dem temporanea a dem destinazione del Computing Server;
+* Le sopraviste fasi sono visibili tramite una opportuna finestra di log che da' lo stato corrente dell'operazione.
+Al termine, in caso di successo, la pagina con la view della dem destinazione verra' refreshata, la finestra di log viene chiusa, la directory temporanea viene cancellata.
+
 I formati supportati da specifica sono i seguenti:
 
 ||= '''Formato file''' =||= '''Estensione''' =||
@@ -14,23 +26,12 @@ I formati supportati da specifica sono i seguenti:
 
 In pratica risulteranno importabili tutti i file supportati da GDAL.
 
-
-[[TOC]]
-
-== Copia diretta sulla DEM ==
-Se il flag "Use GCP" e' non checkato, la copia sara' diretta. Pertanto:
-* verra' uploadato il file scelto tiff, dem, zip ... sul server in una opportuna cartella temporanea; l'archivio zip ha senso se la dem da copiare consiste di piu' files : ad esempio .tfw , tif e .prj nel caso di TIFF non  GEOTIFF, oppure adf e cosi' via;
-* se di tipo .zip, l'archivio zip verra' scompattato nella suddetta cartella temporanea;
-* verra' invocata la funzione di copia da dem temporanea a dem destinazione del Computing Server;
-* Le sopraviste fasi sono visibili tramite una opportuna finestra di log che da' lo stato corrente dell'operazione.
-Al termine, in caso di successo, la pagina con la view della dem destinazione verra' refreshata, la finestra di log viene chiusa, la directory temporanea viene cancellata.
-
 [[Image(upload1.jpg)]]
 
-=== !CopyMap ===
+==== Funzione WPS !CopyMap ====
 La copia diretta puo' essere effettuta programmaticamente tramite la funzione WPS !CopyMap 
 
-==== Parametri ====
+===== Parametri =====
 
 * source : path assoluto o ID del raster sorgente;
 * destination : path assoluto o ID del raster dem destinazione;
@@ -39,7 +40,7 @@ La copia diretta puo' essere effettuta programmaticamente tramite la funzione WP
 
 Ritorna "ok" se non ci sono stati errori.
 
-== Copia sulla DEM tramite Ground Control Point==
+=== Copia sulla DEM tramite Ground Control Point ===
 
 Se il flag "Use GCP" e' checkato, la copia necessitera' della definizione dei round Conrol Point. Pertanto:
 * verra' uploadato il file scelto tiff, dem, zip ... sul server in una opportuna cartella temporanea; l'archivio zip ha senso se la dem da copiare consiste di piu' files : ad esempio .tfw , tif e .prj nel caso di TIFF non  GEOTIFF, oppure adf e cosi' via;
@@ -50,7 +51,7 @@ Se il flag "Use GCP" e' checkato, la copia necessitera' della definizione dei ro
 * quando i Ground Control Point sono stati inseriti (vedi sezione successiva) si puo' effettuare la copia con tali GCP;
 * Al termine dell copia con GCP la view destinazione viene refreshata, la view GCP viene chiusa, la directory temporanea viene cancellata.
 
-=== Definizione dei Ground Control Point ===
+==== Definizione dei Ground Control Point ====
 
 All'apertura, la view GCP notifica alla view destinazione che l'ha caricata la sua esistenza.
 Questo significa che i picking effettuati con il marker sulla view destinazione vengono notificati alla view GCP. 
@@ -66,10 +67,10 @@ La lista puo' essere cancellata con opportuno comando o editata a mano, tramite 
 Si puo' pensare di usare la suddetta text-area per salvare su file o impostare da file la lista delle coppie GCP.
 Quando la lista delle coppie GPCe e' ritenuta soddisfacente si puo' effettuare la copia tramite la funzione WPS GcpCopyMap.
 
-=== !GcpCopyMap ===
-La copia tramite CP puo' essere effettuta programmaticamente tramite la funzione WPS !GcpCopyMap 
+==== Funzione WPS !GcpCopyMap ====
+La copia tramite GCP puo' essere effettuta programmaticamente tramite la funzione WPS !GcpCopyMap 
 
-==== Parametri ====
+===== Parametri =====
 
 * source : path assoluto o ID del raster sorgente;
 * destination : path assoluto o ID del raster dem destinazione;
@@ -81,7 +82,7 @@ La copia tramite CP puo' essere effettuta programmaticamente tramite la funzione
 
 Almeno uno dei casi tra gcpInputFile , gcpInputCsv, parametri srcX, srcY, dstX, dstY deve essere presente altrimenti sara' impossibile costruire la trasformazione tra le mappe.
 
-=== Formato CSV ===
+==== Formato CSV ====
 Il formato del documento per le coppie dei GCPs e' di tipo CSV e precisamente:
 {{{
 srcX1,srcY1 dstX1,dstY1
@@ -92,18 +93,54 @@ srcX1,srcY1 dstX1,dstY1
 srcXn,srcYn dstXn,dstYn
 }}}
 
+== Servizio di caricamento DEM temporanee !TempDemMgr ==
 
-== Appendice ==
+E' stata aggiunta al pacchetto 3d raster server il servizio !TempDemMgr che implementa:
+* caricamento dell' archivio contenente la dem: esso puo' essere un file singolo oppure un archivio in formato zip (nel qual caso viene effettuato unzip nella directory temporanea di upload); permette opzionalmente inoltre di convertire la dem nel piu' comodo (per scopi di visualizzazione) formato gbr con piramide; la conversione in formato gbr e' disabilitabile; ritorna il path del rastersource temporaneo (dem originale, o convertita in gbr);
+* cancellazione della directory temporanea;
 
-=== Funzione WPS di Utilita' !CreateGbr ===
+Se si e' vericato un errore viene ritornato un documento xml con la descrizione dell'errore.
+Altrimenti la risposta e' di tipo plain/text, mentre il contenuto e' specifico della richiesta.
+Tutte le operazioni su server vengono fatte in una directory temporanea di tomcat.
 
-La funzione !CreateGbr consente di creare un rastersource di tipo gbr dotato di piramide, copiandoci il contenuto di un rastersource sorgente.
-Un rastersource gbr con piramide e' utile se risulta necessario visualizzare ampie porzioni a bassa risoluzione di rastersource di grandi dimensioni, non e' necessario per : 
+=== ''function=!UploadTempFile'' ===
+
+==== Parametri ====
+
+* ''inputMap'' : ''input'' di tipo ''file'' contenente il binario del file da uploadare;
+* ''wantGbr'' : (default=1) se uguale a 0 la conversion in DEM in formato gbr e' disabilitata.
+
+Ritorna il path del rastersource temporaneo (dem originale uploadata, o sua conversione in gbr).
+
+=== ''function=!CleanupTempDir'' ===
+
+==== Parametri ====
+
+* ''tempFile'' : path assoluto di file temporaneo, la cartella che lo contiene viene cancellata. Deve essere contenuto dentro una cartella temporanea di Tomcat, altrimenti la cancellazione non viene effettuata.
+
+
+=== Nota sul formato Gbr con piramide ===
+
+Per completezza segue una breve descrizione del formato raster gbr.
+Un raster gbr dotato di piramide si compone dei seguenti files:
+
+* <raster_name>.gbr : e' una tiff che contiene i metadati per le georeferenze e proiezione del raster;
+* directory <raster_name>_DATA : si compone di folders che contengono tanti files quanti sono le tiles del livello piu risolto;
+* directory <raster_name>_FILES: contiene i livelli di piramide; analogamente al caso del sopravisto livello piu' risolto, per ciascun livello <k> di piramide esistente del raster sono presenti: il file <raster_name>_n.tif e la directory  <raster_name>_pyr_<k>_DATA.
+
+Un raster gbr con piramide e' utile se risulta necessario visualizzare ampie porzioni a bassa risoluzione di rastersource di grandi dimensioni, non e' necessario per : 
 
 * visualizzare piccoli rastersource;
 * visualizzare piccole porzioni di grandi rastersource al massimo livello di risoluzione;
 * copiare direattamente da un rastersource sorgente a rastersource destinazione;
 * copiare con Ground Control Points da un rastersource sorgente a rastersource destinazione;
+
+
+=== Appendice ==
+
+=== Funzione WPS di Utilita' !CreateGbr ===
+
+La funzione !CreateGbr consente di creare un rastersource di tipo gbr dotato di piramide, copiandoci il contenuto di un rastersource sorgente.
 
 ==== Parametri ====
 
