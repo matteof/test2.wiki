@@ -135,9 +135,6 @@ Un raster gbr con piramide e' utile se risulta necessario visualizzare ampie por
 * copiare direattamente da un rastersource sorgente a rastersource destinazione;
 * copiare con Ground Control Points da un rastersource sorgente a rastersource destinazione;
 
-
-=== Appendice ==
-
 === Funzione WPS di Utilita' !CreateGbr ===
 
 La funzione !CreateGbr consente di creare un rastersource di tipo gbr dotato di piramide, copiandoci il contenuto di un rastersource sorgente.
