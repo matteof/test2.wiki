@@ -30,7 +30,7 @@ In pratica risulteranno importabili tutti i file supportati da GDAL.
 
 [[Image(upload1.jpg)]]
 
-=== Copia sulla DEM tramite Ground Control Point ===
+== Copia sulla DEM tramite Ground Control Point ==
 
 Con riferimento alla funzionalita' di upload presente nel client DbMap CsWps, se il flag "Use GCP" e' checkato, la copia necessitera' della definizione dei Ground Conrol Point. Pertanto:
 * verra' uploadato il file scelto tiff, dem, zip ... sul server in una opportuna cartella temporanea; l'archivio zip ha senso se la dem da copiare consiste di piu' files : ad esempio .tfw , tif e .prj nel caso di TIFF non  GEOTIFF, oppure adf e cosi' via;
@@ -41,7 +41,7 @@ Con riferimento alla funzionalita' di upload presente nel client DbMap CsWps, se
 * quando i Ground Control Point sono stati inseriti (vedi sezione successiva) si puo' effettuare la copia con tali GCP;
 * Al termine dell copia con GCP la view destinazione viene refreshata, la view GCP viene chiusa, la directory temporanea viene cancellata.
 
-==== Definizione dei Ground Control Point ====
+=== Definizione dei Ground Control Point ===
 
 All'apertura, la view GCP notifica alla view destinazione che l'ha caricata la sua esistenza.
 Questo significa che i picking effettuati con il marker sulla view destinazione vengono notificati alla view GCP. 
