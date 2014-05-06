@@ -2,7 +2,7 @@
 
 = Upload e copia : API WEB/WPS =
 
-Per le interfaccia client Web DbMap CsWps si veda: [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap !DbMAP CsWps: Upload e copia]
+Per le interfaccia client Web DbMap CsWps si veda: [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap DbMAP CsWps: Upload e copia]
 
 == Funzione WPS !CopyMap ==
 La copia diretta puo' essere effettuta programmaticamente tramite la funzione WPS !CopyMap 
