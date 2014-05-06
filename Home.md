@@ -28,7 +28,8 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Hydrology "> Funzioni per l'idrografia esondazione, linea di deflusso, bacino della diga(ComputeFlood, CalcFlowLine, CalcDikeBasin) ."] '' new! ''
 
-[wiki:GcpCopyMap "> Funzioni per la copia su DEM con e senza Ground Control Point ."] '' new! ''
+[wiki:GcpCopyMap "> Interfaccia client Web DbMAP CsWps per la copia su DEM con e senza Ground Control Point ."] '' new! ''
+[wiki:GcpCopyMap2 "> Funzioni per la copia su DEM con e senza Ground Control Point ."] '' new! ''
 
 [[BR]]
 [[BR]]
