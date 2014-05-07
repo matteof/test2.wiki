@@ -62,7 +62,3 @@ La lista puo' essere cancellata con l' opportuno comando ''Clear'' o editata a m
 
 Si puo' usare la suddetta text-area per salvare su file o impostare da file la lista delle coppie GCP.
 Quando la lista delle coppie GPCe e' ritenuta soddisfacente si puo' effettuare la copia tramite la funzione WPS [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2#APIWPSGcpCopyMap GcpCopyMap].
-
-== Appendice  ==
-
-Per ulteriori informazioni, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap3 vedi qui].
