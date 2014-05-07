@@ -59,7 +59,7 @@ Se destination non e' specificato, e il sorgente e' specificato tramite path ass
 Ritorna in formato plain/text "ok", se non ci sono stati errori.
 
 == API WPS !CopyMap ==
-La copia diretta puo' essere effettuta programmaticamente tramite la API WPS !CopyMap 
+La copia diretta puo' essere effettuta programmaticamente tramite la API WPS !CopyMap.
 Non e' necessario che i raster sorgente e destinazione siano nello stesso sistema di coordinate.
 
 === Parametri ===
