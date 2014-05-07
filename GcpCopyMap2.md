@@ -37,7 +37,7 @@ Un raster gbr dotato di piramide si compone dei seguenti files:
 
 * <raster_name>.gbr : e' una tiff che contiene i metadati per le georeferenze e proiezione del raster;
 * directory <raster_name>_DATA : si compone di folders che contengono tanti files quanti sono le tiles del livello piu risolto;
-* directory <raster_name>_FILES: contiene i livelli di piramide; analogamente al caso del sopravisto livello piu' risolto, per ciascun livello <k> di piramide esistente del raster sono presenti: il file <raster_name>_n.tif e la directory  <raster_name>_pyr_<k>_DATA.
+* directory <raster_name>_FILES: contiene i livelli di piramide; analogamente al caso del sopravisto livello piu' risolto, per ciascun livello <k> di piramide esistente del raster sono presenti: il file <raster_name>_<k>.tif e la directory  <raster_name>_pyr_<k>_DATA.
 
 Un raster gbr con piramide e' utile se risulta necessario visualizzare ampie porzioni a bassa risoluzione di rastersource di grandi dimensioni, non e' necessario per : 
 
