@@ -100,7 +100,9 @@ Ci si aspetta che dopo l'installazione di IPP la variabile PATH contenga anche l
  * C:\Program Files (x86)\Intel\ComposerXE-2011\redist\ia32\ipp
  * C:\Program Files (x86)\Intel\ComposerXE-2011\redist\ia32\ipp\1033
 
+Alternativamente, se si vuole evitare di installare IPP, un pacchetto rar contenente soltanto le dll di IPP a 32 bit puo' essere scaricato [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist.rar qui.]
 
+Di nuovo, si dovra' garantire che tali dll siano nel PATH o nella stessa diretcory dell'eseguibile che carichera' le dll del ComputingServer.
 
 [[BR]][[BR]]
 
