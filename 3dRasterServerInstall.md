@@ -161,9 +161,8 @@ Aggiornare DB Raster_Format, solo in caso di nuove versioni
  * "Raster->Import", importare i dati di esempio
  * Controllare i dati già importati
 
-=== Creare un workspace ===
- * Copiate un [attachment:workspace.xml] in '''CS_DLL_DIR'''.[[BR]]
- * Configurare il workspace con i layer e i path corretti, utilizzare il DbMAPRasterImporter per le informazioni necessarie al funzionamento dei rasters di tipo 3drf , ossia l'attributo ''url'' e l'attributo format, come nell'esempio seguente:
+=== Aggiornare il workspace con nuovi raster 3drf importati con DbMAPRasterImporter  ===
+ * Editare l workspace al fine di aggiungere layers di tipo 3drf importati con il DbMAPRasterImporter  come nell'esempio seguente:
 {{{
 ...
 <DataStore id="sardegna3drf" url="postgres/password@PG:127.0.0.1:5432/Raster_Format?name=sardegna;pkId=7" name="Sardegna 32m" format="3drf" />
