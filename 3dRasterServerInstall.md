@@ -144,11 +144,15 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
 Creare DB Raster_Format:
  * Lanciare pgAdmin (parte del bundle postgres)
- * Creare un database Postgres (non da template PostGIS)
+ * Creare un database Postgres 9.1 (non da template PostGIS, che deve essere presente con versione 1.5)
  * Effettuare il restore di "Raster_Format.backup"
 Aggiornare DB Raster_Format, solo in caso di nuove versioni
  * Update the database tables with the script: "updateTables_vX.X.X.sql"
 
+=== Creare un workspace ===
+ * Copiate un [attachment:workspace.xml] in '''CS_DLL_DIR'''.[[BR]]
+ * Configurare il workspace con i layer e i path corretti. Si noti che non necessariamente il Computing Server 
+ * Per caricare uno workspace occorre riavviare Tomcat (al momento).
 
 === DbMAPRasterImporter ===
  * Eseguire il programma DbMAPRasterImporter, in CS_DLL_DIR
