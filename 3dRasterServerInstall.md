@@ -152,7 +152,7 @@ Aggiornare DB Raster_Format, solo in caso di nuove versioni
 === Creare un workspace ===
  * Copiate un [attachment:workspace.xml] in '''CS_DLL_DIR'''.[[BR]]
  * Configurare il workspace con i layer e i path corretti. Si noti che non necessariamente il Computing Server 
- * Per caricare uno workspace occorre riavviare Tomcat (al momento).
+ * Per caricare lo workspace occorre riavviare Tomcat.
 
 === DbMAPRasterImporter ===
  * Eseguire il programma DbMAPRasterImporter, in CS_DLL_DIR
@@ -162,14 +162,14 @@ Aggiornare DB Raster_Format, solo in caso di nuove versioni
  * Controllare i dati già importati
 
 === Aggiornare il workspace con nuovi raster 3drf importati con DbMAPRasterImporter  ===
- * Editare l workspace al fine di aggiungere layers di tipo 3drf importati con il DbMAPRasterImporter  come nell'esempio seguente:
+ * Editare il workspace al fine di aggiungere i layers di tipo 3drf importati con il DbMAPRasterImporter, come nell'esempio seguente:
 {{{
 ...
 <DataStore id="sardegna3drf" url="postgres/password@PG:127.0.0.1:5432/Raster_Format?name=sardegna;pkId=7" name="Sardegna 32m" format="3drf" />
 ...
 }}}
 
- * Per caricare uno workspace occorre riavviare Tomcat (al momento).
+ * Si ricorda che per ricaricare lo workspace occorre riavviare Tomcat.
 
 La struttura dello workspace e' discussa [wiki:Workspace ">qui"]
 
