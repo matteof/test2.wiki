@@ -168,13 +168,14 @@ Aggiornare DB Raster_Format, solo in caso di nuove versioni
 <DataStore id="sardegna3drf" url="postgres/password@PG:127.0.0.1:5432/Raster_Format?name=sardegna;pkId=7" name="Sardegna 32m" format="3drf" />
 ...
 }}}
-dove l'url e' della format seguente per raster format su Postgres:
+dove l'url e' della forma seguente:
+* per raster format su Postgres:
 
 {{{
 <utente>/<password>@PG:<host>:<port>/<nome-del-db>?name=<descrizione>;pkId=<pk_id>
 }}}
 
-mentre per Oracle :
+* per raster format su Oracle :
 
 {{{
 <utente>/<password>@OCI:<host>:<port>/<nome-del-db>?name=<descrizione>;pkId=<pk_id>
