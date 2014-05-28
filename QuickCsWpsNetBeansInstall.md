@@ -48,7 +48,7 @@ echo Using CATALINA_TMPDIR: "%CATALINA_TMPDIR%"
  * Aggiungere progetto "3draster_deegree-wps"[[BR]]
 
  * OBSOLETO: Aggiungere progetto "proc_degree3"[[BR]]
-   OBSOLETO: Modificare build.xml (2 volte) al posto di
+   OBSOLETO: Modificare build.xml (2 volte) al posto di:[[BR]]
    OBSOLETO: {{{ <copy todir="D:\\DEVEL\\apache_software_foundation\\Tomcat_7.0.11\\webapps\\3draster_deegree-wps\\WEB-INF\\classes\\"> }}} [[BR]]
    OBSOLETO: mettere[[BR]]
    OBSOLETO: {{{ <copy todir="c:\\apache-tomcat-7.0.50\\webapps\\3draster_deegree-wps\\WEB-INF\\classes\\"> }}} [[BR]]
