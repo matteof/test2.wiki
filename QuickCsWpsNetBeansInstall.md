@@ -44,11 +44,14 @@ echo Using CATALINA_TMPDIR: "%CATALINA_TMPDIR%"
  * Configurare anche piattaforma:
  [[Image(properties.png)]]
 
- * Aggiungere progetto "proc_degree3"[[BR]]
-   Modificare build.xml (2 volte) al posto di
-    {{{ <copy todir="D:\\DEVEL\\apache_software_foundation\\Tomcat_7.0.11\\webapps\\3draster_deegree-wps\\WEB-INF\\classes\\"> }}} [[BR]]
-    mettere[[BR]]
-    {{{ <copy todir="c:\\apache-tomcat-7.0.50\\webapps\\3draster_deegree-wps\\WEB-INF\\classes\\"> }}} [[BR]]
+
+ * Aggiungere progetto "3draster_deegree-wps"[[BR]]
+
+ * OBSOLETO: Aggiungere progetto "proc_degree3"[[BR]]
+   OBSOLETO: Modificare build.xml (2 volte) al posto di
+   OBSOLETO: {{{ <copy todir="D:\\DEVEL\\apache_software_foundation\\Tomcat_7.0.11\\webapps\\3draster_deegree-wps\\WEB-INF\\classes\\"> }}} [[BR]]
+   OBSOLETO: mettere[[BR]]
+   OBSOLETO: {{{ <copy todir="c:\\apache-tomcat-7.0.50\\webapps\\3draster_deegree-wps\\WEB-INF\\classes\\"> }}} [[BR]]
 
  * Aggiornare tutti gli SVN[[BR]]
 
