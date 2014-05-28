@@ -57,6 +57,6 @@ echo Using CATALINA_TMPDIR: "%CATALINA_TMPDIR%"
 
  * VS - Compilare !ComputingServer, verificare con in output compaia la copia dei file senza errori.[[BR]]
 
- * !NetBeans - Compilare (build) "proc_degree3"[[BR]]
+ * !NetBeans - Compilare (build) "3draster_deegree-wps"[[BR]]
 
  * !NetBeans - Lanciare "DbMAP_CsWps" [[BR]]
