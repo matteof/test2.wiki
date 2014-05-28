@@ -45,7 +45,17 @@ Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
 === Installazione nostre Processlet in Degree ===
 
-(I seguenti passi saranno automatizzati in futuro)
+==== Progetto 3draster_deegree-wps ====
+ * Compilare in !NetBeanss il progetto: '''3draster_deegree-wps'''
+
+ * Compilare in !NetBeanss il progetto: '''DbMAP_CsWps'''
+
+ * Lanciare Tomcat nuovamente.
+
+ * Test l'URL, la GetCapabilities e la DescribeProcess dall'index.jsp.
+
+==== Progetto proc_deegree3 (obsoleto) ====
+(I seguenti passi sono stati automatizzati, come descritto nel punto precedente)
  * Compilare in !NetBeanss il progetto: '''proc_degree3'''
 
  * Copiare dal build di '''proc_degree3''' le classi: !CsReqListener.class, !CsReqListener$!CsRequestProcessor.class in[[BR]]
