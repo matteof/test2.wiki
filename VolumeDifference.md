@@ -56,4 +56,4 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVIC
 dove viene valutata la differenza tra due le DEM:
 
 * source=workspace:toscana3drf_32m al tempo datetime=2014,9,20,0,0,0
-* sourcePast=workspace:toscana_32m non tsoricizzato, ma con risoluzione compatibile con quella del layer source.
+* sourcePast=workspace:toscana_32m non storicizzato, ma con risoluzione compatibile con quella del layer ''source''.
