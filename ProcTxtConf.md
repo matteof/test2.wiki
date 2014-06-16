@@ -108,6 +108,9 @@ definisce che per tutte le geometrie con "cod_variet=318" nella tabella "ref_com
 Come puoi vedere è possibile definire il mapping tra più materiali ed un'unica WHERE. Questo permette di generare una certa casualità (però ripetibile, ossia se rivedi la mappa due volte il risultato è lo stesso), per evitare che codici di coltivazioni molto usati risultino estremamente monotoni (ad esempio "arabile").
 
 === Ways ===
+
+[[Image(proc_roads.jpg)]]
+
 Questo nodo definisce il mapping tra una WHERE sulla tabella impostata nel nodo <VectorSource> e la procedura delle strade.
 Sono stati aggiunti i parametri: '''priority''' per determinare l'ordine di disegno, '''roadwayWidth''' per definire la larghezza della strada.
 
