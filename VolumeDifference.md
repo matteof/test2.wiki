@@ -38,6 +38,8 @@ In tal caso i datetime presente e passato sono opzionali.
 
 == Esempi ==
 
+[[Image(volumedifference.jpg)]]
+
 === modo con una dem storicizzata ===
 
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetVolumeDifference&DataInputs=polygon=POLYGON%28%281570640.5%204803760.5,%201615440.5%204802224.5,%201616720.5%204771248.5,%201561168.5%204775344.5,%201570640.5%204803760.5%29%29;source=workspace:toscana3drf_32m;datetime=2014,9,20,0,0,0;datetimePast=2012,9,20,0,0,0&RawDataOutput=rawvalue
