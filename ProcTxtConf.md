@@ -7,29 +7,29 @@ I nodi Procedure identificano (vedi attributo 'id') materiali utilizzati per il 
 Quindi dopo un preambolo per il caricamento delle immagini troverai che la prima procedura/materiale disponibile è: "farmland_1".
 Elenco qui i materiali disponibili per la rasterizzazione del terreno:
 
-    farmland_1
-    GRASS_DEAD
-    GRASSMULTIRES_BING_004
-    GRASSMULTIRES_BING_003
-    GRASSMULTIRES_BING_002
-    GRASSMULTIRES_BING_001
-    plowed_1
-    dry_farmland_1
-    VITE
-    GRASS
-    ARBORETO_CONSOCIABILE
-    COLTIVAZIONI_ARBOREE_SPECIALIZZATE   
-    ERBA_INCOLTA
-    Boschi_1
-    farmland_1mr
-    farmland_2mr
-    plowed_1mr
-    plowed_2mr
-    plowed2_mr
-    plowed2_2mr
-    Asphalt
-    Acqua
-    Acqua2
+*	farmland_1
+*	GRASS_DEAD
+*	GRASSMULTIRES_BING_004
+*	GRASSMULTIRES_BING_003
+*	RASSMULTIRES_BING_002
+*	GRASSMULTIRES_BING_001
+*	plowed_1
+*	dry_farmland_1
+*	VITE
+*	GRASS
+*	ARBORETO_CONSOCIABILE
+*	COLTIVAZIONI_ARBOREE_SPECIALIZZATE   
+*	ERBA_INCOLTA
+*	Boschi_1
+*	farmland_1mr
+*	farmland_2mr
+*	plowed_1mr
+*	plowed_2mr
+*	plowed2_mr
+*	plowed2_2mr
+*	Asphalt
+*	Acqua
+*	Acqua2
 
 (Le differenze a volte sono minime)
 
@@ -56,11 +56,13 @@ Attualmente questo file è unico e contiene tutti i mapping (ossia per tutte le 
 In futuro creeremo un "progetto" per ogni tabella di interesse.
 
 Per modificare il mapping devi modificare i nodi:
+
 {{{
 <Coverage.../>
 }}}
 
 e
+
 {{{
 <Vegetation .../>
 }}}
@@ -71,6 +73,7 @@ Il nodo <VectorSource> definisce il mapping tra un db/tabella e un identificator
 === Coverage ===  
 Questo nodo definisce il mapping tra una WHERE sulla tabella impostata nel nodo <VectorSource> e un materiale.
 Ad esempio il nodo:
+
 {{{
 <Coverage class="ProceduralTexture" id="a" vectorLayerId="proc_samples" overrideFilterString="id=1" procTxtId="farmland_1" seedMode="random" rotationMode="maxLenSegm"/>
 }}}
@@ -94,7 +97,7 @@ Questo nodo definisce il mapping tra una WHERE sulla tabella impostata nel nodo 
 Ad esempio il nodo:
 {{{
 <Buildings  class="ProceduralBldTexture"  id="FABBRICATI_ISOLATI" 
-                        vectorLayerId="ref_comu_e263" overrideFilterString="cod_variet=318" height="9" varHeight="9">
+             vectorLayerId="ref_comu_e263" overrideFilterString="cod_variet=318" height="9" varHeight="9">
             <ProcTextureId id="redRoof3"/>
             <ProcTextureId id="redRoof2"/>
             <ProcTextureId id="redRoof"/>
@@ -106,8 +109,14 @@ Come puoi vedere è possibile definire il mapping tra più materiali ed un'unica
 
 === Ways ===
 Questo nodo definisce il mapping tra una WHERE sulla tabella impostata nel nodo <VectorSource> e la procedura delle strade.
+Sono stati aggiunti i parametri: '''priority''' per determinare l'ordine di disegno, '''roadwayWidth''' per definire la larghezza della strada.
+
 Ad esempio il nodo:
 
 {{{
-		<Ways		class="ProceduralWayTexture"  id="cycleway_asphalt" 											vectorLayerId="OSM_NETHERLAND" 	overrideFilterString="(highway='cycleway') AND (surface IS NULL OR surface='asphalt') AND (layer IS NULL OR layer !='-1')"			procTxtId="CYCLEWAY" seedMode="local" roadwayWidth="5.25" priority="210"/>
+<Ways		class="ProceduralWayTexture"  id="cycleway_asphalt" 											vectorLayerId="OSM_NETHERLAND"
+overrideFilterString="(highway='cycleway') AND (surface IS NULL OR surface='asphalt') AND (layer IS NULL OR layer !='-1')"
+procTxtId="CYCLEWAY" seedMode="local" roadwayWidth="5.25" priority="210"/>
 }}}
+
+definisce una strada ciclabile asfaltata di larghezza 5.25 (m, vedi '''roadwayWidth="5.25"''').
