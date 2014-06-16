@@ -48,8 +48,9 @@ dove viene valuata la differenza tra due i due tempi:
 * datetimePast=2012,9,20,0,0,0
 
 del source=workspace:toscana3drf_32m;
+E' richiesto l'output in formato json.
 
-ritorna:
+Ritorna:
 {{{
 659527680000.00, -69946368000.00, 1501560832.00, 100.00 
 }}}
