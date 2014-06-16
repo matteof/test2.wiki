@@ -26,11 +26,16 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:GetAverageHeightSlopeAzimuth "> Funzioni di misurazione della dem mediate su poligono (GetAverageHeight, GetAverageSlope, GetAverageAzimuth) ."] 
 
-[wiki:Hydrology "> Funzioni per l'idrografia esondazione, linea di deflusso, bacino della diga(ComputeFlood, CalcFlowLine, CalcDikeBasin) ."] '' new! ''
+[wiki:Hydrology "> Funzioni per l'idrografia esondazione, linea di deflusso, bacino della diga(ComputeFlood, CalcFlowLine, CalcDikeBasin) ."] 
 
-[wiki:GcpCopyMap "> Interfaccia client Web DbMAP CsWps per la copia su DEM con e senza Ground Control Point ."] '' new! ''
+[wiki:GcpCopyMap "> Interfaccia client Web DbMAP CsWps per la copia su DEM con e senza Ground Control Point ."]
 
-[wiki:GcpCopyMap2 "> API WEB/WPS per la copia su DEM con e senza Ground Control Point ."] '' new! ''
+[wiki:GcpCopyMap2 "> API WEB/WPS per la copia su DEM con e senza Ground Control Point ."]
+
+[wiki:VolumeDifference " > Differenza di volume su DEM tra istanti diversi."]
+
+[wiki:DemMerge "> Merging tra DEM con smoothing sui bordi."] ''new! ''
+
 
 [[BR]]
 [[BR]]
