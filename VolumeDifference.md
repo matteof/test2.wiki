@@ -51,9 +51,14 @@ del source=workspace:toscana3drf_32m;
 
 === modo con due dem ===
 
-http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetVolumeDifference&DataInputs=polygon=POLYGON%28%281570640.5%204803760.5,%201615440.5%204802224.5,%201616720.5%204771248.5,%201561168.5%204775344.5,%201570640.5%204803760.5%29%29;source=workspace:toscana3drf_32m;datetime=2014,9,20,0,0,0;sourcePast=workspace:toscana&RawDataOutput=rawvalue
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetVolumeDifference&DataInputs=polygon=POLYGON%28%281570640.5%204803760.5,%201615440.5%204802224.5,%201616720.5%204771248.5,%201561168.5%204775344.5,%201570640.5%204803760.5%29%29;source=workspace:toscana3drf_32m;datetime=2014,9,20,0,0,0;sourcePast=workspace:toscana;format=json&RawDataOutput=rawvalue
 
 dove viene valutata la differenza tra due le DEM:
 
 * source=workspace:toscana3drf_32m al tempo datetime=2014,9,20,0,0,0
 * sourcePast=workspace:toscana_32m non storicizzato, ma con risoluzione compatibile con quella del layer ''source''.
+
+ritorna:
+{{{
+{ "increase": "659527680000.00" , "decrease": "69946368000.00" , "area": "1501560832.00" , "coveredAreaPercentage": "99" }
+}}}
