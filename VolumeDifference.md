@@ -49,6 +49,11 @@ dove viene valuata la differenza tra due i due tempi:
 
 del source=workspace:toscana3drf_32m;
 
+ritorna:
+{{{
+659527680000.00, -69946368000.00, 1501560832.00, 100.00 
+}}}
+
 === modo con due dem ===
 
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetVolumeDifference&DataInputs=polygon=POLYGON%28%281570640.5%204803760.5,%201615440.5%204802224.5,%201616720.5%204771248.5,%201561168.5%204775344.5,%201570640.5%204803760.5%29%29;source=workspace:toscana3drf_32m;datetime=2014,9,20,0,0,0;sourcePast=workspace:toscana;format=json&RawDataOutput=rawvalue
