@@ -32,9 +32,11 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:GcpCopyMap2 "> API WEB/WPS per la copia su DEM con e senza Ground Control Point ."]
 
-[wiki:VolumeDifference " > Differenza di volume su DEM tra istanti diversi."] ''new!''
+[wiki:RasterizeMesh "> API WEB/WPS per la copia su DEM di porzioni di mesh."] ''new! ''
 
-[wiki:DemMerge "> Merging tra DEM con smoothing sui bordi."] ''new!''
+[wiki:VolumeDifference " > Differenza di volume su DEM tra istanti diversi."] ''new! ''
+
+[wiki:DemMerge "> Merging tra DEM con smoothing sui bordi."] ''new! ''
 
 
 [[BR]]
