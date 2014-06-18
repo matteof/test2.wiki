@@ -17,7 +17,7 @@ Non e' necessario che i raster sorgente e destinazione siano nello stesso sistem
 * source : path assoluto o ID del raster sorgente;
 * destination : path assoluto o ID del raster dem destinazione;
 * dstBox: area di interesse sul raster destinazione;
-* mergePixels: larghezza della zona di combinazione lineare '''dal bordo della DEM sorgente''';
+* mergePixels: larghezza in pixels della zona di combinazione lineare '''dal bordo della DEM sorgente''';
 * upradeRes (opzionale) : se = 1 e la destinazione e' di tipo RVR, prima della copia essa viene upgradata nella area di interesse alla risoluzione della dem sorgente;
 
 Ritorna in formato plain/text "ok", se non ci sono stati errori.
