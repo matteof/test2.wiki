@@ -22,6 +22,6 @@ Le mesh da rasterizzare devono essere dotate di georeferenze (ad esempio il file
 
 == Esempio ==
 
-La mesh in formato shapefile, fornita tramite archivio zip comprendenet (shp,prj,shx,dbf) viene utilizzata per la copia con GCP.
+Mesh di esempio in formato shapefile, fornita tramite archivio zip comprendenet (shp,prj,shx,dbf) viene utilizzata per la copia con GCP. Ne viene mostrata una rasterizzazione su DEM temporanea.
 
 [[Image(mesh2.jpg)]]
