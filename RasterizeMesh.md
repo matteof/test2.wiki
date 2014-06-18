@@ -9,8 +9,8 @@ http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2
 sono state estese a supportare i seguenti formati di mesh:
 
 ||= '''Formato file''' =||= '''Estensione''' =||
-|| !ESRI shapefile||  .shp  ||
-|| !GML ||  .gml||
-|| !xyz ||  .xyz  ||
-|| !Comma Separated Value ||  .csv  ||
+|| ESRI shapefile ||  .shp  ||
+|| GML ||  .gml  ||
+|| xyz ||  .xyz  ||
+|| Comma Separated Value ||  .csv  ||
 
