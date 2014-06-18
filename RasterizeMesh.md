@@ -2,13 +2,15 @@
 
 [[TOC]]
 
+[[Image(mesh.jpg)]]
+
 Le funzioni ''CreateGbr'' , ''CopyMap'' e GcpCopyMap, documentate in:
 
 http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2
 
-sono state estese a supportare i seguenti formati di mesh:
+sono state estese a supportare la copia a partire di MESH come rappresentazioni di DEM.
 
-[[Image(mesh.jpg)]]
+I seguenti formati di mesh sono supportati:
 
 ||= '''Formato file''' =||= '''Estensione''' =||
 || ESRI shapefile ||  .shp  ||
@@ -16,3 +18,4 @@ sono state estese a supportare i seguenti formati di mesh:
 || xyz ||  .xyz  ||
 || Comma Separated Value ||  .csv  ||
 
+Le mesh da rasterizzare devono essere dotate di georeferenze (ad esempio il file .prj per gli shapefiles).
