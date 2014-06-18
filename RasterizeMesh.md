@@ -4,7 +4,7 @@
 
 [[Image(mesh.jpg)]]
 
-Le funzioni ''CreateGbr'' , ''CopyMap'' e GcpCopyMap, documentate in:
+Le funzioni ''CreateGbr'' (creazione di gbr con piramide per la visualizzazione) , ''CopyMap'' (copia su dem) e GcpCopyMap (copia su dem con GCP), documentate in:
 
 http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2
 
@@ -19,3 +19,5 @@ I seguenti formati di mesh sono supportati:
 || Comma Separated Value ||  .csv  ||
 
 Le mesh da rasterizzare devono essere dotate di georeferenze (ad esempio il file .prj per gli shapefiles).
+
+[[Image(mesh2.jpg)]]
