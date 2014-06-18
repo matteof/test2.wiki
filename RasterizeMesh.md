@@ -8,6 +8,8 @@ http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2
 
 sono state estese a supportare i seguenti formati di mesh:
 
+[[Image(mesh.jpg)]]
+
 ||= '''Formato file''' =||= '''Estensione''' =||
 || ESRI shapefile ||  .shp  ||
 || GML ||  .gml  ||
