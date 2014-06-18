@@ -20,4 +20,8 @@ I seguenti formati di mesh sono supportati:
 
 Le mesh da rasterizzare devono essere dotate di georeferenze (ad esempio il file .prj per gli shapefiles).
 
+== Esempio ==
+
+La mesh in formato shapefile, fornita tramite archivio zip comprendenet (shp,prj,shx,dbf) viene utilizzata per la copia con GCP.
+
 [[Image(mesh2.jpg)]]
