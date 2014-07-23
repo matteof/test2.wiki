@@ -124,3 +124,6 @@ procTxtId="CYCLEWAY" seedMode="local" roadwayWidth="5.25" priority="210"/>
 }}}
 
 definisce una strada ciclabile asfaltata di larghezza 5.25 (m, vedi '''roadwayWidth="5.25"''').
+
+
+[http://www.geoflyer.it/stoc3/DbMAP_CsWps/view_proc_olanda.jsp?serverUrl=http://www.geoflyer.it/stoc3/3draster_deegree-wps/ Link di esempio di generazione procedurale delle strade:]
