@@ -46,7 +46,7 @@ REQUEST=Execute&
 Identifier=GetProcViewMap&
 DataInputs=bbox=1655984,4839808,1656080,4839904;w=384;h=384&
 RawDataOutput=BinaryOutput&
-source=workspace=empoli&
+source=workspace:empoli&
 paramMap=a:1,b:2&
 separator=,
 }}}
