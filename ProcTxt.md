@@ -58,9 +58,10 @@ Il parametro opzionale '''paramMap''' consente di definire una condizione SQL pe
 Nell' applicativo ''Web DbMAP_CsWps'' e' presente una pagina .jsp che maschera il protocollo WPS e simula il protocollo WMS reindirizzando e traducendo le chiamate , in modo da rendere utilizzabile tale servizio WPS a client WMS:
 
 Esempio:
-*Empoli
+
+ * Empoli:
 http://www.geoflyer.it/stoc3/DbMAP_CsWps/view_proc_empoli.jsp?rasterId=workspace:empoli&serverUrl=http://www.geoflyer.it/stoc3/3draster_deegree-wps/&crs=EPSG:3003
-*Guidonia:
+ * Guidonia:
 http://www.geoflyer.it/stoc3/DbMAP_CsWps/view_proc.jsp?serverUrl=http://www.geoflyer.it/stoc3/3draster_deegree-wps/&crs=EPSG:3004
 
 == AdditionalFilterString e i parametri di bind ==
