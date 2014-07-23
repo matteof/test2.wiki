@@ -44,16 +44,14 @@ VERSION=1.0.0&
 SERVICE=WPS&
 REQUEST=Execute&
 Identifier=GetProcViewMap&
-DataInputs=bbox=1655984,4839808,1656080,4839904;w=384;h=384&
-RawDataOutput=BinaryOutput&
-source=workspace:empoli&
-paramMap=a:1,b:2&
-separator=,
+DataInputs=bbox=1655984,4839808,1656080,4839904;w=384;h=384;source=workspace:empoli;paramMap=a:1,b:2;separator=,&
+RawDataOutput=BinaryOutput
 }}}
 
 
 Con parametri WPS '''bbox''', '''w''', '''h''' che definiscono rispettivamente l'area geografica di rasterizzazionem la width e la height dell'immagine (in formato JPEG) ritornata.
-Il parametro opzionale '''paramMap''' consente di definire una condizione SQL per filtrare i vettoriali da utilizzare, il parametro opzionale '''separator''' serve a spcificare il formato del valore del parametro '''paramMap'''. Ambedue i parametri verranno spiegati nella successiva sezione.
+Il parametro opzionale '''source''' definisce il layer procedurale da utilizzare. Se omesso viene utilizzato il layer default specificato nel workspace.xml.
+Il parametro opzionale WPS '''paramMap''' consente di definire una condizione SQL per filtrare i vettoriali da utilizzare, il parametro opzionale '''separator''' serve a spcificare il formato del valore del parametro '''paramMap'''. Ambedue i parametri verranno spiegati nella successiva sezione.
 
 Nell' applicativo ''Web DbMAP_CsWps'' e' presente una pagina .jsp che maschera il protocollo WPS e simula il protocollo WMS reindirizzando e traducendo le chiamate , in modo da rendere utilizzabile tale servizio WPS a client WMS:
 
