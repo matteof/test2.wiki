@@ -48,7 +48,7 @@ DataInputs=bbox=1655984,4839808,1656080,4839904;w=384;h=384;source=workspace:emp
 RawDataOutput=BinaryOutput
 }}}
 
-I parametri WPS sono concatenati e separati da ',' a formare il valore del parametro GET '''DataInputs''' , e sono:
+I parametri WPS sono concatenati e separati da ';' a formare il valore del parametro GET '''DataInputs''' , e sono:
  * i parametri obbligatori '''bbox''', '''w''', '''h''' che definiscono rispettivamente l'area geografica di rasterizzazionem la width e la height dell'immagine (in formato JPEG) ritornata.
  * il parametro opzionale '''source''', che definisce il layer procedurale da utilizzare. Se omesso viene utilizzato il layer default specificato nel workspace.xml.
  * il parametro opzionale WPS '''paramMap''' che consente di definire una condizione SQL per filtrare i vettoriali da utilizzare, il parametro opzionale '''separator''' serve a spcificare il formato del valore del parametro '''paramMap'''. Ambedue i parametri verranno spiegati nella successiva sezione.
