@@ -58,9 +58,8 @@ Il parametro opzionale '''paramMap''' consente di definire una condizione SQL pe
 Nell' applicativo ''Web DbMAP_CsWps'' e' presente una pagina .jsp che maschera il protocollo WPS e simula il protocollo WMS reindirizzando e traducendo le chiamate , in modo da rendere utilizzabile tale servizio WPS a client WMS:
 
 Esempio:
-{{{
-http://95.110.188.243:8084/DbMAP_CsWps/proxyWmsProcViewWps.jsp?VERSION=1.1.1&STYLES=&REQUEST=GetMap&EXCEPTIONS=application/vnd.ogc.se_inimage&SRS=none&BGCOLOR=0xffffff&TRANSPARENT=TRUE&LAYERS=empoli&FORMAT=image/jpeg&WIDTH=384&HEIGHT=384&BBOX=1655984,4839808,1656080,4839904&serverUrl=http%3A//95.110.188.243%3A8084/3draster_deegree-wps/&refresh=t1381826859434
-}}}
+http://www.geoflyer.it/stoc3/DbMAP_CsWps/view_proc_empoli.jsp?writemode=true&rasterId=workspace:empoli&serverUrl=http://www.geoflyer.it/stoc3/3draster_deegree-wps/&crs=EPSG:3003
+
 
 == AdditionalFilterString e i parametri di bind ==
 E' stato introdotto il concetto di AdditionalFilterString, frammento sql da concatenare alla clausola ''where'' della definizione del layer con parametri di bind a livello di richiesta, tramite il parametro opzionale '''paramMap''', che fornisce l'associazione <parametro di bind> = <valore>  da sostituire nella additionalFilterString.
