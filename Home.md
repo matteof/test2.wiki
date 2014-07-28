@@ -38,6 +38,8 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:DemMerge "> Merging tra DEM con smoothing sui bordi."] ''new! ''
 
+[wiki:AsynchronousAndProgress " > Progress feedback, cancellazione, richieste asincrone. "] ''new! ''
+
 
 [[BR]]
 [[BR]]
