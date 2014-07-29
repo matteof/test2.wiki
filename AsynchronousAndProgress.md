@@ -16,13 +16,12 @@ Tipicamente nella presente implementazione :
 Con tale convenzione si puo' a colpo d'occhio capire a partire dall' id se la richiesta e' sincrona oppure no.
 
 
-
-
 == Processo CS TalkWithMgr ==
+
 Normalmente le richieste sincrone ritornano quando il calcolo e' completato ed il richiedente non ha bisogno di indetificativo per ottenere lo stato della richiesta.
-In realta' il ComputingServer associa un identificativo anche alle richieste sincrone. In tal modo e' possibile manipolare le richieste sincrone alla stessa stregua delle richieste asincrone.
+Come e' stato ancicipato sopra, il ComputingServer associa un identificativo anche alle richieste sincrone. In tal modo e' possibile manipolare le richieste sincrone alla stessa stregua delle richieste asincrone.
 Allo scopo di avere una panoramica dello stato di tutte le richieste in corso, siano sincrone o asincrone, ed in generale di monitorare l'attivita' del server, e' stato implementato il processo ''TalkWithMgr''.
-Il messaggio effettivo del processo e' specificato dal parametro WPS '''msg='''.
+Il messaggio effettivo della richiesta del processo e' specificato dal parametro WPS '''msg='''.
 In tal modo e' possibile :
 
 * fornire lo stato di progresso tutte le richieste in corso es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetRequestList}}}
@@ -57,7 +56,16 @@ Esempio di risposta:
 }}}
 
 
-=== msg=Abort xxx ===
+=== msg=Abort xxx : abort di richiesta asincrone e sincrone in corso ===
+
+Se ritenuto opportuno e' possibile richiedere l'interruzione dell'esecuzione di una richiesta tramite la richiesta ComputingServer {{{TalkWithMgr}}}, specificando l'id della richiesta sincrona o asincrona, da interrompere:
+
+{{{
+http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=execute&identifier=TalkWithMgr&DataInputs=msg=Abort%201477dc85659
+}}}
+
+E' responsabilita' di chi scrive il codice di esecuzione della richiesta gestire correttamente tale richiesta di interruzione dell'esecuzione. Questo a livello di codice nativo viene fatto esaminando periodicamente il valore di ritorno di una funzione progress callback associata al thread che esegue tale richiesta. 
+Se il codice di esecuzione del processo decide di non gestire tale valore di ritorno ( dove: true significa che l'esecuzione puo' continuare, false altrimenti), l' esecuzione della richiesta risultera' "sorda" a richieste di interruzione.
 
 === msg=GetVersionInfo ===
 
@@ -207,12 +215,3 @@ la seguente risposta in formato json:
 4678480.5 0,1736848.5 4678352.5 0,1736880.5 4678480.5 0,1737136.5 4678480.5 0,1737392.5 4678224.5 0,1737456.5 4678320.5 0,1737616.5 4678160.5 0)))"}
 }}}
 
-- abort di richiesta asincrone e sincrone in corso: 
-Se ritenuto opportuno e' possibile richiedere l'interruzione dell'esecuzione di una richiesta tramite la richiesta ComputingServer {{{TalkWithMgr}}}, specificando l'id della richiesta sincrona o asincrona, da interrompere:
-
-{{{
-http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=execute&identifier=TalkWithMgr&DataInputs=msg=Abort%201477dc85659
-}}}
-
-E' responsabilita' di chi scrive il codice di esecuzione della richiesta gestire correttamente tale richiesta di interruzione dell'esecuzione. Questo a livello di codice nativo viene fatto esaminando periodicamente il valore di ritorno di una funzione progress callback associata al thread che esegue tale richiesta. 
-Se il codice di esecuzione del processo decide di non gestire tale valore di ritorno ( dove: true significa che l'esecuzione puo' continuare, false altrimenti), l' esecuzione della richiesta risultera' "sorda" a richieste di interruzione.
