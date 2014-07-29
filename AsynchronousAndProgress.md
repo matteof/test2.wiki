@@ -4,7 +4,7 @@
 
 Le richieste al computing server possono essere :
 
-*  sincrone: la risposta HTTP contiene la risposta alla richiesta WPS;
+* sincrone: la risposta HTTP contiene la risposta alla richiesta WPS;
 * asincrone: la risposta HTTP contiene un identificativo per il reperimento della risposta effettiva alla richiesta WPS; la risposta effettiva e' disponibile quando il calcolo viene notificato come completato. E' necessario quindi effettuare un polling da parte del richiedenete sullo stato di esecuzione della richiesta per sapere quando il calcolo e' terminato o se ci sono stati errori.
 
 Per poter identificare una richiesta e distinguirla da altre eventualmente in corso, ad ogni richiesta e' associato un identificativo unico.
@@ -136,7 +136,7 @@ In definitiva al richiesta completata la risposta allo staro sara' del tipo:
 
 - richiesta di output per richiesta asincrona completata: 
 
-A richiesta completata e' anche possibile ottenere il payload della risposta nel formato nativo (ossia, binario, xml, text ... ) e non encodatio bas64 come nel caso precedenete. Questo si puo' ottenere con {{{&request=GetOutput}}} e spcificando l'id della richiesta ad esempio:
+A richiesta completata e' anche possibile ottenere il payload della risposta nel formato nativo (ossia, binario, xml, text ... ) e non encodato base64 come nel caso precedenete. Questo si puo' ottenere con {{{&request=GetOutput}}} e spcificando l'id della richiesta ad esempio:
 
 {{{
 http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=147824686cf
@@ -155,35 +155,55 @@ la seguente risposta in formato json:
 4678480.5 0,1736848.5 4678352.5 0,1736880.5 4678480.5 0,1737136.5 4678480.5 0,1737392.5 4678224.5 0,1737456.5 4678320.5 0,1737616.5 4678160.5 0)))"}
 }}}
 
-
-
-- abort di richiesta asincrona: 
+- abort di richiesta asincrone e sincrone in corso: 
+Se ritenuto opportuno e' possibile richiedere l'interruzione dell'esecuzione di una richiesta tramite la richiesta ComputingServer {{{TalkWithMgr}}}, specificando l'id della richiesta sincrona o asincrona, da interrompere:
 
 {{{
 http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=execute&identifier=TalkWithMgr&DataInputs=msg=Abort%201477dc85659
 }}}
 
+E' responsabilita' di chi scrive il codice di esecuzione della richiesta gestire correttamente tale richiesta di interruzione dell'esecuzione. Questo a livello di codice nativo viene fatto esaminando periodicamente il valore di ritorno di una funzione progress callback associata al thread che esegue tale richiesta. 
+Se il codice di esecuzione del processo decide di non gestire tale valore di ritorno ( dove: true significa che l'esecuzione puo' continuare, false altrimenti), l' esecuzione della richiesta risultera' "sorda" a richieste di interruzione.
 
-
-== Progress feedback ==
-
-Durante l'esecuzione di una richiesta, essa ha la capacita' di aggiornare lo stato di esecuzione monitorato dal ComputingServer.
-Lo stato di progresso di esecuzione di una richiesta puo' essere pertanto ottenuto con una opportuna richiesta.
-
-
-=== Stato di progresso WPS ===
-
-
-=== Stato di progresso ComputingServer ===
-
-
-
-
-== Cancellazione di richieste pendenti ==
 
 == Processo CS TalkWithMgr ==
+Normalmente le richieste sincrone ritornano quando il calcolo e' completato ed il richiedente non ha bisogno di indetificativo per ottenere lo stato della richiesta.
+In realta' il ComputingServer associa un identificativo anche alle richieste sincrone. In tal modo e' possibile manipolare le richieste sincrone alla stessa stregua delle richieste asincrone.
+Allo scopo di avere una panoramica dello stato di tutte le richieste in corso, siano sincrone o asincrone, ed in generale di monitorare l'attivita' del server, e' stato implementato il processo ''TalkWithMgr''.
+Il messaggio effettivo del processo e' specificato dal parametro WPS '''msg='''.
+In tal modo e' possibile :
+
+* fornire lo stato di progresso tutte le richieste in corso es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetRequestList}}}
+* richiedere l'abort di una richiesta in corso es: {{{identifier=TalkWithMgr&DataInputs=msg=Abort 101syn}}}
+* avere informazioni diagnostiche sul computingServer es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetVersionInfo}}}
+
 
 === msg=GetRequestList ===
+Tale richiesta ritorna la lista di tutte le richieste in corso:
+
+{{{
+http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=TalkWithMgr&DataInputs=msg=getRequestList&rawdataoutput=XMLOutput
+}}}
+
+Ogni richiesta e' contenuta in un nodo XML {{{<Request>}}} dove:
+* l'attributo {{{id}}} designa l'identificativo della richiesta secondo le convenzioni definitive sopra pr richieste sincrone e asincrone;
+* l'attributo {{{process}}} e' il nome del processo;
+* l'attributo {{{lifeSpanInSeconds}}} fornisce la durata corrente di durata di esecuzione della richiesta in secondi;
+* gli attributi {{{progressText}}} e {{{progressPerc}}} forniscono rispettivamente il messaggio corrente di progresso e la percentuale stimata rispetto alla durata totale dell'esecuzione della richiesta;
+* il sottonodo {{{ProcessInput}}} definisce la lista dei parametri WPS con cui e' stata creata la richiesta;:
+Esempio di risposta:
+
+{{{
+<RequestList>
+	<Request id="147824686d6" process="GeomindComputeFloodPolygon" lifeSpanInSeconds="1" status="eOngoing" progressText="Tile: ( 0 -1 ) num tiles :4" 	progressPerc="0.000000">
+		<ProcessInput>x=1633872.5;y=4765744.5;h=11;source=toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json;zmin=-10000</ProcessInput>
+	</Request>
+	<Request id="14syn" process="GeomindTalkWithMgr" lifeSpanInSeconds="0" status="eOngoing" progressText="" progressPerc="0.000000">
+		<ProcessInput>msg=getRequestList/ProcessInput>
+	</Request>
+</RequestList>
+}}}
+
 
 === msg=Abort xxx ===
 
