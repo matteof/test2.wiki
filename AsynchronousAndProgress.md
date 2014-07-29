@@ -82,7 +82,7 @@ In presenza di richiesta asincrona, il server ritorna un documento XML dove vien
 
 === Esempi ===
 
-- richiesta asincrona (flood asincrono): 
+==== richiesta asincrona (flood asincrono) ====
 
 {{{
 http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&DataInputs=x=1633872.5;y=4765744.5;h=11;source=toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json;zmin=-10000&storeExecuteResponse=true&status=true
@@ -111,7 +111,7 @@ http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&r
 
 dove si specifica che l' identificativo della richiesta, in tal esempio, e': '''147824686cf'''.
 
-- richiesta di status WPS per richiesta asincrona:
+==== richiesta di status WPS per richiesta asincrona {{{request=GetResponseDocument}}} ====
 
 Lo stato di progresso della richiesta asincrona puo' essere ottenuto tramite la richiesta:
 
@@ -195,7 +195,7 @@ In definitiva al richiesta completata la risposta allo staro sara' del tipo:
 </wps:ExecuteResponse>
 }}}
 
-- richiesta di output per richiesta asincrona completata: 
+==== richiesta di output per richiesta asincrona completata {{{request=GetOutput}}} ====
 
 A richiesta completata e' anche possibile ottenere il payload della risposta nel formato nativo (ossia, binario, xml, text ... ) e non encodato base64 come nel caso precedenete. Questo si puo' ottenere con {{{&request=GetOutput}}} e spcificando l'id della richiesta ad esempio:
 
