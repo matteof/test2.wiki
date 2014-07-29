@@ -136,9 +136,25 @@ In definitiva al richiesta completata la risposta allo staro sara' del tipo:
 
 - richiesta di output per richiesta asincrona completata: 
 
+A richiesta completata e' anche possibile ottenere il payload della risposta nel formato nativo (ossia, binario, xml, text ... ) e non encodatio bas64 come nel caso precedenete. Questo si puo' ottenere con {{{&request=GetOutput}}} e spcificando l'id della richiesta ad esempio:
+
 {{{
-http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=1477dc85659
+http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=147824686cf
 }}}
+
+
+che fornirebbe, nel caso della sopravista richiesta :
+{{{ http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&srid=EPSG:3003&DataInputs=x=1633872.5;y=4765744.5;h=11;source=toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json;zmin=-10000&storeExecuteResponse=true&status=true }}}
+
+la seguente risposta in formato json:
+
+{{{
+{"geom": "MULTIPOLYGON (((1554032.5 4887504.5 0,1554288.5 4887216.5 0,1554768.5 4887056.5 0,1554832.5 4886800.5 0,1555184.5 4886640.5 0,1555408.5 4886320.5 0,1555792.5
+ ...
+ ...
+4678480.5 0,1736848.5 4678352.5 0,1736880.5 4678480.5 0,1737136.5 4678480.5 0,1737392.5 4678224.5 0,1737456.5 4678320.5 0,1737616.5 4678160.5 0)))"}
+}}}
+
 
 
 - abort di richiesta asincrona: 
