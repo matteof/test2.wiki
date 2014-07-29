@@ -16,7 +16,7 @@ Tipicamente nella presente implementazione :
 Con tale convenzione si puo' a colpo d'occhio capire a partire dall' id se la richiesta e' sincrona oppure no.
 
 
-== Processo CS TalkWithMgr ==
+== Processo ComputingServer TalkWithMgr ==
 
 Normalmente le richieste sincrone ritornano quando il calcolo e' completato ed il richiedente non ha bisogno di identificativo per ottenere lo stato della richiesta.
 Come e' stato ancicipato sopra, il ComputingServer associa un identificativo anche alle richieste sincrone. In tal modo e' possibile manipolare le richieste sincrone alla stessa stregua delle richieste asincrone.
