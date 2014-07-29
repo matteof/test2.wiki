@@ -68,6 +68,7 @@ E' responsabilita' di chi scrive il codice di esecuzione della richiesta gestire
 Se il codice di esecuzione del processo decide di non gestire tale valore di ritorno ( dove: true significa che l'esecuzione puo' continuare, false altrimenti), l' esecuzione della richiesta risultera' "sorda" a richieste di interruzione.
 
 === msg=GetVersionInfo ===
+Ritorna un documento xml con la lista delle dll principale caricate e le loro versioni.
 
 == Richieste asincrone WPS ==
 
