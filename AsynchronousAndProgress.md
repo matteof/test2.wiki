@@ -80,7 +80,7 @@ Il protocollo WPS stabilisce che la richiesta sia asinrona quando sono vere tutt
 
 In presenza di richiesta asincrona, il server ritorna un documento XML dove viene specificato l'indirizzo a cui richiedere lo stato di progresso della richiesta.
 
-== Esempio ==
+=== Esempi ===
 
 - richiesta asincrona (flood asincrono): 
 
