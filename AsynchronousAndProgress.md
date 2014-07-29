@@ -5,7 +5,7 @@
 Le richieste al computing server possono essere :
 
 * sincrone: la risposta HTTP contiene la risposta alla richiesta WPS;
-* asincrone: la risposta HTTP contiene un identificativo per il reperimento della risposta effettiva alla richiesta WPS; la risposta effettiva e' disponibile quando il calcolo viene notificato come completato. E' necessario quindi effettuare un polling da parte del richiedenete sullo stato di esecuzione della richiesta per sapere quando il calcolo e' terminato o se ci sono stati errori.
+* asincrone: la risposta HTTP contiene un identificativo per il reperimento della risposta effettiva alla richiesta WPS; la risposta effettiva e' disponibile quando il calcolo viene notificato come completato. E' necessario quindi effettuare un polling da parte del richiedente sullo stato di esecuzione della richiesta per sapere quando il calcolo e' terminato o se ci sono stati errori.
 
 Per poter identificare una richiesta e distinguirla da altre eventualmente in corso, ad ogni richiesta e' associato un identificativo unico.
 
@@ -18,7 +18,7 @@ Con tale convenzione si puo' a colpo d'occhio capire a partire dall' id se la ri
 
 == Processo CS TalkWithMgr ==
 
-Normalmente le richieste sincrone ritornano quando il calcolo e' completato ed il richiedente non ha bisogno di indetificativo per ottenere lo stato della richiesta.
+Normalmente le richieste sincrone ritornano quando il calcolo e' completato ed il richiedente non ha bisogno di identificativo per ottenere lo stato della richiesta.
 Come e' stato ancicipato sopra, il ComputingServer associa un identificativo anche alle richieste sincrone. In tal modo e' possibile manipolare le richieste sincrone alla stessa stregua delle richieste asincrone.
 Allo scopo di avere una panoramica dello stato di tutte le richieste in corso, siano sincrone o asincrone, ed in generale di monitorare l'attivita' del server, e' stato implementato il processo ''TalkWithMgr''.
 Il messaggio effettivo della richiesta del processo e' specificato dal parametro WPS '''msg='''.
@@ -85,7 +85,7 @@ In presenza di richiesta asincrona, il server ritorna un documento XML dove vien
 - richiesta asincrona (flood asincrono): 
 
 {{{
-http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&srid=EPSG:3003&DataInputs=x=1633872.5;y=4765744.5;h=11;source=toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json;zmin=-10000&storeExecuteResponse=true&status=true
+http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&DataInputs=x=1633872.5;y=4765744.5;h=11;source=toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json;zmin=-10000&storeExecuteResponse=true&status=true
 }}}
 
 a cui seguira' la risposta:
@@ -205,7 +205,7 @@ http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&r
 
 
 che fornirebbe, nel caso della sopravista richiesta :
-{{{ http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&srid=EPSG:3003&DataInputs=x=1633872.5;y=4765744.5;h=11;source=toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json;zmin=-10000&storeExecuteResponse=true&status=true }}}
+{{{ http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&DataInputs=x=1633872.5;y=4765744.5;h=11;source=toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json;zmin=-10000&storeExecuteResponse=true&status=true }}}
 
 la seguente risposta in formato json:
 
