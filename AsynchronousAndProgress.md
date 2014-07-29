@@ -29,21 +29,120 @@ http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&R
 
 a cui seguira' la risposta:
 {{{
-
-<wps:ExecuteResponse service="WPS" version="1.0.0" xml:lang="en" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_response.xsd" serviceInstance="http://localhost:8084/3draster_deegree-wps//services?service=WPS&request=GetCapabilities&version=1.0.0" statusLocation="http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686cf"><wps:Process wps:processVersion="1.0.0"><ows:Identifier>ComputeFloodPolygon</ows:Identifier><ows:Title>Computing Server Processlet wrapper.</ows:Title><ows:Abstract>The Computing Server Processlet wrapper.</ows:Abstract></wps:Process><wps:Status creationTime="2014-07-29T13:20:18.359Z"><wps:ProcessStarted percentCompleted="0">Process execution started@2014-07-29T13:20:18.184Z</wps:ProcessStarted></wps:Status></wps:ExecuteResponse>
+<wps:ExecuteResponse service="WPS" version="1.0.0" xml:lang="en" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_response.xsd" serviceInstance="http://localhost:8084/3draster_deegree-wps//services?service=WPS&request=GetCapabilities&version=1.0.0" statusLocation="http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686cf">
+   <wps:Process wps:processVersion="1.0.0">
+      <ows:Identifier>ComputeFloodPolygon</ows:Identifier>
+      <ows:Title>Computing Server Processlet wrapper.</ows:Title>
+      <ows:Abstract>The Computing Server Processlet wrapper.</ows:Abstract>
+   </wps:Process>
+   <wps:Status creationTime="2014-07-29T13:20:18.359Z">
+   <wps:ProcessStarted percentCompleted="0">
+   Process execution started@2014-07-29T13:20:18.184Z</wps:ProcessStarted>
+   </wps:Status>
+</wps:ExecuteResponse>
 }}}
+
+Come si vede, tale risposta definisce l' url per il reperimento dello stato di tale richiesta:
+
+{{{
+http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686cf
+}}} 
+
+dove si specifica che l' identificativo della richiesta, in tal esempio, e': '''147824686cf'''.
 
 - richiesta di status WPS per richiesta asincrona:
 
+Lo stato di progresso della richiesta asincrona puo' essere ottenuto tramite la richiesta:
+
 {{{
-http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=1477dc85659
+http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686cf
+}}}
+
+che ritorna un documento dela tipo:
+
+{{{
+<wps:ExecuteResponse service="WPS" version="1.0.0" xml:lang="en" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_response.xsd" serviceInstance="http://localhost:8084/3draster_deegree-wps//services?service=WPS&request=GetCapabilities&version=1.0.0" statusLocation="http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686d0">
+   <wps:Process wps:processVersion="1.0.0">
+      <ows:Identifier>ComputeFloodPolygon</ows:Identifier>
+      <ows:Title>Computing Server Processlet wrapper.</ows:Title>
+      <ows:Abstract>The Computing Server Processlet wrapper.</ows:Abstract>
+   </wps:Process>
+   <wps:Status creationTime="2014-07-29T13:29:21.871Z">
+      <wps:ProcessStarted percentCompleted="0">Tile: ( 0 -2 ) num tiles :15</wps:ProcessStarted>
+   </wps:Status>
+</wps:ExecuteResponse>
+}}}
+
+Oltre al preambolo di descrizione del processo WPS della richiesta e' specificato lo stato nel nodo {{{<wps:Status>}}}
+La percentuale, definita dall'esecuzione del processo, e' data dall'attributo : {{{percentCompleted}}}.
+Il messaggio di testo associato allo stato e' il testo contenuto  dal nodo : "{{{<wps:ProcessStarted>}}}, in questo esempio: 
+{{{
+Tile: ( 0 -2 ) num tiles :15
+}}}
+
+Quando la richiesta viene completata, nello stato compare il nodo {{{ProcessSucceeded}}} come ad esempio:
+
+{{{
+<wps:ProcessSucceeded>Process execution finished@2014-07-29T13:36:28.207Z</wps:ProcessSucceeded>
+}}}
+
+Inoltre nel nodo <wps:ProcessOutputs> comparira' il "payload" della risposta tipicamente in encoding base64 :
+
+{{{
+<wps:ProcessOutputs>
+   <wps:Output>
+      <ows:Identifier>wktgeometry</ows:Identifier>
+      <ows:Title>the OGC wkt polygon or multipolygon geometry in wkt format</ows:Title>
+      <wps:Data>
+         <wps:ComplexData mimeType="text/plain" encoding="base64">
+....
+....
+....
+         </wps:ComplexData>
+      </wps:Data>
+   </wps:Output>
+</wps:ProcessOutputs>
+}}}
+
+In tal modo il payload puo' essere di qualsiasi tipo: plain text, binario, xml ...
+In definitiva al richiesta completata la risposta allo staro sara' del tipo:
+
+{{{
+<wps:ExecuteResponse service="WPS" version="1.0.0" xml:lang="en" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_response.xsd" serviceInstance="http://localhost:8084/3draster_deegree-wps//services?service=WPS&request=GetCapabilities&version=1.0.0" statusLocation="http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686d4">
+	<wps:Process wps:processVersion="1.0.0">
+		<ows:Identifier>ComputeFloodPolygon</ows:Identifier>
+		<ows:Title>Computing Server Processlet wrapper.</ows:Title>
+		<ows:Abstract>The Computing Server Processlet wrapper.</ows:Abstract>
+	</wps:Process>
+	<wps:Status creationTime="2014-07-29T13:36:28.207Z">
+		<wps:ProcessSucceeded>
+			Process execution finished@2014-07-29T13:36:28.207Z
+		</wps:ProcessSucceeded>
+	</wps:Status>
+	<wps:ProcessOutputs>
+		<wps:Output>
+			<ows:Identifier>wktgeometry</ows:Identifier>
+			<ows:Title>the OGC wkt polygon or multipolygon geometry in wkt format</ows:Title>
+		<wps:Data>
+			<wps:ComplexData mimeType="text/plain" encoding="base64">
+			....
+			....
+			</wps:ComplexData>
+		</wps:Data>
+		</wps:Output>
+	</wps:ProcessOutputs>
+</wps:ExecuteResponse>
 }}}
 
 - richiesta di output per richiesta asincrona completata: 
+
 {{{
 http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=1477dc85659
 }}}
+
+
 - abort di richiesta asincrona: 
+
 {{{
 http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=execute&identifier=TalkWithMgr&DataInputs=msg=Abort%201477dc85659
 }}}
