@@ -72,7 +72,8 @@ Ritorna un documento xml con la lista delle dll principale caricate e le loro ve
 
 Esempio:
 {{{
-<VersionInfo><Process name="java.exe" version="6.0.260r3"/>
+<VersionInfo>
+   <Process name="java.exe" version="6.0.260r3"/>
    <Dll name="Processor.dll" version="1.1.0r6"/>
    <Dll name="RasterLib.dll" version="1.1.0r7"/>
    <Dll name="GeoRasterLib.dll" version="1.1.0r7"/>
