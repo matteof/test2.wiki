@@ -2,7 +2,12 @@
 
 == Progress feedback ==
 
-== Richieste asincrone ==
+=== Stato di progresso WPS ===
+
+=== Stato di progresso ComputingServer ===
+
+== Richieste asincrone WPS ==
+
 
 == Cancellazione di richieste pendenti ==
 
