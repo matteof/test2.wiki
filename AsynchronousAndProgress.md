@@ -1,6 +1,15 @@
 [[TOC]]
 
-== Richieste asincrone in OGC WPS e implementazione Deegree ==
+== Richieste !ComputingServer/Deegree WPS ==
+
+Le richieste al !ComputingServer/Deegree WPS possono essere :
+
+* sincrone: la risposta HTTP contiene la risposta alla richiesta WPS;
+* asincrone: la risposta HTTP contiene un identificativo per il reperimento della risposta effettiva alla richiesta WPS; la risposta effettiva e' disponibile quando il calcolo viene notificato come completato. E' necessario quindi effettuare un polling da parte del richiedente sullo stato di esecuzione della richiesta per sapere quando il calcolo e' terminato o se ci sono stati errori.
+
+Per poter identificare una richiesta e distinguirla da altre eventualmente in corso, ad ogni richiesta e' associato un identificativo unico.
+
+== Richieste asincrone secondo OGC WPS e implementazione Deegree WPS ==
 
 Il protocollo OGC WPS stabilisce che la richiesta sia asinrona quando sono vere tutte le seguenti condizioni:
 
@@ -149,16 +158,6 @@ la seguente risposta in formato json:
 4678480.5 0,1736848.5 4678352.5 0,1736880.5 4678480.5 0,1737136.5 4678480.5 0,1737392.5 4678224.5 0,1737456.5 4678320.5 0,1737616.5 4678160.5 0)))"}
 }}}
 
-
-
-== Richieste !ComputingServer/Deegree WPS ==
-
-Le richieste al !ComputingServer/Deegree WPS possono essere :
-
-* sincrone: la risposta HTTP contiene la risposta alla richiesta WPS;
-* asincrone: la risposta HTTP contiene un identificativo per il reperimento della risposta effettiva alla richiesta WPS; la risposta effettiva e' disponibile quando il calcolo viene notificato come completato. E' necessario quindi effettuare un polling da parte del richiedente sullo stato di esecuzione della richiesta per sapere quando il calcolo e' terminato o se ci sono stati errori.
-
-Per poter identificare una richiesta e distinguirla da altre eventualmente in corso, ad ogni richiesta e' associato un identificativo unico.
 
 == Processo !ComputingServer !TalkWithMgr ==
 
