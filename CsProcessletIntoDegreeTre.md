@@ -178,7 +178,7 @@ Il progetto (vcproj) DeployCs nella soluzione "testprocessor" si occupa di:
 
 [[Image(Cattura.PNG)]]
 
-I parametri vanno da impostare nella dialog di !VisualStudio  sono, fate attenzione hai PATH:
+I parametri vanno da impostare nella dialog di !VisualStudio sono ( attenzione ad i PATH ):
  * Command :[[BR]]
   {{{ 
    "C:\Program Files (x86)\Java\jdk1.6.0_26\bin\java.exe" 
