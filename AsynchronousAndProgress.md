@@ -2,7 +2,7 @@
 
 == Richieste asincrone WPS e sincrone ==
 
-Le richieste al computing server/Deegree WPS possono essere :
+Le richieste al ComputingServer/Deegree WPS possono essere :
 
 * sincrone: la risposta HTTP contiene la risposta alla richiesta WPS;
 * asincrone: la risposta HTTP contiene un identificativo per il reperimento della risposta effettiva alla richiesta WPS; la risposta effettiva e' disponibile quando il calcolo viene notificato come completato. E' necessario quindi effettuare un polling da parte del richiedente sullo stato di esecuzione della richiesta per sapere quando il calcolo e' terminato o se ci sono stati errori.
@@ -12,7 +12,7 @@ Per poter identificare una richiesta e distinguirla da altre eventualmente in co
 == Processo ComputingServer TalkWithMgr ==
 
 Normalmente le richieste sincrone ritornano quando il calcolo e' completato ed il richiedente non ha bisogno di identificativo per ottenere lo stato della richiesta.
-Come e' stato ancicipato sopra, il ComputingServer associa un identificativo anche alle richieste sincrone. In tal modo e' possibile manipolare le richieste sincrone alla stessa stregua delle richieste asincrone.
+ComputingServer associa un identificativo anche alle richieste sincrone. In tal modo e' possibile manipolare le richieste sincrone alla stessa stregua delle richieste asincrone.
 Allo scopo di avere una panoramica dello stato di tutte le richieste in corso, siano sincrone o asincrone, ed in generale di monitorare l'attivita' del server, e' stato implementato il processo ''TalkWithMgr''.
 Il messaggio effettivo della richiesta del processo e' specificato dal parametro WPS '''msg='''.
 In tal modo e' possibile :
