@@ -2,19 +2,12 @@
 
 == Richieste asincrone WPS e sincrone ==
 
-Le richieste al computing server possono essere :
+Le richieste al computing server/Deegree WPS possono essere :
 
 * sincrone: la risposta HTTP contiene la risposta alla richiesta WPS;
 * asincrone: la risposta HTTP contiene un identificativo per il reperimento della risposta effettiva alla richiesta WPS; la risposta effettiva e' disponibile quando il calcolo viene notificato come completato. E' necessario quindi effettuare un polling da parte del richiedente sullo stato di esecuzione della richiesta per sapere quando il calcolo e' terminato o se ci sono stati errori.
 
 Per poter identificare una richiesta e distinguirla da altre eventualmente in corso, ad ogni richiesta e' associato un identificativo unico.
-
-Tipicamente nella presente implementazione :
-* le richieste sincrone hanno un identificativo del tipo : <numero decimale>syn (es: 11syn , 10236syn, ...), 
-* le richieste asicrone hanno un identificativo del tipo  <numero-esadecimale> (es: 1477cbdef7a, 1477cbdabc, ... ). 
-
-Con tale convenzione si puo' a colpo d'occhio capire a partire dall' id se la richiesta e' sincrona oppure no.
-
 
 == Processo ComputingServer TalkWithMgr ==
 
@@ -27,6 +20,14 @@ In tal modo e' possibile :
 * fornire lo stato di progresso tutte le richieste in corso es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetRequestList}}}
 * richiedere l'abort di una richiesta in corso es: {{{identifier=TalkWithMgr&DataInputs=msg=Abort 101syn}}}
 * avere informazioni diagnostiche sul computingServer es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetVersionInfo}}}
+
+=== Nota sugli indentificatori di richiesta ===
+
+Tipicamente nella presente implementazione del ComputingServer basata su Deegree WPS :
+* le richieste sincrone hanno un identificativo del tipo : <numero decimale>syn (es: 11syn , 10236syn, ...), 
+* le richieste asicrone hanno un identificativo del tipo  <numero-esadecimale> (es: 1477cbdef7a, 1477cbdabc, ... ). 
+
+Con tale convenzione si puo' a colpo d'occhio capire a partire dall' id se la richiesta e' sincrona oppure no.
 
 
 === msg=GetRequestList ===
