@@ -9,6 +9,7 @@ Il protocollo OGC WPS stabilisce che la richiesta sia asinrona quando sono vere 
 * non e' richiesta la risposta immediata, ad esempio con il parametro HTTP &RawDataOutput=...
 
 In presenza di richiesta asincrona, il server ritorna un documento XML dove viene specificato l'indirizzo a cui richiedere lo stato di progresso della richiesta.
+Il formato esatto dell'indirizzo e di richieste correlate non e' specificato dallo standard OGC WPS 1.0.0; nel seguito si descrivera' l'implementazione Deegree su cui poggia ComputingServer.
 
 === Esempi ===
 
