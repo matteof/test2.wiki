@@ -81,9 +81,9 @@ Esempio:
    <Dll name="ProjectionLib.dll" version="1.1.0r1"/>
 </VersionInfo>
 }}}
-== Richieste asincrone nello standard OGC WPS ==
+== Richieste asincrone nello standard OGC WPS e implementazione Deegree WPS ==
 
-Il protocollo WPS stabilisce che la richiesta sia asinrona quando sono vere tutte le seguenti condizioni:
+Il protocollo OGC WPS stabilisce che la richiesta sia asinrona quando sono vere tutte le seguenti condizioni:
 
 * il parametro HTTP &storeExecuteResponse=true : impone il salvataggio della risposta resa persistente nella cartella tmp di tomcat per futuri riutilizzi;
 * il parametro HTTP &status=true : impone che la richiesta abbia uno stato richiedibile a partire da opportuno id restituito dal server;
@@ -206,9 +206,9 @@ In definitiva al richiesta completata la risposta allo staro sara' del tipo:
 </wps:ExecuteResponse>
 }}}
 
-==== richiesta di output per richiesta asincrona completata {{{request=GetOutput}}} ====
+==== Richiesta di output per richiesta asincrona completata {{{request=GetOutput}}} ====
 
-A richiesta completata e' anche possibile ottenere il payload della risposta nel formato nativo (ossia, binario, xml, text ... ) e non encodato base64 come nel caso precedenete. Questo si puo' ottenere con {{{&request=GetOutput}}} e spcificando l'id della richiesta ad esempio:
+A richiesta completata Deegree WPS consente di ottenere il payload della risposta nel formato nativo (ossia, binario, xml, text ... ) e non encodato base64 come nel caso precedenete. Questo si puo' ottenere con {{{&request=GetOutput}}} e spcificando l'id della richiesta ad esempio:
 
 {{{
 http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=147824686cf
