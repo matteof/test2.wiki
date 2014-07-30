@@ -2,28 +2,28 @@
 
 == Richieste asincrone WPS e sincrone ==
 
-Le richieste al ComputingServer/Deegree WPS possono essere :
+Le richieste al !ComputingServer/Deegree WPS possono essere :
 
 * sincrone: la risposta HTTP contiene la risposta alla richiesta WPS;
 * asincrone: la risposta HTTP contiene un identificativo per il reperimento della risposta effettiva alla richiesta WPS; la risposta effettiva e' disponibile quando il calcolo viene notificato come completato. E' necessario quindi effettuare un polling da parte del richiedente sullo stato di esecuzione della richiesta per sapere quando il calcolo e' terminato o se ci sono stati errori.
 
 Per poter identificare una richiesta e distinguirla da altre eventualmente in corso, ad ogni richiesta e' associato un identificativo unico.
 
-== Processo ComputingServer TalkWithMgr ==
+== Processo !ComputingServer TalkWithMgr ==
 
 Normalmente le richieste sincrone ritornano quando il calcolo e' completato ed il richiedente non ha bisogno di identificativo per ottenere lo stato della richiesta.
-ComputingServer associa un identificativo anche alle richieste sincrone. In tal modo e' possibile manipolare le richieste sincrone alla stessa stregua delle richieste asincrone.
+!ComputingServer associa un identificativo anche alle richieste sincrone. In tal modo e' possibile manipolare le richieste sincrone alla stessa stregua delle richieste asincrone.
 Allo scopo di avere una panoramica dello stato di tutte le richieste in corso, siano sincrone o asincrone, ed in generale di monitorare l'attivita' del server, e' stato implementato il processo ''TalkWithMgr''.
 Il messaggio effettivo della richiesta del processo e' specificato dal parametro WPS '''msg='''.
 In tal modo e' possibile :
 
 * fornire lo stato di progresso tutte le richieste in corso es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetRequestList}}}
 * richiedere l'abort di una richiesta in corso es: {{{identifier=TalkWithMgr&DataInputs=msg=Abort 101syn}}}
-* avere informazioni diagnostiche sul computingServer es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetVersionInfo}}}
+* avere informazioni diagnostiche sul !ComputingServer es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetVersionInfo}}}
 
 === Nota sugli indentificatori di richiesta ===
 
-Tipicamente nella presente implementazione del ComputingServer basata su Deegree WPS :
+Tipicamente nella presente implementazione del !ComputingServer basata su Deegree WPS :
 * le richieste sincrone hanno un identificativo del tipo : <numero decimale>syn (es: 11syn , 10236syn, ...), 
 * le richieste asicrone hanno un identificativo del tipo  <numero-esadecimale> (es: 1477cbdef7a, 1477cbdabc, ... ). 
 
@@ -59,7 +59,7 @@ Esempio di risposta:
 
 === msg=Abort xxx : abort di richiesta asincrone e sincrone in corso ===
 
-Se ritenuto opportuno e' possibile richiedere l'interruzione dell'esecuzione di una richiesta tramite la richiesta ComputingServer {{{TalkWithMgr}}}, specificando l'id della richiesta sincrona o asincrona, da interrompere:
+Se ritenuto opportuno e' possibile richiedere l'interruzione dell'esecuzione di una richiesta tramite la richiesta !ComputingServer {{{TalkWithMgr}}}, specificando l'id della richiesta sincrona o asincrona, da interrompere:
 
 {{{
 http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=execute&identifier=TalkWithMgr&DataInputs=msg=Abort%201477dc85659
@@ -104,8 +104,8 @@ a cui seguira' la risposta:
 <wps:ExecuteResponse service="WPS" version="1.0.0" xml:lang="en" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_response.xsd" serviceInstance="http://localhost:8084/3draster_deegree-wps//services?service=WPS&request=GetCapabilities&version=1.0.0" statusLocation="http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686cf">
    <wps:Process wps:processVersion="1.0.0">
       <ows:Identifier>ComputeFloodPolygon</ows:Identifier>
-      <ows:Title>Computing Server Processlet wrapper.</ows:Title>
-      <ows:Abstract>The Computing Server Processlet wrapper.</ows:Abstract>
+      <ows:Title>!ComputingServer Processlet wrapper.</ows:Title>
+      <ows:Abstract>The !ComputingServer Processlet wrapper.</ows:Abstract>
    </wps:Process>
    <wps:Status creationTime="2014-07-29T13:20:18.359Z">
    <wps:ProcessStarted percentCompleted="0">
@@ -136,8 +136,8 @@ che ritorna un documento dela tipo:
 <wps:ExecuteResponse service="WPS" version="1.0.0" xml:lang="en" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_response.xsd" serviceInstance="http://localhost:8084/3draster_deegree-wps//services?service=WPS&request=GetCapabilities&version=1.0.0" statusLocation="http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686d0">
    <wps:Process wps:processVersion="1.0.0">
       <ows:Identifier>ComputeFloodPolygon</ows:Identifier>
-      <ows:Title>Computing Server Processlet wrapper.</ows:Title>
-      <ows:Abstract>The Computing Server Processlet wrapper.</ows:Abstract>
+      <ows:Title>!ComputingServer Processlet wrapper.</ows:Title>
+      <ows:Abstract>The !ComputingServer Processlet wrapper.</ows:Abstract>
    </wps:Process>
    <wps:Status creationTime="2014-07-29T13:29:21.871Z">
       <wps:ProcessStarted percentCompleted="0">Tile: ( 0 -2 ) num tiles :15</wps:ProcessStarted>
@@ -183,8 +183,8 @@ In definitiva al richiesta completata la risposta allo staro sara' del tipo:
 <wps:ExecuteResponse service="WPS" version="1.0.0" xml:lang="en" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_response.xsd" serviceInstance="http://localhost:8084/3draster_deegree-wps//services?service=WPS&request=GetCapabilities&version=1.0.0" statusLocation="http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686d4">
 	<wps:Process wps:processVersion="1.0.0">
 		<ows:Identifier>ComputeFloodPolygon</ows:Identifier>
-		<ows:Title>Computing Server Processlet wrapper.</ows:Title>
-		<ows:Abstract>The Computing Server Processlet wrapper.</ows:Abstract>
+		<ows:Title>!ComputingServer Processlet wrapper.</ows:Title>
+		<ows:Abstract>The !ComputingServer Processlet wrapper.</ows:Abstract>
 	</wps:Process>
 	<wps:Status creationTime="2014-07-29T13:36:28.207Z">
 		<wps:ProcessSucceeded>
