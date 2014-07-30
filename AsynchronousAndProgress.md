@@ -1,6 +1,6 @@
 [[TOC]]
 
-== Richieste asincrone WPS e sincrone ==
+== Richieste !ComputingServer/Deegree WPS ==
 
 Le richieste al !ComputingServer/Deegree WPS possono essere :
 
@@ -9,7 +9,7 @@ Le richieste al !ComputingServer/Deegree WPS possono essere :
 
 Per poter identificare una richiesta e distinguirla da altre eventualmente in corso, ad ogni richiesta e' associato un identificativo unico.
 
-== Processo !ComputingServer TalkWithMgr ==
+== Processo !ComputingServer !TalkWithMgr ==
 
 Normalmente le richieste sincrone ritornano quando il calcolo e' completato ed il richiedente non ha bisogno di identificativo per ottenere lo stato della richiesta.
 !ComputingServer associa un identificativo anche alle richieste sincrone. In tal modo e' possibile manipolare le richieste sincrone alla stessa stregua delle richieste asincrone.
@@ -81,7 +81,7 @@ Esempio:
    <Dll name="ProjectionLib.dll" version="1.1.0r1"/>
 </VersionInfo>
 }}}
-== Richieste asincrone WPS ==
+== Richieste asincrone nello standard OGC WPS ==
 
 Il protocollo WPS stabilisce che la richiesta sia asinrona quando sono vere tutte le seguenti condizioni:
 
