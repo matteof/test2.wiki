@@ -219,6 +219,27 @@ http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&r
 E' responsabilita' di chi scrive il codice di esecuzione della richiesta gestire correttamente tale richiesta di interruzione dell'esecuzione. Questo a livello di codice nativo viene fatto esaminando periodicamente il valore di ritorno di una funzione progress callback associata al thread che esegue tale richiesta. 
 Se il codice di esecuzione del processo decide di non gestire tale valore di ritorno ( dove: true significa che l'esecuzione puo' continuare, false altrimenti), l' esecuzione della richiesta risultera' "sorda" a richieste di interruzione.
 
+=== msg=GetStatus xxx : status della richiesta specificata ===
+Tale richiesta ritorna lo stato della richiesta specificata:
+
+{{{
+http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=TalkWithMgr&DataInputs=msg=getRequestList&rawdataoutput=XMLOutput
+}}}
+
+Come nella {{{GetRequestList}}}, lo stato della richiesta e' contenuta in un nodo XML {{{<Request>}}} dove:
+* l'attributo {{{id}}} designa l'identificativo della richiesta secondo le convenzioni definitive sopra pr richieste sincrone e asincrone;
+* l'attributo {{{process}}} e' il nome del processo;
+* l'attributo {{{lifeSpanInSeconds}}} fornisce la durata corrente di durata di esecuzione della richiesta in secondi;
+* gli attributi {{{progressText}}} e {{{progressPerc}}} forniscono rispettivamente il messaggio corrente di progresso e la percentuale stimata rispetto alla durata totale dell'esecuzione della richiesta;
+* il sottonodo {{{ProcessInput}}} definisce la lista dei parametri WPS con cui e' stata creata la richiesta;:
+Esempio di risposta:
+
+{{{
+<Request id="147824686d6" process="GeomindComputeFloodPolygon" lifeSpanInSeconds="1" status="eOngoing" progressText="Tile: ( 0 -1 ) num tiles :4" 	progressPerc="0.000000">
+		<ProcessInput>x=1633872.5;y=4765744.5;h=11;source=toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json;zmin=-10000</ProcessInput>
+</Request>
+}}}
+
 === msg=GetVersionInfo ===
 Ritorna un documento xml con la lista delle dll principale caricate e le loro versioni.
 
