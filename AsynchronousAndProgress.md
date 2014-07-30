@@ -172,15 +172,6 @@ In tal modo e' possibile :
 * richiedere l'abort di una richiesta in corso es: {{{identifier=TalkWithMgr&DataInputs=msg=Abort 101syn}}}
 * avere informazioni diagnostiche sul !ComputingServer es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetVersionInfo}}}
 
-=== Nota sugli indentificatori di richiesta in ComputingServer/Deegree WPS===
-
-Tipicamente nella presente implementazione del !ComputingServer basata su Deegree WPS :
-* le richieste sincrone hanno un identificativo del tipo : <numero decimale>syn (es: 11syn , 10236syn, ...), 
-* le richieste asicrone hanno un identificativo del tipo  <numero-esadecimale> (es: 1477cbdef7a, 1477cbdabc, ... ). 
-
-Con tale convenzione si puo' a colpo d'occhio capire a partire dall' id se la richiesta e' sincrona oppure no.
-
-
 === msg=GetRequestList ===
 Tale richiesta ritorna la lista di tutte le richieste in corso:
 
@@ -253,3 +244,11 @@ Esempio:
    <Dll name="ProjectionLib.dll" version="1.1.0r1"/>
 </VersionInfo>
 }}}
+
+=== Nota sugli indentificatori di richiesta in ComputingServer/Deegree WPS===
+
+Tipicamente nella presente implementazione del !ComputingServer basata su Deegree WPS :
+* le richieste sincrone hanno un identificativo del tipo : <numero decimale>syn (es: 11syn , 10236syn, ...), 
+* le richieste asicrone hanno un identificativo del tipo  <numero-esadecimale> (es: 1477cbdef7a, 1477cbdabc, ... ). 
+
+Con tale convenzione si puo' a colpo d'occhio capire a partire dall' id se la richiesta e' sincrona oppure no.
