@@ -81,7 +81,7 @@ Esempio:
    <Dll name="ProjectionLib.dll" version="1.1.0r1"/>
 </VersionInfo>
 }}}
-== Richieste asincrone nello standard OGC WPS e implementazione Deegree WPS ==
+== Richieste asincrone in OGC WPS e implementazione Deegree ==
 
 Il protocollo OGC WPS stabilisce che la richiesta sia asinrona quando sono vere tutte le seguenti condizioni:
 
