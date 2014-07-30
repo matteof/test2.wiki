@@ -61,7 +61,7 @@ Lo stato di progresso della richiesta asincrona puo' essere ottenuto tramite la 
 http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686cf
 }}}
 
-che ritorna un documento dela tipo:
+che ritorna un documento del tipo:
 
 {{{
 <wps:ExecuteResponse service="WPS" version="1.0.0" xml:lang="en" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_response.xsd" serviceInstance="http://localhost:8084/3draster_deegree-wps//services?service=WPS&request=GetCapabilities&version=1.0.0" statusLocation="http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686d0">
@@ -172,7 +172,7 @@ In tal modo e' possibile :
 * richiedere l'abort di una richiesta in corso es: {{{identifier=TalkWithMgr&DataInputs=msg=Abort 101syn}}}
 * avere informazioni diagnostiche sul !ComputingServer es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetVersionInfo}}}
 
-=== Nota sugli indentificatori di richiesta ===
+=== Nota sugli indentificatori di richiesta in ComputingServer/Deegree WPS===
 
 Tipicamente nella presente implementazione del !ComputingServer basata su Deegree WPS :
 * le richieste sincrone hanno un identificativo del tipo : <numero decimale>syn (es: 11syn , 10236syn, ...), 
