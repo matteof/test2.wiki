@@ -167,7 +167,8 @@ Allo scopo di avere una panoramica dello stato di tutte le richieste in corso, s
 Il messaggio effettivo della richiesta del processo e' specificato dal parametro WPS '''msg='''.
 In tal modo e' possibile :
 
-* fornire lo stato di progresso tutte le richieste in corso es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetRequestList}}}
+* fornire lo stato di progresso, l'identificativo, e i parametri di creazione di tutte le richieste in corso es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetRequestList}}}
+* fornire lo stato di progresso e i parametri di creazione di una richiesta in corso a partire dall'identificativo, es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetStatus  101syn}}}
 * richiedere l'abort di una richiesta in corso es: {{{identifier=TalkWithMgr&DataInputs=msg=Abort 101syn}}}
 * avere informazioni diagnostiche sul !ComputingServer es: {{{&identifier=TalkWithMgr&DataInputs=msg=GetVersionInfo}}}
 
