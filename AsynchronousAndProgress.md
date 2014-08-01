@@ -77,12 +77,13 @@ che ritorna un documento del tipo:
 }}}
 
 Oltre al preambolo di descrizione del processo WPS della richiesta e' specificato lo stato nel nodo {{{<wps:Status>}}}
-La percentuale, definita dall'esecuzione del processo, e' data dall'attributo : {{{percentCompleted}}}.
+la percentuale, definita dall'esecuzione del processo, e' data dall'attributo : {{{percentCompleted}}}.
 Il messaggio di testo associato allo stato e' il testo contenuto  dal nodo : "{{{<wps:ProcessStarted>}}}, in questo esempio: 
 {{{
 Tile: ( 0 -2 ) num tiles :15
 }}}
 
+===== Reperimento dell' output =====
 Quando la richiesta viene completata, nello stato compare il nodo {{{ProcessSucceeded}}} come ad esempio:
 
 {{{
