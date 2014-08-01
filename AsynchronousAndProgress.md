@@ -108,7 +108,7 @@ Inoltre nel nodo <wps:ProcessOutputs> comparira' il "payload" della risposta tip
 }}}
 
 In tal modo il payload puo' essere di qualsiasi tipo: plain text, binario, xml ...
-In definitiva al richiesta completata la risposta allo staro sara' del tipo:
+In definitiva al richiesta completata la risposta sara' del tipo:
 
 {{{
 <wps:ExecuteResponse service="WPS" version="1.0.0" xml:lang="en" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_response.xsd" serviceInstance="http://localhost:8084/3draster_deegree-wps//services?service=WPS&request=GetCapabilities&version=1.0.0" statusLocation="http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetResponseDocument&identifier=147824686d4">
@@ -137,12 +137,16 @@ In definitiva al richiesta completata la risposta allo staro sara' del tipo:
 </wps:ExecuteResponse>
 }}}
 
+Per ottenere il paylod della risposta sara' ovviamente necessario decodificarlo con un decoder Base64 che supporti UTF-8 per i testi.
+
 ==== Richiesta di output per richiesta asincrona completata {{{request=GetOutput}}} ====
 
-A richiesta completata Deegree WPS consente di ottenere il payload della risposta nel formato nativo (ossia, binario, xml, text ... ) e non encodato base64 come nel caso precedenete. Questo si puo' ottenere con {{{&request=GetOutput}}} e spcificando l'id della richiesta ad esempio:
+A richiesta completata Deegree WPS consente di ottenere il payload della risposta nel formato nativo (ossia, binario, xml, text ... ) e non encodato base64 come nel caso precedenete. Questo si puo' ottenere con {{{&request=GetOutput}}} e sepcificando l'ID associtao all'output richiesto CHE NON COINCIDE CON QUELLO DELLA RICHIESTA.
+
+Si noti ad esempio:
 
 {{{
-http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=147824686cf
+http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=147824686bb
 }}}
 
 
