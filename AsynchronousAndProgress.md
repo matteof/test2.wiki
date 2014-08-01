@@ -141,7 +141,7 @@ Per ottenere il paylod della risposta sara' ovviamente necessario decodificarlo 
 
 ==== Richiesta di output per richiesta asincrona completata {{{request=GetOutput}}} ====
 
-A richiesta completata Deegree WPS consente di ottenere il payload della risposta nel formato nativo (ossia, binario, xml, text ... ) e non encodato base64 come nel caso precedenete. Questo si puo' ottenere con {{{&request=GetOutput}}} e sepcificando l'ID associtao all'output richiesto CHE NON COINCIDE CON QUELLO DELLA RICHIESTA.
+A richiesta completata Deegree WPS consente di ottenere il payload della risposta nel formato nativo (ossia, binario, xml, text ... ) e non encodato base64 come nel caso precedenete. Questo si puo' ottenere con {{{&request=GetOutput}}} e sepcificando l'ID associato all'output richiesto CHE NON COINCIDE CON QUELLO DELLA RICHIESTA.
 
 Si noti ad esempio:
 
