@@ -22,7 +22,7 @@ Il formato esatto dell'indirizzo e di fatto dell'esatto protocollo asincrono non
 
 === Esempi ===
 
-==== richiesta asincrona (flood asincrono) ====
+==== Richiesta asincrona (flood asincrono) ====
 
 {{{
 http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&DataInputs=x=1633872.5;y=4765744.5;h=11;source=toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json;zmin=-10000&storeExecuteResponse=true&status=true
@@ -142,7 +142,7 @@ Per ottenere il paylod della risposta sara' ovviamente necessario decodificarlo 
 
 ==== Richiesta di output per riferimento per richiesta asincrona completata {{{request=GetOutput}}} ====
 
-Un modo alternativo conforme allo standard WPS per formulare la richiesta e' quello di richiedere la risposta desiderata per riferimento e non encodata e incapsulata nel documento xml, come visto sopra. Questo si puo' ottenere specificando l'ulteriore parametro: {{responseDocument=NOME-DELL-OUTPUT-DESIDERATO=@asreference=true}}}
+Un modo alternativo conforme allo standard WPS per formulare la richiesta e' quello di richiedere la risposta desiderata PER RIFERIMENTO e non in-place e quindi encodata e incapsulata nel documento xml, come visto sopra. Questo si puo' ottenere specificando l'ulteriore parametro: {{responseDocument=NOME-DELL-OUTPUT-DESIDERATO=@asreference=true}}}
 
 Ad esempio, richiesta di flood asincrono con risposta dell'oggetto '''wktgeometry''' ritornato per riferimento:
 
@@ -150,7 +150,7 @@ Ad esempio, richiesta di flood asincrono con risposta dell'oggetto '''wktgeometr
 http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&srid=EPSG:3003&DataInputs=x=1665872.5;y=4748848.5;h=.1;source=toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&&storeExecuteResponse=true&status=true&responseDocument=wktgeometry=@asreference=true
 }}}
 
-Il responsedocuement ritornato sara' ancora del tipo sopravisto, ma a richiesta completata Deegree WPS non ritornera' l'intera riposta encodata ma un ulteriore indirizzo a cui richiedere l'oggetto della risposta:
+Il response document ritornato sara' ancora del tipo sopravisto. A richiesta completata Deegree WPS non ritornera' l'intera riposta encodata, ma un ulteriore indirizzo a cui richiedere l'oggetto della risposta:
 
 {{{
 ...
@@ -158,21 +158,22 @@ Il responsedocuement ritornato sara' ancora del tipo sopravisto, ma a richiesta 
    <wps:Output>
       <ows:Identifier>wktgeometry</ows:Identifier>
       <ows:Title>the OGC wkt polygon or multipolygon geometry in wkt format</ows:Title>
-      <wps:Reference href="http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=147aaa6d9e7" mimeType="text/plain"/></wps:Output>
+      <wps:Reference href="http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=147aaa6d9e7" mimeType="text/plain"/>
+   </wps:Output>
+</wps:ProcessOutputs>
 ...
 }}}
 
-dove si indica che l'indirizzo di reperimento dell'output effettiveo e' {{{http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=147aaa6d9e7}}}
+dove si indica che l'indirizzo di reperimento dell'output effettivo e' {{{http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=147aaa6d9e7}}}
 
 che consente di ottenere il payload della risposta nel formato nativo (ossia, binario, xml, text ... ) e non encodato base64 come nel caso precedenete. 
-Si noti che l'ID associato all'output richiesto NON NECESSARTIAMENTE COINCIDE CON QUELLO DELLA RICHIESTA.
+Si noti che l'ID associato all'output richiesto NON NECESSARIAMENTE COINCIDE CON QUELLO DELLA RICHIESTA.
 
 Si noti ad esempio:
 
 {{{
 http://localhost:8084/3draster_deegree-wps//services?service=WPS&version=1.0.0&request=GetOutput&identifier=147824686bb
 }}}
-
 
 che fornirebbe, nel caso della sopravista richiesta :
 {{{ http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&DataInputs=x=1633872.5;y=4765744.5;h=11;source=toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json;zmin=-10000&storeExecuteResponse=true&status=true }}}
