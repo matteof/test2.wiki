@@ -28,7 +28,7 @@ Planning
    Documento inviato da Alberto Iori.
 
 === 2014 ===
- * [attachment:Allegato_A_ SpecTecniche_2014_finale.docx] Specifiche tecniche inizio 2014 
- * [attachment:Allegato_A_ SpecTecniche_2014bis.docx] Specifiche tecniche settembre 2014 
+ * [attachment:"Allegato_A_ SpecTecniche_2014_finale.docx"] Specifiche tecniche inizio 2014 
+ * [attachment:"Allegato_A_ SpecTecniche_2014bis.docx"] Specifiche tecniche settembre 2014 
    
 
