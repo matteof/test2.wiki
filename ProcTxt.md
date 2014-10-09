@@ -2,7 +2,7 @@
 
 [[TOC]]
 
-Allo scopo di fornire una generazione procedurale delle texture a partire da dati vettoriali di classificazione del terreno e' stato creato il processo del Computing Server '''GetProcViewMap''' contenuto nel plugin ProcViewAlgos.dll.
+Allo scopo di fornire una generazione procedurale delle texture a partire da dati vettoriali di classificazione del terreno e' stato creato il processo del Computing Server '''!GetProcViewMap''' contenuto nel plugin !ProcViewAlgos.dll.
 
 [[Image(proctxt.jpg)]]
 
@@ -15,18 +15,19 @@ ogr2ogr -update -append -f "PostgreSQL" PG:"dbname='ProcTxtDb' host='localhost' 
 
 
 
-=== Configurazione del processo '''GetProcViewMap''' ===
-La creazione in tempo reale delle texture necessita di alcune risorse grafiche per la definizione dei vari materiali, tali risorse devono essere configurate tramite un opportuno XML: '''ProceduralTextureDefs.xml'''
+
+=== Configurazione del processo '''!GetProcViewMap''' ===
+La creazione in tempo reale delle texture necessita di alcune risorse grafiche per la definizione dei vari materiali, tali risorse devono essere configurate tramite un opportuno XML: '''!ProceduralTextureDefs.xml'''
 Inoltre si devono configurare i layer da disegnare definiti da:
  * sorgente su db;
  * materiale costitutivo che ne definisce lo stile di disegno;
-Tale definizione dei layers e' contenuta nel file: '''ProceduralTextureLayerConfig.xml'''
+Tale definizione dei layers e' contenuta nel file: '''!ProceduralTextureLayerConfig.xml'''
 
-Il processo '''GetProcViewMapAlgo''' si aspetta di trovare convenzionalmente le risorse di disegno e i suddetti files xml :
- * ProceduralTextureDefs.xml
- * ProceduralTextureLayerConfig.xml
+Il processo '''!GetProcViewMapAlgo''' si aspetta di trovare convenzionalmente le risorse di disegno e i suddetti files xml :
+ * !ProceduralTextureDefs.xml
+ * !ProceduralTextureLayerConfig.xml
 
-nella cartella '''rsrc''' contenuta nella directory home del ComputingServer ( valore della variabile environment %CS_DLL_DIR%, tipicamente C:\ComputingServer\ )
+nella cartella '''rsrc''' contenuta nella directory home del Computing Server ( valore della variabile environment %CS_DLL_DIR%, tipicamente C:\!ComputingServer\ )
  
 === File di configurazione di esempio ===
  * [http://www.geoflyer.it/trac/gmd/ComputingServer/attachment/wiki/ProcTxt/ProceduralTextureDefs.xml ProceduralTextureDefs.xml]
@@ -48,7 +49,7 @@ DataInputs=bbox=1655984,4839808,1656080,4839904;w=384;h=384;source=workspace:emp
 RawDataOutput=BinaryOutput
 }}}
 
-I parametri WPS sono concatenati e separati da ';' a formare il valore del parametro GET '''DataInputs''' , e sono:
+I parametri WPS sono concatenati e separati da ';' a formare il valore del parametro GET ''!'DataInputs''' , e sono:
  * i parametri obbligatori '''bbox''', '''w''', '''h''' che definiscono rispettivamente l'area geografica di rasterizzazionem la width e la height dell'immagine (in formato JPEG) ritornata.
  * il parametro opzionale '''source''', che definisce il layer procedurale da utilizzare. Se omesso viene utilizzato il layer default specificato nel workspace.xml.
  * il parametro opzionale WPS '''paramMap''' che consente di definire una condizione SQL per filtrare i vettoriali da utilizzare, il parametro opzionale '''separator''' serve a spcificare il formato del valore del parametro '''paramMap'''. Ambedue i parametri verranno spiegati nella successiva sezione.
@@ -62,8 +63,8 @@ http://www.geoflyer.it/stoc3/DbMAP_CsWps/view_proc_empoli.jsp?rasterId=workspace
  * Guidonia:
 http://www.geoflyer.it/stoc3/DbMAP_CsWps/view_proc.jsp?serverUrl=http://www.geoflyer.it/stoc3/3draster_deegree-wps/&crs=EPSG:3004
 
-== AdditionalFilterString e i parametri di bind ==
-E' stato introdotto il concetto di AdditionalFilterString, frammento sql da concatenare alla clausola ''where'' della definizione del layer con parametri di bind a livello di richiesta, tramite il parametro opzionale '''paramMap''', che fornisce l'associazione <parametro di bind> = <valore>  da sostituire nella additionalFilterString.
+== !AdditionalFilterString e i parametri di bind ==
+E' stato introdotto il concetto di !AdditionalFilterString, frammento sql da concatenare alla clausola ''where'' della definizione del layer con parametri di bind a livello di richiesta, tramite il parametro opzionale '''paramMap''', che fornisce l'associazione <parametro di bind> = <valore>  da sostituire nella additionalFilterString.
 
 I parametri di bind sono designati nella definizione della additionalFilterString da opportuni placemark della forma: 
 
@@ -140,7 +141,7 @@ Nel caso il decoding fallisca viene sollevato un errore OWS:
 </ows:ExceptionReport>
 }}}
 
-* l' '''additionalFilterString''' e' specificabile a livello di VectorSource, nell' xml di configurazione del layer: questo significa che i layer che abbisognano della STESSA'additionalFilterString devono usare lo STESSO VectorSource. Indicativamente una possibile configurazione potra' essere: un VectorSource SENZA additionalFilterString e uno o piu' VectorSource con la propria additionalFilterString.
+* l' '''additionalFilterString''' e' specificabile a livello di !VectorSource, nell' xml di configurazione del layer: questo significa che i layer che abbisognano della STESSA'additionalFilterString devono usare lo STESSO !VectorSource. Indicativamente una possibile configurazione potra' essere: un !VectorSource SENZA additionalFilterString e uno o piu' !VectorSource con la propria additionalFilterString.
 * se '''additionalFilterString''' e' malformata, ad esmepio perche' i placemark sono mal scritti, la richiesta di visualizzazione fallisce:
 {{{
 <ows:ExceptionReport xsi:schemaLocation="http://www.opengis.net/ows/1.1 http://schemas.opengis.net/ows/1.1.0/owsExceptionReport.xsd" version="1.1.0">
