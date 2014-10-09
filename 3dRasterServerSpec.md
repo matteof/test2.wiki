@@ -11,17 +11,24 @@ Questa pagina contiene documenti iniziali orientativi e specifiche generali.
 === Indicazioni informali ===
  * [attachment:"3D server Requisiti new.docx"] 
  * [attachment:"Modello dati 3D Server.docx"]
+
+[[BR]]
+
+
+== Pianificazione e specifiche ==
+
 === Prime specifiche ===
  * [attachment:3DRasterServer_23.05.12.docx] 
-
-[[BR]]
-
-== Pianificazione ==
+Planning
  * [attachment:3DRasterServer_Planning_22.06.2012.docx] [[BR]]
    Inviato da Oreste Tommasi a Alberto Iori.
-   
-[[BR]]
 
 === Ulteriori richieste informali di integrazioni ===
  * [attachment:INTEGRAZIONI_3DRasterServer_10.09.2012.docx] [[BR]] 
    Documento inviato da Alberto Iori.
+
+=== 2014 ===
+ * [attachment:Allegato_A_ SpecTecniche_2014_finale.docx] Specifiche tecniche inizio 2014 
+ * [attachment:Allegato_A_ SpecTecniche_2014bis.docx] Specifiche tecniche settembre 2014 
+   
+
