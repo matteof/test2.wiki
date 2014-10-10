@@ -14,7 +14,7 @@ L’algoritmo e’ eseguito in un processo separato.
 * x: ascissa del punto di vista;
 * y: ordinata del punto di vista;
 * w: larghezza dell'immagine;
-* maxRange (opzionale): distanza massima entro la quale si vuole effettuare il calcolo; se non specificato; la funzione itera finche' non trova un bacino strettamente incluso nell 'area di calcolo che viene via via incrementata ad ogni iterazione, altrimenti effettua subito il calcolo sull' area definita da maxrange;
+* maxRange: distanza massima a partire dal punto di vista entro la quale si vuole effettuare il calcolo;
 * format: in cui si desidera la risposta: png, tiff (georiferita);
 
 La risoluzione dell'immagine restituita e' implicitamente fissata da
@@ -23,5 +23,6 @@ La risoluzione dell'immagine restituita e' implicitamente fissata da
 resolution = maxRange*2 / w;
 }}} 
 
-Nel caso tiff sono presenti georeferenze e proiezione.
+Nel caso tiff essa sara' di tipo geotiff pertanto saranno presenti georeferenze e proiezione.
+
 == Esempi ==
