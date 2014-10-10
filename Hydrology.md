@@ -1,6 +1,22 @@
 = Tools per l'idrologia =
 
 [[TOC]]
+
+== !CalcOutletBasin ==
+
+Calcolo del bacino di drenaggio.
+
+La funzione prende in input  due punti che definiscono un segmento che rappresenta la sezione di chiusura (ossia l' outlet) del bacino.
+E' possibile specificare la risoluzione di calcolo tramite il parametro di input ''resolution''.
+La funzione !CalcOutletBasin  effettuera' il calcolo in una zona di interesse tramite un raggio di input; se non espresso il raggio la funzione itera il calcolo ingrandendo l'area di interesse finche' il bacino calcolato non' e strettamente contenuto nell'area di calcolo purche' contenuto nel bounding box del raster DEM.
+
+!CalcOutletBasin restituisce in ouput il poligono del bacino di drenaggio.
+Un possibile impiego e' il seguente: dall'area di tale poligono, conoscendo la distribuzione dell'intensita' delle precipitazioni e' possibile ricavare il flusso in mq/sec attraverso lasezione di chiusura.
+
+[[Image(outlet.jpg)]]
+ 
+
+=== Parametri ===
 == !CalcFlowFill ==
 
 Calcolo l'area di esondazione su una DEM a partire dal punto passato in input e avendo fissato il volume di fluido percolante (acqua, fango, magma) totale disponibile.
@@ -70,22 +86,6 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVIC
 }}}
 
 [[Image(flood.jpg)]]
-
-== !CalcOutletBasin ==
-
-Calcolo del bacino di drenaggio.
-
-La funzione prende in input  due punti che definiscono un segmento che rappresenta la sezione di chiusura (ossia l' outlet) del bacino.
-E' possibile specificare la risoluzione di calcolo tramite il parametro di input ''resolution''.
-La funzione !CalcOutletBasin  effettuera' il calcolo in una zona di interesse tramite un raggio di input; se non espresso il raggio la funzione itera il calcolo ingrandendo l'area di interesse finche' il bacino calcolato non' e strettamente contenuto nell'area di calcolo purche' contenuto nel bounding box del raster DEM.
-
-!CalcOutletBasin restituisce in ouput il poligono del bacino di drenaggio.
-Un possibile impiego e' il seguente: dall'area di tale poligono, conoscendo la distribuzione dell'intensita' delle precipitazioni e' possibile ricavare il flusso in mq/sec attraverso lasezione di chiusura.
-
-[[Image(outlet.jpg)]]
- 
-
-=== Parametri ===
 
 
 == !CalcFlowLine ==
