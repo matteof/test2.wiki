@@ -5,18 +5,23 @@
 Questa sezione contiene i file che descrivono i bechmark sul prodotto.
 
 == Benchmark 1.0 ==
+Documenti:
  * [attachment:"ComputingServerBenchmark_10.10.14.docx"] Prima versione del documento (v.1.0)
  * [attachment:"logs_10.10.14.txt.txt"] Log relativi al benchmark v1.0
  
-* [source:"branches/ComputingServer_18.06.12/benchmark/ComputingServer_JMeter/CatF_functional.jmx@2629" Categoria F - Functional tests]
+Configurazioni JMeter:
+ * [source:"branches/ComputingServer_18.06.12/benchmark/ComputingServer_JMeter/CatF_functional.jmx@2629" Categoria F - Functional tests]
  * [source:"branches/ComputingServer_18.06.12/benchmark/ComputingServer_JMeter/CatF_Stress.jmx@2642" Categoria F - Stress tests]
  * [source:"branches/ComputingServer_18.06.12/benchmark/ComputingServer_JMeter/CatS_Stress.jmx@2642" Categoria S - Stress tests]
-[[BR]]
+
+
+
+== ==
+-----
 
 = Specifiche Generali 3D Raster Server =
 
 Questa pagina contiene documenti iniziali orientativi e specifiche generali. 
-
 [[BR]]
 
 == Requisiti di prodotto ==
@@ -25,7 +30,6 @@ Questa pagina contiene documenti iniziali orientativi e specifiche generali.
 === Indicazioni informali ===
  * [attachment:"3D server Requisiti new.docx"] 
  * [attachment:"Modello dati 3D Server.docx"]
-
 [[BR]]
 
 
