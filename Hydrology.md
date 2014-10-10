@@ -8,6 +8,9 @@ Calcolo l'area di esondazione su una DEM a partire dal punto passato in input e 
 La funzione ritorna la geometria dei vari poligoni formanti il bacino complesso in formato wkt della area di coinvolta dalla percolazione.
 
 [[Image(calcflowfill.jpg)]]
+
+Aree coinvolte dallo sversamento di 1 milione di metri cubi acqua a partire dal punto evidenziato dal cursore rosso.
+
 === Parametri ===
 
 * source: identificativo della DEM su cui effettuare il calcolo;
