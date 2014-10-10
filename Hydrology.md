@@ -22,6 +22,7 @@ E' possibile specificare la risoluzione di calcolo tramite il parametro di input
 Lavorare a livelli di dettaglio meno risolti oltre che diminuire i tempi di calcolo consente di flitrare il rumore locale della dem che puo' fungenre da disturbo per il calcolo del bacino.
 
 [[Image(outlet.jpg)]]
+
 Bacino di drenaggio effettuato su DEM di Bolzano a 2.5 m/px contenuto in un rettangolo di 90km x 64 km.
 
 === Parametri ===
