@@ -42,7 +42,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Hydrology#CalcOutletBasin " > Calcolo del bacino di drenaggio. "] ''new! ''
 
-[wiki:CalcViewShedMap " > Calcolo della mappa di visibilita'. "] ''new! ''
+[wiki:DemAnalysis#CalcViewShedMap " > Calcolo della mappa di visibilita'. "] ''new! ''
 
 [wiki:Hydrology#CalcFlowFill " > Calcolo dei bacini generati da uno sversamento a volume fissato. "] ''new! ''
 
