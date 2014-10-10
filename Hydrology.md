@@ -30,7 +30,7 @@ Lavorare a livelli di dettaglio meno risolti oltre che diminuire i tempi di calc
 * y(opzionale): ordinata dell' outlet puntiforme;
 * points (opzionale) : sequenza di due punti che definiscono la sezione di chiusura; 
 * maxRange (opzionale): distanza massima entro la quale si vuole effettuare il calcolo; se non specificato; la funzione itera finche' non trova un bacino strettamente incluso nell 'area di calcolo che viene via via incrementata ad ogni iterazione, altrimenti effettua subito il calcolo sull' area definita da maxrange;
-* resolution (opzionale): risoluzione a cuui effettuare il calcolo;
+* resolution (opzionale): risoluzione a cui effettuare il calcolo; la DEM viene ricampionata atale risoluzione in un raster temporaneo su cui viene effettuato il calcolo;
 * format (opzionale): in cui si desidera la risposta (raw-text o json);
 * enableMultipleOutlet (opzionale): abilita la ricerca del bacino maggiore generato dai minimi giacenti sulla sezione di chiusura. Altrimenti effettua il calcolo su un punto solo, quello definito dalla coppia x,y oppure da un unico minimo sulla sezione di chiusura, pertanto in tal caso, se presenti molteplici minimi, verra' tornato errore.
 
