@@ -82,7 +82,7 @@ La funzione !CalcOutletBasin  effettuera' il calcolo in una zona di interesse tr
 !CalcOutletBasin restituisce in ouput il poligono del bacino di drenaggio.
 Un possibile impiego e' il seguente: dall'area di tale poligono, conoscendo la distribuzione dell'intensita' delle precipitazioni e' possibile ricavare il flusso in mq/sec attraverso lasezione di chiusura.
 
-[[Image(calcflowfill.jpg)]]
+[[Image(outlet.jpg)]]
  
 
 === Parametri ===
