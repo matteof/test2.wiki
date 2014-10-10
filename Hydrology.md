@@ -6,25 +6,41 @@
 
 Calcolo del bacino di drenaggio.
 
-La funzione prende in input  due punti che definiscono un segmento che rappresenta la sezione di chiusura (ossia l' outlet) del bacino.
-E' possibile specificare la risoluzione di calcolo tramite il parametro di input ''resolution''.
-La funzione !CalcOutletBasin  effettuera' il calcolo in una zona di interesse tramite un raggio di input; se non espresso il raggio la funzione itera il calcolo ingrandendo l'area di interesse finche' il bacino calcolato non' e strettamente contenuto nell'area di calcolo purche' contenuto nel bounding box del raster DEM.
-Il calcolo puo' essere effettuato nei seguenti modi:
-* outlet puntiforme : viene calcolato il bacino delle acque che defluiscono nel punto definito;
-* sezione di chiusura: viene calcolato il bacino delle acque che defluiscono nel punto interno al segmento dove si ha la minima altezza; opzionalemnte e' possibile calcolare i bacini afferenti ai vari minimi per trovare il bacino di area maggiore. In tal modo si ha la possibilita' di individuare il bacino piu' siginificativo delle acque che afferiscono ad una sezione di chiusura individuata in maniera approssimativamente.
-
 !CalcOutletBasin restituisce in ouput il poligono del bacino di drenaggio.
 Un possibile impiego e' il seguente: dall'area di tale poligono, conoscendo la distribuzione dell'intensita' delle precipitazioni e' possibile ricavare il flusso in mq/sec attraverso la sezione di chiusura.
+
+La funzione accetta in input alternativamente :
+* un punto, ossia l' outlet puntiforme;
+* oppure i due punti che definiscono un segmento che rappresenta la sezione di chiusura  del bacino.
+
+La funzione !CalcOutletBasin  effettuera' il calcolo in una zona di interesse tramite un raggio di input; se non espresso il raggio la funzione itera il calcolo ingrandendo l'area di interesse finche' il bacino calcolato non' e strettamente contenuto nell'area di calcolo purche' contenuto nel bounding box del raster DEM.
+Il calcolo puo' essere effettuato nei seguenti modi:
+* outlet puntiforme : viene calcolato il bacino delle acque che defluiscono nel punto definito; chiaramente il risultato sara' fortemente condizionato dalla variabilita' locale della dem;
+* sezione di chiusura: viene calcolato il bacino delle acque che defluiscono nel punto interno al segmento dove si ha la minima altezza; opzionalemnte e' possibile calcolare i bacini afferenti ai vari minimi per trovare il bacino di area maggiore. In tal modo si ha la possibilita' di individuare il bacino piu' siginificativo delle acque che afferiscono ad una sezione di chiusura individuata in maniera approssimativa.
+
+E' possibile specificare la risoluzione di calcolo tramite il parametro di input ''resolution''. 
+Lavorare a livelli di dettaglio meno risolti oltre che diminuire i tempi di calcolo consente di flitrare il rumore locale della dem che puo' fungenre da disturbo per il calcolo del bacino.
 
 [[Image(outlet.jpg)]]
  
 
 === Parametri ===
+* source: identificativo della DEM su cui effettuare il calcolo;
+* x (opzionale): ascissa dell' outlet puntiforme;
+* y(opzionale): ordinata dell' outlet puntiforme;
+* points (opzionale) : sequenza di due punti che definiscono la sezione di chiusura; 
+* maxRange (opzionale): distanza massima entro la quale si vuole effettuare il calcolo;
+* resolution (opzionale): risoluzione a cuui effettuare il calcolo;
+* format (opzionale): in cui si desidera la risposta (raw-text o json);
+* enableMultipleOutlet (opzionale): abilita la ricerca del bacino maggiore generato dai minimi giacenti sulla sezione di chiusura. Altrimenti effettua il calcolo su un punto solo, quello definito dalla coppia x,y oppure da un unico minimo sulla sezione di chiusura, pertanto in tal caso, se presenti molteplici minimi, verra' tornato errore.
+
+La coppia x,y  e il parametro points sono opzionali, ma o points o x e y devono essere presenti per poter definire un outlet.
+
 == !CalcFlowFill ==
 
 Calcolo l'area di esondazione su una DEM a partire dal punto passato in input e avendo fissato il volume di fluido percolante (acqua, fango, magma) totale disponibile.
 
-La funzione ritorna la geometria dei vari poligoni formanti il bacino complesso in formato wkt della area di coinvolta dalla percolazione.
+La funzione ritorna la geometria in formato wkt dei vari poligoni che formano il bacino complesso della area di coinvolta dalla percolazione.
 
 [[Image(calcflowfill.jpg)]]
 
@@ -39,7 +55,7 @@ Aree coinvolte dallo sversamento di 1 milione di metri cubi acqua a partire dal 
 * volume : volume di fluido disponibile immesso;
 * tolerance (opzionale) : specica la tolleranza da impiegare nel processo di vettorializzazione della area di percolazione;
 * format (opzionale): in cui si desidera la risposta (raw-text o json);
-* wantHoles (opzionale): se = 1 il poligono di output non conterra' buchi;
+* resolution (opzionale): risoluzione a cuui effettuare il calcolo;
 
 === Esempi ===
 
