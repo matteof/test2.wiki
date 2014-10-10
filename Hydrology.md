@@ -22,7 +22,7 @@ E' possibile specificare la risoluzione di calcolo tramite il parametro di input
 Lavorare a livelli di dettaglio meno risolti oltre che diminuire i tempi di calcolo consente di flitrare il rumore locale della dem che puo' fungenre da disturbo per il calcolo del bacino.
 
 [[Image(outlet.jpg)]]
- 
+Bacino di drenaggio effettuato su DEM di Bolzano a 2.5 m/px contenuto in un rettangolo di 90km x 64 km.
 
 === Parametri ===
 * source: identificativo della DEM su cui effettuare il calcolo;
@@ -37,6 +37,8 @@ Lavorare a livelli di dettaglio meno risolti oltre che diminuire i tempi di calc
 La coppia x,y  e il parametro points sono opzionali, ma o points o x e y devono essere presenti per poter definire un outlet.
 
 [[Image(outlet2.jpg)]]
+
+Dettaglio del bacino di drenaggio sopravisto. E' evidenziata la sezione di chiusura (trattino rosso).
 
 == !CalcFlowFill ==
 
