@@ -36,6 +36,8 @@ Lavorare a livelli di dettaglio meno risolti oltre che diminuire i tempi di calc
 
 La coppia x,y  e il parametro points sono opzionali, ma o points o x e y devono essere presenti per poter definire un outlet.
 
+[[Image(outlet2.jpg)]]
+
 == !CalcFlowFill ==
 
 Calcolo l'area di esondazione su una DEM a partire dal punto passato in input e avendo fissato il volume di fluido percolante (acqua, fango, magma) totale disponibile.
