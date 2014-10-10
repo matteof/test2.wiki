@@ -7,6 +7,7 @@ La dimensione massima della bitmap da produrre è 8192 pixel di lato.
 
 L’algoritmo e’ eseguito in un processo separato.
 
+[[Image(viewshed1.png)]]
 == Parametri ==
 
 * source: identificativo della DEM su cui effettuare il calcolo;
@@ -16,10 +17,11 @@ L’algoritmo e’ eseguito in un processo separato.
 * maxRange (opzionale): distanza massima entro la quale si vuole effettuare il calcolo; se non specificato; la funzione itera finche' non trova un bacino strettamente incluso nell 'area di calcolo che viene via via incrementata ad ogni iterazione, altrimenti effettua subito il calcolo sull' area definita da maxrange;
 * format: in cui si desidera la risposta: png, tiff (georiferita);
 
-La risoluzione e' fissata da
+La risoluzione dell'immagine restituita e' implicitamente fissata da
 
 {{{
 resolution = maxRange*2 / w;
 }}} 
 
+Nel caso tiff sono presenti georeferenze e proiezione.
 == Esempi ==
