@@ -55,7 +55,7 @@ Aree coinvolte dallo sversamento di 1 milione di metri cubi acqua a partire dal 
 * volume : volume di fluido disponibile immesso;
 * tolerance (opzionale) : specica la tolleranza da impiegare nel processo di vettorializzazione della area di percolazione;
 * format (opzionale): in cui si desidera la risposta (raw-text o json);
-* resolution (opzionale): risoluzione a cuui effettuare il calcolo;
+* resolution (opzionale): risoluzione a cui effettuare il calcolo; se presente la dem sorgente verra ricampioanata in una dem temporanea che verra' usata per il calcolo.
 
 === Esempi ===
 
