@@ -11,10 +11,10 @@ E' possibile specificare la risoluzione di calcolo tramite il parametro di input
 La funzione !CalcOutletBasin  effettuera' il calcolo in una zona di interesse tramite un raggio di input; se non espresso il raggio la funzione itera il calcolo ingrandendo l'area di interesse finche' il bacino calcolato non' e strettamente contenuto nell'area di calcolo purche' contenuto nel bounding box del raster DEM.
 Il calcolo puo' essere effettuato nei seguenti modi:
 * outlet puntiforme : viene calcolato il bacino delle acque che defluiscono nel punto definito;
-* sezione di chiusura: viene calcolato il bacino delle acque che defluiscono nel punto interno al segmento dove si ha la minima altezza; opzionalemnte e' possibile calcolare i bacini afferenti ai vari minimi per trovare il bacino di area maggiore. In tal modo si ha la possibilita' di individuare il bacino piu' siginificativo delle acque che afferiscono ad una sezione di chiusura di grandi dimensioni.
+* sezione di chiusura: viene calcolato il bacino delle acque che defluiscono nel punto interno al segmento dove si ha la minima altezza; opzionalemnte e' possibile calcolare i bacini afferenti ai vari minimi per trovare il bacino di area maggiore. In tal modo si ha la possibilita' di individuare il bacino piu' siginificativo delle acque che afferiscono ad una sezione di chiusura individuata in maniera approssimativamente.
 
 !CalcOutletBasin restituisce in ouput il poligono del bacino di drenaggio.
-Un possibile impiego e' il seguente: dall'area di tale poligono, conoscendo la distribuzione dell'intensita' delle precipitazioni e' possibile ricavare il flusso in mq/sec attraverso lasezione di chiusura.
+Un possibile impiego e' il seguente: dall'area di tale poligono, conoscendo la distribuzione dell'intensita' delle precipitazioni e' possibile ricavare il flusso in mq/sec attraverso la sezione di chiusura.
 
 [[Image(outlet.jpg)]]
  
