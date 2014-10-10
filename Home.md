@@ -32,14 +32,23 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:GcpCopyMap2 "> API WEB/WPS per la copia su DEM con e senza Ground Control Point ."]
 
-[wiki:RasterizeMesh "> API WEB/WPS per la copia su DEM di porzioni di mesh."] ''new! ''
+[wiki:RasterizeMesh "> API WEB/WPS per la copia su DEM di porzioni di mesh."] 
 
-[wiki:VolumeDifference " > Differenza di volume su DEM tra istanti diversi."] ''new! ''
+[wiki:VolumeDifference " > Differenza di volume su DEM tra istanti diversi."] 
 
-[wiki:DemMerge "> Merging tra DEM con smoothing sui bordi."] ''new! ''
+[wiki:DemMerge "> Merging tra DEM con smoothing sui bordi."]
 
-[wiki:AsynchronousAndProgress " > Progress feedback, cancellazione, richieste asincrone. "] ''new! ''
+[wiki:AsynchronousAndProgress " > Progress feedback, cancellazione, richieste asincrone. "]
 
+[wiki:CalcOutletBasin " > Calcolo del bacino di drenaggio. "] ''new! ''
+
+[wiki:CalcViewShedMap " > Calcolo della mappa di visibilita'. "] ''new! ''
+
+[wiki:CalFlowFill " > Calcolo dei bacini generati da uno sversamento a volume fissato. "] ''new!''
+
+[wiki:Benchmark " > Documento di Benchmark. "] ''new !"
+
+[wiki:RequestManager "> Gestione carico richieste. "] ''new!''
 
 [[BR]]
 [[BR]]
