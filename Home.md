@@ -44,11 +44,11 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:CalcViewShedMap " > Calcolo della mappa di visibilita'. "] ''new! ''
 
-[wiki:CalFlowFill " > Calcolo dei bacini generati da uno sversamento a volume fissato. "] ''new!''
+[wiki:CalFlowFill " > Calcolo dei bacini generati da uno sversamento a volume fissato. "] ''new! ''
 
-[wiki:Benchmark " > Documento di Benchmark. "] ''new !"
+[wiki:Benchmark " > Documento di Benchmark. "] ''new! ''
 
-[wiki:RequestManager "> Gestione carico richieste. "] ''new!''
+[wiki:RequestManager "> Gestione carico richieste. "] ''new! ''
 
 [[BR]]
 [[BR]]
