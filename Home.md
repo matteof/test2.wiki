@@ -46,8 +46,6 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Hydrology#CalcFlowFill " > Calcolo dei bacini generati da uno sversamento a volume fissato. "] ''new! ''
 
-[wiki:Benchmark " > Documento di Benchmark. "] ''new! ''
-
 [wiki:RequestManager "> Gestione carico richieste. "] ''new! ''
 
 [[BR]]
