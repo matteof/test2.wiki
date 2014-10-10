@@ -7,7 +7,7 @@ La dimensione massima della bitmap da produrre è 8192 pixel di lato.
 
 L’algoritmo e’ eseguito in un processo separato.
 
-[[Image(viewshed1.png)]]
+[[Image(viewshed1.jpg)]]
 == Parametri ==
 
 * source: identificativo della DEM su cui effettuare il calcolo;
