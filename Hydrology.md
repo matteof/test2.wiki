@@ -41,6 +41,22 @@ La coppia x,y  e il parametro points sono opzionali, ma o points o x e y devono 
 
 Dettaglio del bacino di drenaggio sopravisto. E' evidenziata la sezione di chiusura (trattino rosso).
 
+=== Esempi ===
+
+Calcolo area di bacino di drenaggio in formato raw text; la sezione di chiusura e' definita da un segmento:
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeOutletBasin&DataInputs=x=1625936.5;y=4831261.30078125;h=1;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
+
+{{{
+{"geom": "MULTIPOLYGON (((1572432.5 4887472.5 0,1572624.5 4887440.5 0,1572720.5 4887312.5 0,1572880.5 4887376.5 0,1573040.5 4887024.5 0,1573200.5 4887184.5 0,
+...
+...
+...
+1721360.5 4680240.5 0)))"}
+}}}
+
+
+
 == !CalcFlowFill ==
 
 Calcolo l'area di esondazione su una DEM a partire dal punto passato in input e avendo fissato il volume di fluido percolante (acqua, fango, magma) totale disponibile.
@@ -66,7 +82,7 @@ Aree coinvolte dallo sversamento di 1 milione di metri cubi acqua a partire dal 
 
 Calcolo area di esondazione in formato raw text;
 
-http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&srid=EPSG:3003&DataInputs=x=1625936.5;y=4831261.30078125;h=1;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&DataInputs=x=1625936.5;y=4831261.30078125;h=1;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
 
 {{{
 {"geom": "MULTIPOLYGON (((1572432.5 4887472.5 0,1572624.5 4887440.5 0,1572720.5 4887312.5 0,1572880.5 4887376.5 0,1573040.5 4887024.5 0,1573200.5 4887184.5 0,
@@ -99,7 +115,7 @@ La funzione ritorna la geometria poligonale in formato wkt della area di esondaz
 
 Calcolo area di esondazione in formato raw text;
 
-http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&srid=EPSG:3003&DataInputs=x=1625936.5;y=4831261.30078125;h=1;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ComputeFloodPolygon&&DataInputs=x=1625936.5;y=4831261.30078125;h=1;source=workspace:toscana3drf_32m;dateTime=2012,9,20,0,0,0;format=json&RawDataOutput=wktgeometry
 
 {{{
 {"geom": "MULTIPOLYGON (((1572432.5 4887472.5 0,1572624.5 4887440.5 0,1572720.5 4887312.5 0,1572880.5 4887376.5 0,1573040.5 4887024.5 0,1573200.5 4887184.5 0,
