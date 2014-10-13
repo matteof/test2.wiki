@@ -7,18 +7,24 @@
  I pacchetti non sono ancora nel nostro sistema di rilasci con versionamento (apprelease), perché la versione è preliminare. In futuro saranno spostati.
 
 === Librerie ===
- * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.0.rar DLL 3D Raster Server (0.9.0)]
- * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.5.rar DLL 3D Raster Server (0.9.5)] Nuova feature: integrazione 3dtk/builder3d (generazione di mesh dal raster degli errori precalcolati dalla DEM)
- * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.0.0.rar DLL 3D Raster Server (1.0.0)] Nuovi processi WPS per: [wiki:ProcTxt generazione procedurale delle textures]; generazione di mesh dal raster degli errori precalcolati dalla DEM; calcolo area di esondazione su DEM.
+
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.2.0.rar DLL 3D Raster Server (1.2.0)] Funzione per il calcolo del bacino di drenaggio; Funzione per il calcolo della mappa di visibilita'; Funzione per il calcolo del processo di versamento a volume definito e nuova implementazione del calcolo della linea di flusso; Possibilita' di avere processi asincroni : Interrompibilita' di processi lunghi, feedback di processo ; gestione migliorata del carico di richieste.
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.6.rar DLL 3D Raster Server (1.1.6)] upload/rasterizzazione di una mesh (.shp, .gml, ...) su DEM con e senza punti di controllo, funzione di differenze di volume su DEM tra istanti diversi, funzione di merging tra DEM con smoothing sui bordi; supporto per le strade nella generazione procedurale delle texture; 
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.3.rar DLL 3D Raster Server (1.1.3)] Fixes.
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.2.rar DLL 3D Raster Server (1.1.2)] Nuovi processi WPS per: misurazione mediata su poligono di altezza, pendenza, esposizione; calcolo linea di deflusso, e bacino della diga; Copia con upload su dem con e senza GCP.
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.1.rar DLL 3D Raster Server (1.1.1)] Migliorata importazione e gestione raster RVR Oracle. Fixes.
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.0.rar DLL 3D Raster Server (1.1.0)] Supporto Raster a Risoluzione Variabile; Nuovi processi WPS per: generazione di mesh dalla DEM senza semplificazione; Estesa Visualizzazione procedurale [wiki:ProcTxt generazione procedurale delle textures].
-* [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.1.rar DLL 3D Raster Server (1.1.1)] Migliorata importazione e gestione raster RVR Oracle. Fixes.
-* [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.2.rar DLL 3D Raster Server (1.1.2)] Nuovi processi WPS per: misurazione mediata su poligono di altezza, pendenza, esposizione; calcolo linea di deflusso, e bacino della diga; Copia con upload su dem con e senza GCP.
-* [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.3.rar DLL 3D Raster Server (1.1.3)] Fixes.
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.0.0.rar DLL 3D Raster Server (1.0.0)] Nuovi processi WPS per: [wiki:ProcTxt generazione procedurale delle textures]; generazione di mesh dal raster degli errori precalcolati dalla DEM; calcolo area di esondazione su DEM.
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.5.rar DLL 3D Raster Server (0.9.5)] Nuova feature: integrazione 3dtk/builder3d (generazione di mesh dal raster degli errori precalcolati dalla DEM)
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.0.rar DLL 3D Raster Server (0.9.0)]
+
 
 === Servlet ===
+versione 1.2.0
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.2.0.rar 3D Raster Servlet ] : errori WPS sono tornati come errori http 400
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.2.0.rar Applicativo client web 1.2.0] : Bacino di drenaggio, mappa di visibilita', sversamento a volume limitato, richieste asincrone.
 
 versione 1.1.3
-
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.3.rar 3D Raster Servlet ] : nuove API upload in 3d RasterServer, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2 vedi qui]
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.3.rar Applicativo client web 1.1.3]
 
