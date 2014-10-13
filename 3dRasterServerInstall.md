@@ -9,7 +9,11 @@
 === Librerie ===
 
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.2.0.rar DLL 3D Raster Server (1.2.0)] Funzione per il calcolo del bacino di drenaggio; Funzione per il calcolo della mappa di visibilita'; Funzione per il calcolo del processo di versamento a volume definito e nuova implementazione del calcolo della linea di flusso; Possibilita' di avere processi asincroni : Interrompibilita' di processi lunghi, feedback di processo ; gestione migliorata del carico di richieste.
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.8.rar DLL 3D Raster Server (1.1.8)] Fixes fixes concernenti la funzione MergeDem per Raster a Risoluzione Varibile, la funzione calcflowline e la gestione di alcuni sistemi di coordinate;
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.7.rar DLL 3D Raster Server (1.1.7)] Fixes nella dll RasterEdit del 3dRasterServer (funzioni coinvolte: mergedem e calcolo bacino diga);
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.6.rar DLL 3D Raster Server (1.1.6)] upload/rasterizzazione di una mesh (.shp, .gml, ...) su DEM con e senza punti di controllo, funzione di differenze di volume su DEM tra istanti diversi, funzione di merging tra DEM con smoothing sui bordi; supporto per le strade nella generazione procedurale delle texture; 
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.6.rar DLL 3D Raster Server (1.1.5)] Fixes MeshAlgos.dll (connessioni perse in GetFullMeshAlgo) e RasterEdit.dll (anomalie in CalcFlowLine ) 
+ * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.6.rar DLL 3D Raster Server (1.1.4)] Supporto a db Oracle;
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.3.rar DLL 3D Raster Server (1.1.3)] Fixes.
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.2.rar DLL 3D Raster Server (1.1.2)] Nuovi processi WPS per: misurazione mediata su poligono di altezza, pendenza, esposizione; calcolo linea di deflusso, e bacino della diga; Copia con upload su dem con e senza GCP.
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.1.rar DLL 3D Raster Server (1.1.1)] Migliorata importazione e gestione raster RVR Oracle. Fixes.
