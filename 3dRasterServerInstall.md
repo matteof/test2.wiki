@@ -28,6 +28,17 @@ versione 1.2.0
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.2.0.rar 3D Raster Servlet ] : errori WPS sono tornati come errori http 400
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.2.0.rar Applicativo client web 1.2.0] : Bacino di drenaggio, mappa di visibilita', sversamento a volume limitato, richieste asincrone.
 
+versione 1.1.8
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.8.rar Applicativo client web di test 1.1.8]
+
+versione 1.1.6
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.6.rar 3D Raster Servlet ] 
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.6.rar Applicativo client web di test 1.1.6]
+
+versione 1.1.4
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.4.rar 3D Raster Servlet ] 
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.6.rar Applicativo client web di test 1.1.4]
+
 versione 1.1.3
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.1.3.rar 3D Raster Servlet ] : nuove API upload in 3d RasterServer, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GcpCopyMap2 vedi qui]
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.1.3.rar Applicativo client web 1.1.3]
