@@ -38,7 +38,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:DemMerge "> Merging tra DEM con smoothing sui bordi."]
 
-[wiki:AsynchronousAndProgress " > Progress feedback, cancellazione, richieste asincrone. "]
+[wiki:AsynchronousAndProgress " > Progress feedback, cancellazione, richieste asincrone. "] ''new! ''
 
 [wiki:Hydrology#CalcOutletBasin " > Calcolo del bacino di drenaggio. "] ''new! ''
 
