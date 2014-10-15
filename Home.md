@@ -16,6 +16,8 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:CsProcessletIntoDegreeTre "> Ambiente per debug del codice"]
 
+[wiki:Config"> Parametri generali di configurazione ."]
+
 [wiki:Workspace "> Configurazione dello workspace."]
 
 [wiki:ProcTxt "> Generazione procedurale di Coverage Textures."]
