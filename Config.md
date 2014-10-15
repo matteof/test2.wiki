@@ -9,11 +9,11 @@ Se non settata, in fase di caricamento Processor(_dbg).dll provvede a settarla f
 
 Nel file config.xml sono presenti i parametri di configurazione :
 
- * RequestMgrConcurrency :determina il grado di parallelismo del computing server;
- * RequestMgrQueueDepth : determina la lunghezza della coda delle richieste del computing server;
- * RasterLibMemCacheMB : imposta il limite della tile cache in memoria della RasterLib;
- * RasterLibDiskCacheMB : imposta il limite della tile cache su disco della RasterLib;
- * RasterLibTempDir : consente di ridefinire la directory dei file temporanei del cmputing server;
+ * CS_RequestMgrConcurrency :determina il grado di parallelismo del computing server;
+ * CS_RequestMgrQueueDepth : determina la lunghezza della coda delle richieste del computing server;
+ * CS_RasterLibMemCacheMB : imposta il limite della tile cache in memoria della RasterLib;
+ * CS_RasterLibDiskCacheMB : imposta il limite della tile cache su disco della RasterLib;
+ * CS_RasterLibTempDir : consente di ridefinire la directory dei file temporanei del cmputing server;
  * CS_REQUEST_LOG_FILE : abilita il logging delle richieste, e' il path del file di log;
 
 == Parametri specifici della visualizzazion procedurale ==
