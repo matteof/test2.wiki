@@ -4,23 +4,23 @@
 
 Nel file config.xml sono presenti i parametri di configurazione :
 
- * RequestMgrConcurrency
- * RequestMgrQueueDepth
- * RasterLibMemCacheMB
- * RasterLibDiskCacheMB
- * RasterLibCacheDir
- * CS_REQUEST_LOG_FILE
+ * RequestMgrConcurrency :determina il grado di parallelismo del computing server;
+ * RequestMgrQueueDepth : determina la lunghezza della coda delle richieste del computing server;
+ * RasterLibMemCacheMB : imposta il limite della tile cache in memoria della RasterLib;
+ * RasterLibDiskCacheMB : imposta il limite della tile cache su disco della RasterLib;
+ * RasterLibCacheDir : consente di ridefinire la directory dei file temporanei del cmputing server;
+ * CS_REQUEST_LOG_FILE : abilita il logging delle richieste, e' il path del file di log;
 
 == Parametri specifici della visualizzazion procedurale ==
 
 Nel file config.xml possono essere impostati i parametri pertinenti a ProcViewAlgos:
 
- * PROCEDURAL_POOL_LIMIT
- * PROCEDURAL_NUM_THREAD
+ * PROCEDURAL_POOL_LIMIT : e' il numero di disegnatori procedurali disponibili;
+ * PROCEDURAL_NUM_THREAD : e' il numero di thread di ciascun disegnatore procedurale;
 
 == Parametri specifici di Grass ==
 
-Nel file grasscalculations_config.xml contenuta in algos sono impostabili.
+Nel file grasscalculations_config.xml contenuta in algos sono impostabili:
 
  * ConcurrentTasks
  * BaseOutputDir
