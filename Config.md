@@ -45,3 +45,4 @@ Altri parametri impostati in grasscalculations_config (si SCONSIGLIA di modifica
  * GRASS_PAGER
  * PATH
 
+Essi tipicamente sono adattati alla piattaforma in uso.
