@@ -1,5 +1,10 @@
 [[TOC]]
 
+== Nota circa CS_DLL_DIR ==
+
+La variabile di ambiente CS_DLL_DIR punta alla directory che contiene Processor(_dbg).dll.
+Se non settata, in fase di caricamento Processor(_dbg).dll provvede a settarla facendola puntare alla directory che lo contiene.
+
 == Parametri Generali di configurazione ==
 
 Nel file config.xml sono presenti i parametri di configurazione :
