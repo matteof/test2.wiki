@@ -48,9 +48,9 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Hydrology#CalcFlowFill " > Calcolo dei bacini generati da uno sversamento a volume fissato. "] 
 
-[wiki:DemAnalysis#LineOfSightTest" > Visibilita' tra due posizioni. "] ''new! ''
+[wiki:DemAnalysis#LineOfSightTest " > Visibilita' tra due posizioni. "] ''new! ''
 
-[wiki:DemAnalysis#CalcStats" > Calcolo id statistiche sulla DEM. "] ''new! ''
+[wiki:DemAnalysis#CalcStats " > Calcolo id statistiche sulla DEM. "] ''new! ''
 [[BR]]
 [[BR]]
 
