@@ -40,13 +40,13 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:DemMerge "> Merging tra DEM con smoothing sui bordi."]
 
-[wiki:AsynchronousAndProgress " > Progress feedback, cancellazione, richieste asincrone. "] ''new! ''
+[wiki:AsynchronousAndProgress " > Progress feedback, cancellazione, richieste asincrone. "]
 
-[wiki:Hydrology#CalcOutletBasin " > Calcolo del bacino di drenaggio. "] ''new! ''
+[wiki:Hydrology#CalcOutletBasin " > Calcolo del bacino di drenaggio. "] 
 
-[wiki:DemAnalysis#CalcViewShedMap " > Calcolo della mappa di visibilita'. "] ''new! ''
+[wiki:DemAnalysis#CalcViewShedMap " > Calcolo della mappa di visibilita'. "]
 
-[wiki:Hydrology#CalcFlowFill " > Calcolo dei bacini generati da uno sversamento a volume fissato. "] ''new! ''
+[wiki:Hydrology#CalcFlowFill " > Calcolo dei bacini generati da uno sversamento a volume fissato. "] 
 
 [wiki:DemAnalysis#LineOfSightTest" > Visibilita' tra due posizioni. "] ''new! ''
 
