@@ -190,3 +190,15 @@ Questa funzione calcola su un poligono le seguenti statistiche da una DEM:
 
 e' reso disponibile un parametro opzionale indicante la risoluzione a cui effettuare la misura.
 === Esempi ===
+
+* calcolo dellee statistiche di una porzione di dem ( poligono che circonda l'isola d'Elba )
+
+{{{
+http://192.168.211.161:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcStats&RawDataOutput=rawvalue&DataInputs=polygon=POLYGON%28%281588768.5%204747552.5,%201619872.5%204749344.5,%201619040.5%204726688.5,%201589024.5%204728928.5,%201588768.5%204747552.5%29%29;source=toscana_32m;format=json
+}}}
+
+ritorna il seguente documento json:
+
+{{{
+{ "max": "979.18" , "min": "-2.72" , "average": "64.49" , "pointAtMax": "POINT(1595536.50 4736048.50)" , "pointAtMin": "POINT(1617456.50 4739696.50)" , "area": "630822912.00" , "coveredAreaPercentage": "100" }
+}}}
