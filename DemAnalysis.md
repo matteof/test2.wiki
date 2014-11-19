@@ -144,19 +144,39 @@ Date due posizioni interne ad una DEM, la funzione WPS LineOfSightTest calcola s
 
 Poiche' i calcoli su una DEM a risoluzione variabile (RVR) possono risultare onerosi in termini di tempo  causa della dimensione dei dati coinvolti, e' reso disponibile un parametro opzionale indicante la risoluzione a cui effettuare la misura.
 
+
+La funzione ritorna un booleano "visible" per indicare se i due punti sono mutuamente visbili.
+Se non lo sono, e' ritornato anche il punto piu' vicino di ostruzione incontrato a partire dal punto di vista.
+
 === Parametri ===
 
 * source: identificativo della DEM su cui effettuare il calcolo;
 * x: ascissa del punto di vista;
 * y: ordinata del punto di vista;
 * z: (opzionale) offset verticale del punto di vista;
-* xdst: ascissa del punto osservato;
-* ydst: ordinata del punto osservato;
-* zdst: (opzionale) offset verticale del punto osservato;
+* endx: ascissa del punto osservato;
+* endy: ordinata del punto osservato;
+* endz: (opzionale) offset verticale del punto osservato;
 * resolution: (opzionale) risoluzione a cui si intende effettuare il calcolo.
 * format: in cui si desidera la risposta: json, default;
 
 === Esempi ===
+
+* test di visbilita' tra due punti separati da un'ostruzione:
+
+{{{
+http://192.168.211.161:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS
+&REQUEST=Execute
+&Identifier=LineOfSightTest
+&RawDataOutput=rawvalue&DataInputs=format=json;source=toscana_32m;x=1600578.5;y=4808508.5;endx=1630598.5;endy=4820098.5;z=0;endz=0;resolution=1024
+}}}
+
+ritorna :
+
+{{{
+{"visible": "0", "obstruction": "POINT Z(1612586.500000 4813144.500000 106.654060)"}
+}}}
+
 
 == CalcStats ==
 
