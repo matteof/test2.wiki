@@ -8,7 +8,7 @@ La dimensione massima della bitmap da produrre è 8192 pixel di lato.
 L’algoritmo e’ eseguito in un processo separato.
 
 [[Image(viewshed1.jpg)]]
-== Parametri ==
+=== Parametri ===
 
 * source: identificativo della DEM su cui effettuare il calcolo;
 * x: ascissa del punto di vista;
@@ -25,4 +25,10 @@ resolution = maxRange*2 / w;
 
 Nel caso tiff essa sara' di tipo geotiff pertanto saranno presenti georeferenze e proiezione.
 
-== Esempi ==
+=== Esempi ===
+
+== LineofSightTest ==
+=== Esempi ===
+
+== CalcStats ==
+=== Esempi ===
