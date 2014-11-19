@@ -26,7 +26,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:GetFullMesh "> Generazione al volo di mesh da DEM senza semplificazione (GetFullMesh) ."] 
 
-[wiki:GetAverageHeightSlopeAzimuth "> Funzioni di misurazione della dem mediate su poligono (GetAverageHeight, GetAverageSlope, GetAverageAzimuth) ."] 
+[wiki:DemAnalysis "> Funzioni di misurazione della dem mediate su poligono (GetAverageHeight, GetAverageSlope, GetAverageAzimuth) ."] 
 
 [wiki:Hydrology "> Funzioni per l'idrografia esondazione, linea di deflusso, bacino della diga(ComputeFlood, CalcFlowLine, CalcDikeBasin) ."] 
 
