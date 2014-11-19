@@ -7,6 +7,15 @@
  I pacchetti non sono ancora nel nostro sistema di rilasci con versionamento (apprelease), perché la versione è preliminare. In futuro saranno spostati.
 
 === Librerie ===
+ * DLL 3D Raster Server (1.2.1) Versioni Linux 64, Win 64/32. Nuove funzioni: test di linea di vista e calcolo statistiche:
+
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_linux64_1.2.1.rar DLL 3D Raster Server Linux 64 bit] 
+
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_win64_1.2.1.rar DLL 3D Raster Server Windows 64 bit] 
+
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_win32_1.2.1.rar DLL 3D Raster Server Windows 32 bit].
+
+----
 
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.2.0.rar DLL 3D Raster Server (1.2.0)] Funzione per il calcolo del bacino di drenaggio; Funzione per il calcolo della mappa di visibilita'; Funzione per il calcolo del processo di versamento a volume definito e nuova implementazione del calcolo della linea di flusso; Possibilita' di avere processi asincroni : Interrompibilita' di processi lunghi, feedback di processo ; gestione migliorata del carico di richieste. Migliorato driver Oracle 3drf.
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.1.8.rar DLL 3D Raster Server (1.1.8)] Fixes fixes concernenti la funzione MergeDem per Raster a Risoluzione Varibile, la funzione calcflowline e la gestione di alcuni sistemi di coordinate;
