@@ -9,11 +9,11 @@
 === Librerie ===
  * DLL 3D Raster Server (1.2.1) Versioni Linux 64, Win 64/32. Nuove funzioni: test di linea di vista e calcolo statistiche:
 
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_linux64_1.2.1.rar DLL 3D Raster Server Linux 64 bit] 
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_linux64_1.2.1.rar DLL 3D Raster Server (1.2.1) Linux 64 bit] 
 
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_win64_1.2.1.rar DLL 3D Raster Server Windows 64 bit] 
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_win64_1.2.1.rar DLL 3D Raster Server (1.2.1) Windows 64 bit] 
 
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_win32_1.2.1.rar DLL 3D Raster Server Windows 32 bit].
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_win32_1.2.1.rar DLL 3D Raster Server (1.2.1) Windows 32 bit].
 
 ----
 
