@@ -33,6 +33,11 @@
 
 
 === Servlet ===
+
+versione 1.2.1
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.2.1.rar 3D Raster Servlet ] : aggiunto supporto piattaforma per linux.
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.2.1.rar Applicativo client web 1.2.1] : linea di vista, calcolo statistiche.
+
 versione 1.2.0
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.2.0.rar 3D Raster Servlet ] : errori WPS sono tornati come errori http 400
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.2.0.rar Applicativo client web 1.2.0] : Bacino di drenaggio, mappa di visibilita', sversamento a volume limitato, richieste asincrone.
