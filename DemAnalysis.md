@@ -165,10 +165,7 @@ Se non lo sono, e' ritornato anche il punto piu' vicino di ostruzione incontrato
 * test di visbilita' tra due punti separati da un'ostruzione:
 
 {{{
-http://192.168.211.161:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS
-&REQUEST=Execute
-&Identifier=LineOfSightTest
-&RawDataOutput=rawvalue&DataInputs=format=json;source=toscana_32m;x=1600578.5;y=4808508.5;endx=1630598.5;endy=4820098.5;z=0;endz=0;resolution=1024
+http://192.168.211.161:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=LineOfSightTest&RawDataOutput=rawvalue&DataInputs=format=json;source=toscana_32m;x=1600578.5;y=4808508.5;endx=1630598.5;endy=4820098.5;z=0;endz=0;resolution=16
 }}}
 
 ritorna :
