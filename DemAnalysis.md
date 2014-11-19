@@ -200,5 +200,11 @@ http://192.168.211.161:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE
 ritorna il seguente documento json:
 
 {{{
-{ "max": "979.18" , "min": "-2.72" , "average": "64.49" , "pointAtMax": "POINT(1595536.50 4736048.50)" , "pointAtMin": "POINT(1617456.50 4739696.50)" , "area": "630822912.00" , "coveredAreaPercentage": "100" }
+{ "max": "979.18" ,
+  "min": "-2.72" , 
+  "average": "64.49" , 
+  "pointAtMax": "POINT(1595536.50 4736048.50)" ,
+  "pointAtMin": "POINT(1617456.50 4739696.50)" , 
+  "area": "630822912.00" , 
+  "coveredAreaPercentage": "100" }
 }}}
