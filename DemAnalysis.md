@@ -174,7 +174,8 @@ http://192.168.211.161:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE
 ritorna :
 
 {{{
-{"visible": "0", "obstruction": "POINT Z(1612586.500000 4813144.500000 106.654060)"}
+{"visible": "0",
+ "obstruction": "POINT Z(1612586.500000 4813144.500000 106.654060)"}
 }}}
 
 
