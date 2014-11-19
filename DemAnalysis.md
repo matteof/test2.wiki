@@ -1,4 +1,116 @@
+= Funzioni di misurazione della dem mediate su poligono =
+
 [[TOC]]
+
+
+== GetAverageZ ==
+
+Calcola l'altezza media della porzione di DEM coinvolta dal poligono di input. Il poligono e' composto da una curva semplice contenente zero o piu' buchi.
+
+La funzione ritorna:
+* z media
+* scarto quadratico medio in metri
+* percentuale della superficie di calcolo del poligono effettivamente contenuta nella parte valida della DEM; se il poligono giace completamente su parti valide della DEM la percentuale e 100%
+* risoluzione a cui e' stato effettivamente fatto il calcolo;
+
+=== Parametri ===
+
+* source: identificativo della DEM su cui effettuare il calcolo;
+* polygon : poligono di input in formato wkt;
+* resolution (opzionale) : definisce il livello di risoluzone a cui si vuole effettuare il calcolo.
+* formato (opzionale) in cui si desidera la risposta.
+
+=== Esempi ===
+
+*formato raw text
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetAverageZ&DataInputs=polygon=POLYGON((2324408.644985%204651840.882841,%202328568.644985%204654016.882841,%202331128.644985%204649536.882841,%202326872.644985%204649120.882841,%202324408.644985%204651840.882841));source=workspace:guidonia1m&RawDataOutput=rawvalue
+
+{{{
+90.09, 100.00, 16.47, 1.00
+}}}
+
+*formato json
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetAverageZ&DataInputs=polygon=POLYGON((2324408.644985%204651840.882841,%202328568.644985%204654016.882841,%202331128.644985%204649536.882841,%202326872.644985%204649120.882841,%202324408.644985%204651840.882841));source=workspace:guidonia1m;format=json&RawDataOutput=rawvalue
+
+{{{
+{ "z": "90" , "coveragePercent": "1e+002" , "standardDeviation": "16" , "resolution": "1"  }
+}}}
+
+== !GetAverageSlope ==
+
+Calcola la pendenza media della porzione di DEM coinvolta dal poligono di input. Il poligono e' composto da una curva semplice contenente zero o piu' buchi.
+
+La funzione ritorna:
+* pendenza media
+* scarto quadratico medio in gradi
+* percentuale della superficie di calcolo del poligono effettivamente contenuta nella parte valida della DEM; se il poligono giace completamente su parti valide della DEM la percentuale e 100%
+* risoluzione a cui e' stato effettivamente fatto il calcolo.
+
+=== Parametri ===
+
+* source: identificativo della DEM su cui effettuare il calcolo;
+* polygon : poligono di input in formato wkt;
+* resolution (opzionale) : definisce il livello di risoluzone a cui si vuole effettuare il calcolo.
+* formato (opzionale) in cui si desidera la risposta.
+
+=== Esempi ===
+
+*formato raw text
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetAverageSlope&DataInputs=polygon=POLYGON((2324408.644985%204651840.882841,%202328568.644985%204654016.882841,%202331128.644985%204649536.882841,%202326872.644985%204649120.882841,%202324408.644985%204651840.882841));source=workspace:guidonia1m&RawDataOutput=rawvalue
+
+{{{
+3.33, 100.00, 3.24, 1.00
+}}}
+
+*formato json
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetAverageSlope&DataInputs=polygon=POLYGON((2324408.644985%204651840.882841,%202328568.644985%204654016.882841,%202331128.644985%204649536.882841,%202326872.644985%204649120.882841,%202324408.644985%204651840.882841));source=workspace:guidonia1m;format=json&RawDataOutput=rawvalue
+
+{{{
+{"angle": "3.3 " , "coveragePercent": "1e+002" , "standardDeviation": "3.2" , "resolution": "1" }
+}}}
+
+== !GetAverageAzimuth ==
+
+Calcola la pendenza media della porzione di DEM coinvolta dal poligono di input. Il poligono e' composto da una curva semplice contenente zero o piu' buchi.
+
+La funzione ritorna:
+* azimuth verso nord dell'esposizione media, ossia l'angolo verso nord ORARIO della direzione da cui provengono raggi solari che illuminano massimamente la superficie; si calcola secondo la statistica direzionale: ossia il calcolo della media viene fatta sul vettore normale e da questo si ricava l'angolo, in modo da risolvere i problemi concernenti la periodicita' si veda : http://en.wikipedia.org/wiki/Mean_of_circular_quantities;
+* scarto quadratico medio in gradi;
+* percentuale della superficie di calcolo del poligono effettivamente contenuta nella parte valida della DEM; se il poligono giace completamente su parti valide della DEM la percentuale e 100%;
+* risoluzione a cui e' stato effettivamente fatto il calcolo;
+* intensita' della componente orizzontale del vettore normale medio, ossia la frazione della proiezione sul piano XY rispetto al modulo tridimensionale.
+
+=== Parametri ===
+
+* source: identificativo della DEM su cui effettuare il calcolo;
+* polygon : poligono di input in formato wkt;
+* resolution (opzionale) : definisce il livello di risoluzone a cui si vuole effettuare il calcolo.
+* formato (opzionale) in cui si desidera la risposta.
+
+=== Esempi ===
+
+*formato raw text
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetAverageAzimuth&DataInputs=polygon=POLYGON((2324408.644985%204651840.882841,%202328568.644985%204654016.882841,%202331128.644985%204649536.882841,%202326872.644985%204649120.882841,%202324408.644985%204651840.882841));source=workspace:guidonia1m&RawDataOutput=rawvalue
+
+
+{{{
+10.88, 100.00, 4.62, 0.00, 1.00
+}}}
+
+*formato json
+
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetAverageAzimuth&DataInputs=polygon=POLYGON((2324408.644985%204651840.882841,%202328568.644985%204654016.882841,%202331128.644985%204649536.882841,%202326872.644985%204649120.882841,%202324408.644985%204651840.882841));source=workspace:guidonia1m;format=json&RawDataOutput=rawvalue
+
+
+{{{
+{ "angle": "11" , "coveragePercent": "1e+002" , "standardDeviation": "4.6" , "intensity": "0.0026" , "resolution": "1" }
+}}}
 
 == CalcViewShedMap ==
 
