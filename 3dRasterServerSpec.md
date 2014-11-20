@@ -6,6 +6,8 @@ Questa sezione contiene i file che descrivono i bechmark sul prodotto.
 
 == Benchmark 1.0 ==
 Documenti:
+ * [attachment:"ComputingServerBenchmark_20.11.14.docx"] Seconda versione del documento (v.1.1): stress test per Oracle e Postgres (NON SSD)
+
  * [attachment:"ComputingServerBenchmark_10.10.14.docx"] Prima versione del documento (v.1.0)
  * [attachment:"logs_10.10.14.txt.txt"] Log relativi al benchmark v1.0
  
