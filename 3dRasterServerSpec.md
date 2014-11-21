@@ -6,7 +6,7 @@ Questa sezione contiene i file che descrivono i bechmark sul prodotto.
 
 == Benchmark 1.0 ==
 Documenti:
- * [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/benchmark/ComputingServerBenchmark_20.11.14.docx ComputingServerBenchmark_20.11.14.docx] Seconda versione del documento (v.1.1): stress test per Oracle e Postgres (NON SSD)
+ * [attachment:"ComputingServerBenchmark_20.11.14.docx"] (e trac: [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/benchmark/ComputingServerBenchmark_20.11.14.docx ComputingServerBenchmark_20.11.14.docx]) Seconda versione del documento (v.1.1): stress test per Oracle e Postgres (NON SSD)
  * [attachment:"ComputingServerBenchmark_10.10.14.docx"] Prima versione del documento (v.1.0)
  * [attachment:"logs_10.10.14.txt.txt"] Log relativi al benchmark v1.0
  
