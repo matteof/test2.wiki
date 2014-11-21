@@ -65,7 +65,7 @@ Inoltre i .so ausiliari potranno trovarsi indifferentemente oltre che nelle dire
 
 === Librerie di terze parti ===
 
-* Installare le librerie per la connessione a postgres : yum install postgres
+* Installare le librerie per la connessione a postgres : yum install postgres-devel
 * Installare le librerie per la connessione a oracle [http://www.geoflyer.it/abaco/3drasterserver/ociei_linux.rar OCIEI]
 * Installare IPP ; ci si aspetta che dopo l'installazione di IPP la variabile LD_LIBRARY_PATH contenga anche le directory delle dll di IPP, del tipo : 
 
