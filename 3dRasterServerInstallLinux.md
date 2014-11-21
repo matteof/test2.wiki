@@ -1,13 +1,10 @@
-= Installare 3D Raster Server =
+= Installare 3D Raster Server su Linux =
 [[TOC(heading="Table of Contents")]]
 [[BR]]
 
-Le istruzioni in questa pagina si riferiscono alla versione Windows 32 bit.
 Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstallLinux si veda qui]
 
 == Pacchetti da scaricare ==
-
- I pacchetti non sono ancora nel nostro sistema di rilasci con versionamento (apprelease), perché la versione è preliminare. In futuro saranno spostati.
 
 === Librerie ===
  * 3D Raster Server (1.2.1) Versione Linux 64:
@@ -70,17 +67,16 @@ Inoltre le DLL ausiliarie potranno trovarsi indifferentemente oltre che nelle di
 
 === Librerie di terze parti ===
 
-* Installare [http://www.postgresql.org/download/ "Postgres 9.x 32bit"] con estensione PostGIS [http://postgis.refractions.net/download/windows/pg91/postgis-pg91-setup-1.5.4-2.exe "PostGIS 32bit"]
-NOTA: Nel caso si installi Postgres  9.2 occorre l'estensione PostGIS 2, e occorre eseguire lo script legacy.sql che si trova nella directory
-C:\Program Files\PostgresPlus\9.xxx\share\contrib\postgis-2.1
-* Installare IPP.
-
-Ci si aspetta che dopo l'installazione di IPP la variabile LD_LIBRARY_PATH contenga anche le directory delle dll di IPP, del tipo : 
+* Installare le librerie per la connessione a postgres : yum install postgres
+* Installare le librerie per la connessione a oracle [http://www.geoflyer.it/abaco/3drasterserver/ociei_linux.rar OCIEI]
+* Installare IPP ; ci si aspetta che dopo l'installazione di IPP la variabile LD_LIBRARY_PATH contenga anche le directory delle dll di IPP, del tipo : 
 
  * /opt/intel/composerxe-2011/lib/intel64
  * /opt/intel/ipp/lib/intel64
 
 Alternativamente, se si vuole evitare di installare IPP, un pacchetto rar contenente soltanto i .so di IPP per linux puo' essere scaricato [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist_linux.rar qui.]
+
+* Installare le librerie Cairo (per la visualizzazione procedurale) :yum install libcairo
 
 Di nuovo, si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' i .so del ComputingServer.
 
