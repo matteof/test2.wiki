@@ -64,7 +64,7 @@ Ad esempio l'avvio del server puo' essere effettuato come segue:
 
 export CS_DLL_DIR=/opt/ComputingServer/
 
-set LD_LIBRARY_PATH=$CS_DLL_DIR:$LD_LIBRARY_PATH
+set LD_LIBRARY_PATH=$CS_DLL_DIR:$CS_DLL_DIR/lib:$LD_LIBRARY_PATH
 	 
 set JAVA_HOME=/opt/jav/jdk1.6.0_26
 
