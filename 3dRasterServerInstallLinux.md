@@ -17,7 +17,7 @@ Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.i
   
 === Servlet ===
 
-versione 1.2.1
+versione 1.2.1 ( e' la minima versione da impiegare su linux ):
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.2.1.rar 3D Raster Servlet ] : aggiunto supporto piattaforma per linux.
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.2.1.rar Applicativo client web 1.2.1] : linea di vista, calcolo statistiche.
 
