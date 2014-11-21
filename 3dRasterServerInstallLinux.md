@@ -45,7 +45,16 @@ export CS_DLL_DIR=/opt/ComputingServer/
 }}}
 
  * Scompattare in tale cartella il pacchetto " DLL 3D Raster Server"
-
+L'albero  sara' il seguente:
+{{{
+/opt/ComputingServer/
+                    /lib
+                    /algos
+                    /drivers
+                    /grass-7.1
+                    /cache
+                    /nad
+}}}
 === Variabile LD_LIBRARY_PATH ===
 
 La variabile d'ambiente LD_LIBRARY_PATH deve contenere il percorso della cartella home $CS_DLL_DIR.
