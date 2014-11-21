@@ -18,7 +18,7 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
 
 versione 1.2.1 ( e' la minima versione da impiegare su linux ):
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.2.1.rar 3D Raster Servlet ] : aggiunto supporto piattaforma per linux.
- * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.2.1.rar Applicativo client web 1.2.1] : linea di vista, calcolo statistiche.
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.2.1.rar Applicativo client web 1.2.1] : per le feature presenti [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall#Servlet si veda qui.]
 
 === Database ===
  * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format.backup "Dal repository SVN"]
@@ -37,8 +37,12 @@ versione 1.2.1 ( e' la minima versione da impiegare su linux ):
  * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
  Supponiamo sia {{{/opt/ComputingServer/}}}
 
- * Aggiungere una variabile di ambiente che punti a tale cartella.
-[[Image(Cattura2.PNG)]]
+ * Impostare la  variabile di ambiente CS_DLL_DIR che punti a tale cartella:
+
+{{{
+export CS_DLL_DIR=/opt/ComputingServer/
+
+}}}
 
  * Scompattare in tale cartella il pacchetto " DLL 3D Raster Server"
 
