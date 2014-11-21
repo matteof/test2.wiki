@@ -57,13 +57,11 @@ catalina start
 
 }}}
 
-Nelle prossime releases ( > 1.0.0) del ComputingServer (Processor.dll > 1.0.0.2) questo requisito verra' rimosso.
-
-Inoltre le DLL ausiliarie potranno trovarsi indifferentemente oltre che nelle directory del PATH anche in:
+Inoltre i .so ausiliari potranno trovarsi indifferentemente oltre che nelle directory del LD_LIBRARY_PATH anche in:
 
 * ComputingServer
-* ComputingServer\algos
-* ComputingServer\drivers
+* ComputingServer/algos
+* ComputingServer/drivers
 
 === Librerie di terze parti ===
 
@@ -115,7 +113,7 @@ Con $CATALINA_HOME indichiamo la directory di installazione di Tomcat
 
 == Importare 3D Rasters ==
 
-Per l'importazione dei Rasters si veda [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstallLinux qui].
+Per l'importazione dei Rasters si veda [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall#Importare3DRasters qui].
 
 
 == Importazione dei dati per la generazione procedurale ==
