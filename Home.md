@@ -12,7 +12,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:3dRasterServerLibs "> Le librerie"] del 3D Raster Server.
 
-[wiki:3dRasterServerInstall "> Istruzioni di installazione"] 
+[wiki:3dRasterServerInstall "> Istruzioni di installazione windows"] e [wiki:3dRasterServerInstall " linux"]
 
 [wiki:CsProcessletIntoDegreeTre "> Ambiente per debug del codice"]
 
