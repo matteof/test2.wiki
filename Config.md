@@ -15,6 +15,7 @@ Nel file config.xml sono presenti i parametri di configurazione :
  * CS_RasterLibDiskCacheMB : imposta il limite della tile cache su disco della RasterLib : 1024 MB;
  * CS_RasterLibTempDir : consente di ridefinire la directory dei file temporanei (usata anche per la cache su disco) del computing server; default: %CS_DDL_DIR%/cache;
  * CS_REQUEST_LOG_FILE : abilita il logging delle richieste, e' il path del file di log; default disabilitato.
+ * CS_DisableCleanup: consente di mantenere i files temporanei per debug.
 
 == Parametri specifici della visualizzazion procedurale ==
 
