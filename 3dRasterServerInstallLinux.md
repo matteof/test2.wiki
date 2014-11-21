@@ -2,7 +2,7 @@
 [[TOC(heading="Table of Contents")]]
 [[BR]]
 
-In questa pagina e' illustrata l' instllazione per la versione Linux Centos 6.5 a 64 bit.
+In questa pagina e' illustrata l' installazione per la versione Linux Centos 6.5 a 64 bit.
 
 Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall si veda qui]
 
