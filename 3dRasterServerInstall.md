@@ -2,6 +2,9 @@
 [[TOC(heading="Table of Contents")]]
 [[BR]]
 
+Le istruzioni in questa pagina si riferiscono alla versione Windows 32 bit.
+Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstallLinux si veda qui]
+
 == Pacchetti da scaricare ==
 
  I pacchetti non sono ancora nel nostro sistema di rilasci con versionamento (apprelease), perché la versione è preliminare. In futuro saranno spostati.
