@@ -14,6 +14,8 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
   [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.2.1_linux64.rar DLL 3D Raster Server (1.2.1) Linux 64 bit] 
 
  * IPP
+[http://www.geoflyer.it/abaco/3drasterserver/ipp7_linux64_redist.rar  ipp7 linux64 redist]
+
  * libreria di connessione a Oracle
   
 === Servlet ===
