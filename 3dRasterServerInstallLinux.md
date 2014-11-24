@@ -13,6 +13,8 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
 
   [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.2.1_linux64.rar DLL 3D Raster Server (1.2.1) Linux 64 bit] 
 
+ * IPP
+ * libreria di connessione a Oracle
   
 === Servlet ===
 
@@ -69,7 +71,7 @@ libons.so
 liboramysql12.so
 }}}
 
-Esse devono essere raggiungibili dal dynamic linker  ad esempio aggiungendo la cartella che le contiene alla varibaile di ambiente
+Esse devono essere raggiungibili dal dynamic linker  ad esempio aggiungendo la cartella che le contiene alla variabile di ambiente
 LD_LIBRARY_PATH
 
 === Variabili di ambiente ===
@@ -80,7 +82,7 @@ Come sopravisto va impostata in modo che punti alla directory che contiene il Co
 ==== LD_LIBRARY_PATH ====
 
 La variabile d'ambiente LD_LIBRARY_PATH deve contenere il percorso della cartella home $CS_DLL_DIR e $CS_DLL_DIR/lib
-Esso deve includere anche il path per raggiungere le librerie di connessione a Oracle.
+Esso deve includere anche il path per raggiungere le librerie di connessione a Oracle e le librerie IPP.
 Inoltre i .so ausiliari potranno trovarsi indifferentemente oltre che nelle directory del LD_LIBRARY_PATH anche in:
 
 * ComputingServer
@@ -102,7 +104,12 @@ CS_DLL_DIR=/opt/ComputingServer
 }}}
 In questo esempio i .so (vanno scaricati a parte) di accesso a oracle sono stati posti in $CS_DLL_DIR/OCI/so
 
-Inoltre si assumera' che IPP sia installata in /opt/intel/
+Inoltre si assumera' che IPP sia installata in /opt/intel/, pertanto andranno aggiunte le cartell:
+
+{{{
+/opt/intel/composer_xe_2011_sp1/lib/intel64/
+/opt/intel/ipp/lib/intel64/
+}}}
 
 Uno script che puo' essere usato per far partire Tomcat+ComputingServer e' il seguente:
 {{{
