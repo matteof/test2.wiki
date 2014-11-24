@@ -41,7 +41,6 @@ versione 1.2.1 ( e' la minima versione da impiegare su linux ):
 
 {{{
 export CS_DLL_DIR=/opt/ComputingServer/
-
 }}}
 
  * Scompattare in tale cartella il pacchetto " DLL 3D Raster Server"
@@ -58,8 +57,8 @@ L'albero  sara' il seguente:
 
 === Variabili di ambiente ===
 
-==== LD_PRELOAD ====
-
+====  CS_DLL_DIR ====
+Come sopravisto va impostata in modo che punti alla directory che contiene il ComputingServer.
 
 ==== LD_LIBRARY_PATH ====
 
@@ -84,6 +83,12 @@ Inoltre i .so ausiliari potranno trovarsi indifferentemente oltre che nelle dire
 * ComputingServer/algos
 * ComputingServer/drivers
 
+==== LD_PRELOAD ====
+La variabile d'ambiente LD_PRELOAD deve essere impostata come segue:
+
+{{{
+export LD_PRELOAD=$CS_DLL_DIR/lib/libopencv_core.so:$CS_DLL_DIR/libgdal.so:$CS_DLL_DIR/libopencv_imgproc.so:$CS_DLL_DIR/drivers/ogr_OCI.so:$CS_DLL_DIR/algos/libDemAlgos.so
+}}}
 
 ==== Script di esempio per far partire Tomcat+ComputingServer ====
 
@@ -91,6 +96,8 @@ Si supporra' che la directory del ComputingServer sia
 {{{
 CS_DLL_DIR=/opt/ComputingServer
 }}}
+Inoltre si assumera' che IPP sia installata in /opt/intel/
+
 Uno script che puo' essere usato per far partire Tomcat+ComputingServer e' il seguente:
 {{{
 #!/bin/sh
@@ -104,12 +111,10 @@ export CS_DLL_DIR=$CS_BASE_DIR/
 #logging
 export CS_REQUEST_LOG_FILE=/home/devel/cs.log
 
-export LIBRARY_PATH=/opt/ComputingServer/lib:$CS_DLL_DIR:/usr/local/lib
-
 #dylink
-export LD_RUN_PATH=/opt/ComputingServer/lib:/opt/intel/ipp/lib/intel64/:/opt/intel/composer_xe_2011_sp1/lib/intel64/
-export LD_LIBRARY_PATH=/opt/ComputingServer/lib:$CS_DLL_DIR:$CS_DLL_DIR/drivers/:/atlas_d/DEVEL/BUILDER/COMMON_LIBS_HOME/ORACLE/linux64/OCI/so/:$CS_DLL_DIR/algos/:/opt/intel/composer_xe_2011_sp1/lib/intel64/:/opt/intel/ipp/lib/intel64/:/usr/lib64
-export LD_PRELOAD=/opt/ComputingServer/lib/libopencv_core.so:/opt/ComputingServer/lib/libgdal.so:/opt/ComputingServer/lib/libopencv_imgproc.so:$CS_DLL_DIR/drivers/ogr_OCI.so:$CS_DLL_DIR/algos/libDemAlgos.so
+export LD_RUN_PATH=$CS_DLL_DIR/lib:/opt/intel/ipp/lib/intel64/:/opt/intel/composer_xe_2011_sp1/lib/intel64/
+export LD_LIBRARY_PATH=$CS_DLL_DIR/lib:$CS_DLL_DIR:$CS_DLL_DIR/drivers/:/atlas_d/DEVEL/BUILDER/COMMON_LIBS_HOME/ORACLE/linux64/OCI/so/:$CS_DLL_DIR/algos/:/opt/intel/composer_xe_2011_sp1/lib/intel64/:/opt/intel/ipp/lib/intel64/:/usr/lib64
+export LD_PRELOAD=$CS_DLL_DIR/lib/libopencv_core.so:$CS_DLL_DIR/lib/libgdal.so:/$CS_DLL_DIR/lib/libopencv_imgproc.so:$CS_DLL_DIR/drivers/ogr_OCI.so:$CS_DLL_DIR/algos/libDemAlgos.so
 
 #start di tomcat
 cd /home/devel/Tomcat_7.0.11/bin/
