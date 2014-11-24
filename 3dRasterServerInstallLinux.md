@@ -88,6 +88,14 @@ liboramysql12.so
 Esse devono essere raggiungibili dal dynamic linker  ad esempio aggiungendo la cartella che le contiene alla variabile di ambiente
 LD_LIBRARY_PATH
 
+=== Librerie di terze parti ===
+
+* Installare le librerie per la connessione a postgres : yum install postgres-devel
+
+* Installare le librerie Cairo (per la visualizzazione procedurale) :yum install libcairo
+
+Si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' i .so del ComputingServer.
+
 === Variabili di ambiente ===
 
 ====  CS_DLL_DIR ====
@@ -148,14 +156,6 @@ cd /home/devel/Tomcat_7.0.11/bin/
 ./catalina.sh run
 
 }}}
-
-=== Librerie di terze parti ===
-
-* Installare le librerie per la connessione a postgres : yum install postgres-devel
-
-* Installare le librerie Cairo (per la visualizzazione procedurale) :yum install libcairo
-
-Si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' i .so del ComputingServer.
 
 [[BR]][[BR]]
 
