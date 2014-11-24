@@ -33,7 +33,7 @@ versione 1.2.1 ( e' la minima versione da impiegare su linux ):
 == Prerequisiti di sistema == 
 
 
-=== Cartella CS_DLL_DIR ===
+=== Cartella del ComputingSrever e CS_DLL_DIR ===
  * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
  Supponiamo sia {{{/opt/ComputingServer/}}}
 
