@@ -18,6 +18,8 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
    [http://www.geoflyer.it/abaco/3drasterserver/ipp7_linux64_redist.rar  ipp7 linux64 redist]
 
  * libreria di connessione a Oracle Instant Client.
+
+ * Altre librerie : Postgresql, cairo ( da installre con yum install )
   
 === Servlet ===
 
