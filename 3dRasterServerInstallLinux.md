@@ -11,7 +11,7 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
 === Librerie ===
  * 3D Raster Server (1.2.1) Versione Linux 64:
 
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_linux64_1.2.1.rar DLL 3D Raster Server (1.2.1) Linux 64 bit] 
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.2.1_linux64.rar DLL 3D Raster Server (1.2.1) Linux 64 bit] 
 
   
 === Servlet ===
