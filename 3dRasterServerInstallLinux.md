@@ -79,21 +79,8 @@ Come sopravisto va impostata in modo che punti alla directory che contiene il Co
 
 ==== LD_LIBRARY_PATH ====
 
-La variabile d'ambiente LD_LIBRARY_PATH deve contenere il percorso della cartella home $CS_DLL_DIR.
-Ad esempio l'avvio del server puo' essere effettuato come segue:
-
-{{{
-
-export CS_DLL_DIR=/opt/ComputingServer/
-
-set LD_LIBRARY_PATH=$CS_DLL_DIR:$CS_DLL_DIR/lib:$LD_LIBRARY_PATH
-	 
-set JAVA_HOME=/opt/jav/jdk1.6.0_26
-
-catalina start
-
-}}}
-
+La variabile d'ambiente LD_LIBRARY_PATH deve contenere il percorso della cartella home $CS_DLL_DIR e $CS_DLL_DIR/lib
+Esso deve includere anche il path per raggiungere le librerie di connessione a Oracle.
 Inoltre i .so ausiliari potranno trovarsi indifferentemente oltre che nelle directory del LD_LIBRARY_PATH anche in:
 
 * ComputingServer
