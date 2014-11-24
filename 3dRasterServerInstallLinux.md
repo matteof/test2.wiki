@@ -153,16 +153,9 @@ cd /home/devel/Tomcat_7.0.11/bin/
 
 * Installare le librerie per la connessione a postgres : yum install postgres-devel
 
-* Installare IPP ; ci si aspetta che dopo l'installazione di IPP la variabile LD_LIBRARY_PATH contenga anche le directory delle dll di IPP, del tipo : 
-
- * /opt/intel/composerxe-2011/lib/intel64
- * /opt/intel/ipp/lib/intel64
-
-Alternativamente, se si vuole evitare di installare IPP, un pacchetto rar contenente soltanto i .so di IPP per linux puo' essere scaricato [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist_linux.rar qui.]
-
 * Installare le librerie Cairo (per la visualizzazione procedurale) :yum install libcairo
 
-Di nuovo, si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' i .so del ComputingServer.
+Si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' i .so del ComputingServer.
 
 [[BR]][[BR]]
 
