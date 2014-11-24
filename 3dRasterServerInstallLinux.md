@@ -55,7 +55,7 @@ L'albero  sara' il seguente:
 }}}
 
 === Librerie per la connessione a Oracle ===
-Per l'accesso a Oracle sono necessarie
+Per l'accesso a Oracle sono necessarie (vanno scaricati a parte)
 
 {{{
 libclntsh.so
