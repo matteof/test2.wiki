@@ -155,6 +155,6 @@ Nel caso il decoding fallisca viene sollevato un errore OWS:
 * se l'associazione non avviene perche' il parametro non e' passato: si visualizza come se '''additionalFilterString''' NON ci fosse.
 * se nella '''paramMap''' un certo parametro viene associato  piu' volte, solo la prima occorrenza di associazione viene considerata.
 
-=== Screenshots di esempio ===
-==== Linee ferroviarie ====
+== Screenshots di esempio ==
+=== Linee ferroviarie ===
 [[Image(ferrovie.jpg)]]
