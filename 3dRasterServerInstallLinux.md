@@ -138,7 +138,7 @@ cd /home/devel/Tomcat_7.0.11/bin/
 === Librerie di terze parti ===
 
 * Installare le librerie per la connessione a postgres : yum install postgres-devel
-* Installare le librerie per la connessione a oracle [http://www.geoflyer.it/abaco/3drasterserver/ociei_linux.rar OCIEI]
+* Installare le librerie per la connessione a oracle [http://www.geoflyer.it/abaco/3drasterserver/ociei_linux.rar Oracle Instant Client]
 * Installare IPP ; ci si aspetta che dopo l'installazione di IPP la variabile LD_LIBRARY_PATH contenga anche le directory delle dll di IPP, del tipo : 
 
  * /opt/intel/composerxe-2011/lib/intel64
