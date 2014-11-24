@@ -32,7 +32,6 @@ versione 1.2.1 ( e' la minima versione da impiegare su linux ):
 
 == Prerequisiti di sistema == 
 
-
 === Cartella del ComputingSrever e CS_DLL_DIR ===
  * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
  Supponiamo sia {{{/opt/ComputingServer/}}}
@@ -54,6 +53,24 @@ L'albero  sara' il seguente:
                     /cache
                     /nad
 }}}
+
+=== Librerie per la connessione a Oracle ===
+Per l'accesso a Oracle sono necessarie
+
+{{{
+libclntsh.so
+libclntshcore.so
+libipc1.so
+libmql1.so
+libnnz12.so
+libociei.so
+libocijdbc12.so
+libons.so
+liboramysql12.so
+}}}
+
+Esse devono essere raggiungibili dal dynamic linker  ad esempio aggiungendo la cartella che le contiene alla varibaile di ambiente
+LD_LIBRARY_PATH
 
 === Variabili di ambiente ===
 
@@ -96,6 +113,8 @@ Si supporra' che la directory del ComputingServer sia
 {{{
 CS_DLL_DIR=/opt/ComputingServer
 }}}
+In questo esempio i .so (vanno scaricati a parte) di accesso a oracle sono stati posti in $CS_DLL_DIR/OCI/so
+
 Inoltre si assumera' che IPP sia installata in /opt/intel/
 
 Uno script che puo' essere usato per far partire Tomcat+ComputingServer e' il seguente:
@@ -113,7 +132,7 @@ export CS_REQUEST_LOG_FILE=/home/devel/cs.log
 
 #dylink
 export LD_RUN_PATH=$CS_DLL_DIR/lib:/opt/intel/ipp/lib/intel64/:/opt/intel/composer_xe_2011_sp1/lib/intel64/
-export LD_LIBRARY_PATH=$CS_DLL_DIR/lib:$CS_DLL_DIR:$CS_DLL_DIR/drivers/:/atlas_d/DEVEL/BUILDER/COMMON_LIBS_HOME/ORACLE/linux64/OCI/so/:$CS_DLL_DIR/algos/:/opt/intel/composer_xe_2011_sp1/lib/intel64/:/opt/intel/ipp/lib/intel64/:/usr/lib64
+export LD_LIBRARY_PATH=$CS_DLL_DIR/lib:$CS_DLL_DIR:$CS_DLL_DIR/drivers/:$CS_DLL_DIR/OCI/so/:$CS_DLL_DIR/algos/:/opt/intel/composer_xe_2011_sp1/lib/intel64/:/opt/intel/ipp/lib/intel64/:/usr/lib64
 export LD_PRELOAD=$CS_DLL_DIR/lib/libopencv_core.so:$CS_DLL_DIR/lib/libgdal.so:/$CS_DLL_DIR/lib/libopencv_imgproc.so:$CS_DLL_DIR/drivers/ogr_OCI.so:$CS_DLL_DIR/algos/libDemAlgos.so
 
 #start di tomcat
