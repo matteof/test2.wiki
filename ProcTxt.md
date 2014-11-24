@@ -156,6 +156,5 @@ Nel caso il decoding fallisca viene sollevato un errore OWS:
 * se nella '''paramMap''' un certo parametro viene associato  piu' volte, solo la prima occorrenza di associazione viene considerata.
 
 === Screenshots di esempio ===
-
+==== Linee ferroviarie ====
 [[Image(ferrovie.jpg)]]
-Linee ferroviarie
