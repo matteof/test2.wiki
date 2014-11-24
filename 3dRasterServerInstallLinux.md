@@ -55,7 +55,13 @@ L'albero  sara' il seguente:
                     /cache
                     /nad
 }}}
-=== Variabile LD_LIBRARY_PATH ===
+
+=== Variabili di ambiente ===
+
+==== LD_PRELOAD ====
+
+
+==== LD_LIBRARY_PATH ====
 
 La variabile d'ambiente LD_LIBRARY_PATH deve contenere il percorso della cartella home $CS_DLL_DIR.
 Ad esempio l'avvio del server puo' essere effettuato come segue:
@@ -77,6 +83,39 @@ Inoltre i .so ausiliari potranno trovarsi indifferentemente oltre che nelle dire
 * ComputingServer
 * ComputingServer/algos
 * ComputingServer/drivers
+
+
+==== Script di esempio per far partire Tomcat+ComputingServer ====
+
+Si supporra' che la directory del ComputingServer sia
+{{{
+CS_DLL_DIR=/opt/ComputingServer
+}}}
+Uno script che puo' essere usato per far partire Tomcat+ComputingServer e' il seguente:
+{{{
+#!/bin/sh
+
+export KMP_AFFINITY=none
+export CS_BASE_DIR=/opt/ComputingServer
+
+export CS_DLL_DIR=$CS_BASE_DIR/
+#export CS_DisableCleanup=1
+
+#logging
+export CS_REQUEST_LOG_FILE=/home/devel/cs.log
+
+export LIBRARY_PATH=/opt/ComputingServer/lib:$CS_DLL_DIR:/usr/local/lib
+
+#dylink
+export LD_RUN_PATH=/opt/ComputingServer/lib:/opt/intel/ipp/lib/intel64/:/opt/intel/composer_xe_2011_sp1/lib/intel64/
+export LD_LIBRARY_PATH=/opt/ComputingServer/lib:$CS_DLL_DIR:$CS_DLL_DIR/drivers/:/atlas_d/DEVEL/BUILDER/COMMON_LIBS_HOME/ORACLE/linux64/OCI/so/:$CS_DLL_DIR/algos/:/opt/intel/composer_xe_2011_sp1/lib/intel64/:/opt/intel/ipp/lib/intel64/:/usr/lib64
+export LD_PRELOAD=/opt/ComputingServer/lib/libopencv_core.so:/opt/ComputingServer/lib/libgdal.so:/opt/ComputingServer/lib/libopencv_imgproc.so:$CS_DLL_DIR/drivers/ogr_OCI.so:$CS_DLL_DIR/algos/libDemAlgos.so
+
+#start di tomcat
+cd /home/devel/Tomcat_7.0.11/bin/
+./catalina.sh run
+
+}}}
 
 === Librerie di terze parti ===
 
