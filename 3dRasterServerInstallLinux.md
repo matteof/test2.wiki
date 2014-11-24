@@ -17,7 +17,7 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
 
    [http://www.geoflyer.it/abaco/3drasterserver/ipp7_linux64_redist.rar  ipp7 linux64 redist]
 
- * libreria di connessione a Oracle
+ * libreria di connessione a Oracle Instant Client.
   
 === Servlet ===
 
@@ -37,7 +37,7 @@ versione 1.2.1 ( e' la minima versione da impiegare su linux ):
 
 == Prerequisiti di sistema == 
 
-=== Cartella del ComputingSrever e CS_DLL_DIR ===
+=== Cartella del ComputingServer e CS_DLL_DIR ===
  * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
  Supponiamo sia {{{/opt/ComputingServer/}}}
 
@@ -58,6 +58,15 @@ L'albero  sara' il seguente:
                     /cache
                     /nad
 }}}
+
+
+=== IPP ===
+Ci si aspetta che dopo l'installazione di IPP la variabile LD_LIBRARY_PATH contenga anche le directory delle dll di IPP, del tipo : 
+
+ * /opt/intel/composerxe-2011/lib/intel64
+ * /opt/intel/ipp/lib/intel64
+
+Alternativamente, se si vuole evitare di installare IPP, un pacchetto rar contenente soltanto i .so di IPP per linux puo' essere scaricato [http://www.geoflyer.it/abaco/3drasterserver/ipp7_linux64_redist.rar qui.]
 
 === Librerie per la connessione a Oracle ===
 Per l'accesso a Oracle sono necessarie (vanno scaricati a parte)
@@ -141,7 +150,7 @@ cd /home/devel/Tomcat_7.0.11/bin/
 === Librerie di terze parti ===
 
 * Installare le librerie per la connessione a postgres : yum install postgres-devel
-* Installare le librerie per la connessione a oracle [http://www.geoflyer.it/abaco/3drasterserver/ociei_linux.rar Oracle Instant Client]
+
 * Installare IPP ; ci si aspetta che dopo l'installazione di IPP la variabile LD_LIBRARY_PATH contenga anche le directory delle dll di IPP, del tipo : 
 
  * /opt/intel/composerxe-2011/lib/intel64
