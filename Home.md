@@ -52,7 +52,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:DemAnalysis#CalcStats " > Calcolo di statistiche sulla DEM. "] ''new! ''
 
-[wiki:Administrate " > Amministrazione " ''new!''
+[wiki:Administrate " > Amministrazione "] ''new!''
 [[BR]]
 [[BR]]
 
