@@ -59,7 +59,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 [[BR]]
 [[BR]]
 
-== Computing Server: Design ==
+=== Computing Server: Design ===
 
 Questa sezione contiene documentazione di design del progetto '''Computing Server''' e di tutte le librerie che lo compongono. [[BR]]
 
