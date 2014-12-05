@@ -30,7 +30,13 @@ Possibili tipi di risorse:
  * Mesh;
  * Configurazioni vettoriali procedurali.
 
-es:
+==== Esempi ====
+ * Resource di tipo dataBase
+{{{
+<Resource id="postgres_marte" url="postgres/password@192.168.211.38:5432/Raster_Format" name="RasterFormatDb" format="3drf" />
+}}}
+
+ * Resource di tipo mesh
 {{{
 <Resource id="toscana_mesh">
 			<Url>postgres/password@PG:192.168.211.101:5432/Raster_Format?name=toscana_mesh;pkId=10</Url>
@@ -39,6 +45,7 @@ es:
 			<MetaData className="DbMapMeshInfo"/>
 		</Resource>
 }}}
+
 
 Attributi
  * '''id''' : identificativo unico della risorsa del raster;
