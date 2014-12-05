@@ -35,7 +35,7 @@ Possibili tipi di risorse:
 {{{
 <Resource id="postgres_marte" url="postgres/password@192.168.211.38:5432/Raster_Format" name="RasterFormatDb" format="3drf" />
 }}}
-Si noti come la definizione della risorsa di tipo database sia molto simile a quella del DataStore, ma nell' url NON risulta indicato l' id univoco di un qualche raster.
+Si noti come la definizione della risorsa di tipo database sia molto simile a quella del DataStore, ma nell' url NON risulta indicato l' id univoco di un preciso raster (tramite il parametro pkid=...)
 
  * Resource di tipo mesh
 {{{
