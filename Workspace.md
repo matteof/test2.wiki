@@ -25,7 +25,10 @@ Attributi:
 === Nodo Resource ===
 
 Il nodo '''Resource''' definisce una risorsa generica impiegabile nell'esecuzione degli algoritmi.
-
+Possibili tipi di risorse:
+ * DataBase;
+ * Mesh;
+ * Configurazioni vettoriali procedurali.
 
 es:
 {{{
