@@ -64,7 +64,7 @@ Sottonodi:
 	<Workspace>
 		<DataStore id="bolzano" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=;pkId=10" name="Bolzano a 2m" format="3drf" />
 		<DataStore id="toscana" url="E:/DATI/toscana/DEM_-_Toscana_32m.tif" name="Dem Toscana" format="geotiff" />
-		<DataStore_ id="sardegna" url="D:/GEODATA/SARDEGNA/dem_4m_GB_new.gbr" name ="Sardegna" format="geogbr" />
+		<DataStore id="sardegna" url="D:/GEODATA/SARDEGNA/dem_4m_GB_new.gbr" name ="Sardegna" format="geogbr" />
 		<DataStore id="toscana3drf_32m" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=toscana3drf_32m;pkId=6;rwmode=r" name="Toscana a 32m" format="3drf" />
 		<DataStore id="sardegna3drf_2" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=sardegna3drf_2;pkId=5" name="Sardegna a 2m" format="3drf" />
 		<DataStore id="sardegna3drf_32" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=sardegna3drf_32;pkId=4" name="Sardegna a 32m" format="3drf" />
