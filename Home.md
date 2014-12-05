@@ -54,7 +54,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Administrate " > Amministrazione "] ''new! ''
 
-[wiki:Administrate#ConfigProcView " > Amministrazione del sottositema Visualizzazione Procedurale"] ''new! ''
+[wiki:Administrate#identifierConfigProcView " > Amministrazione del sottositema Visualizzazione Procedurale"] ''new! ''
 [[BR]]
 [[BR]]
 
