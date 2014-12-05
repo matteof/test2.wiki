@@ -89,6 +89,8 @@ Sottonodi:
 			<Format>mesh</Format>
 			<MetaData className="DbMapMeshInfo"/>
 		</Resource>
+
+		<Resource id="postgres_marte" url="postgres/password@192.168.211.38:5432/Raster_Format" name="RasterFormatDb" format="3drf" />
 	
 	</Workspace>
 </Project>
