@@ -20,7 +20,7 @@ Attributi:
  * '''id''' : identificativo unico della risorsa del raster;
  * '''url''' : url della risorsa da aprire da passare al driver (vedi '''format''');
  * '''name''' : nome umanamente leggibile della risorsa;
- * '''format''' : driver da impiegare ("geogbr", "3drf", "geotiff");
+ * '''format''' : driver da impiegare ("geogbr", "3drf", "geotiff", "gdal", "tin");
 
 === Nodo Resource ===
 
