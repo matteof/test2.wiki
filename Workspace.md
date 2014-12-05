@@ -61,7 +61,8 @@ Sottonodi:
 
 {{{
 <Project>
-	<Workspace>
+	<Workspace
+		<!-- DataStore DEM Configurati -->
 		<DataStore id="bolzano" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=;pkId=10" name="Bolzano a 2m" format="3drf" />
 		<DataStore id="toscana" url="E:/DATI/toscana/DEM_-_Toscana_32m.tif" name="Dem Toscana" format="geotiff" />
 		<DataStore id="sardegna" url="D:/GEODATA/SARDEGNA/dem_4m_GB_new.gbr" name ="Sardegna" format="geogbr" />
@@ -72,8 +73,8 @@ Sottonodi:
 		<DataStore id="provincia_roma" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=provinciaroma_date;pkId=11" name="Provincia di Roma (storicizzato)" format="3drf" />
 		<DataStore id="provincia_roma_gbr" url="E:/DATI/roma/dem_rm_mare_grande.gbr" name="Provincia di Roma (gbr)" format="geogbr" />
 		<DataStore id="italia_centrale" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=italia_centrale;pkId=12" name="Italia centrale (storicizzato)" format="3drf" />
-		
-		
+	
+		<!-- Raster degli errori e rispettive risorse per la generazione delle mesh -->
 		
 		<DataStore id="mesh_toscana_err" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=mesh_toscana_err;pkId=24" name="mesh_toscana_err" format="3drf" />
 		<Resource id="toscana_mesh">
