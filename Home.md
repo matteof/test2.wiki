@@ -4,7 +4,7 @@ If you have reached this site in error, please notify the webadmin immediately a
 Any unauthorized use of the contents of this site is prohibited.''[[BR]][[BR]]
 
 [[TOC]]
-= 3D Raster Server =
+== 3D Raster Server ==
 
 Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
@@ -20,7 +20,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Workspace "> Configurazione dello workspace."]
 
-== Funzionalita' 3D Raster Server ==
+=== Funzionalita' 3D Raster Server ===
 [wiki:ProcTxt "> Generazione procedurale di Coverage Textures."]
 
 [wiki:Rvr "> Raster a risoluzione variabile."] 
@@ -59,7 +59,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 [[BR]]
 [[BR]]
 
-= Computing Server: Design =
+== Computing Server: Design ==
 
 Questa sezione contiene documentazione di design del progetto '''Computing Server''' e di tutte le librerie che lo compongono. [[BR]]
 
