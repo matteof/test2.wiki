@@ -20,7 +20,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Workspace "> Configurazione dello workspace."]
 
-== Funzionalita' ==
+== Funzionalita' 3D Raster Server ==
 [wiki:ProcTxt "> Generazione procedurale di Coverage Textures."]
 
 [wiki:Rvr "> Raster a risoluzione variabile."] 
