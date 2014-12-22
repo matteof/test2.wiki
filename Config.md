@@ -23,6 +23,8 @@ Nel file config.xml possono essere impostati i parametri pertinenti a ProcViewAl
 
  * PROCEDURAL_POOL_LIMIT : e' il numero di disegnatori procedurali disponibili;
  * PROCEDURAL_NUM_THREAD : e' il numero di thread di ciascun disegnatore procedurale;
+ * PROCEDURAL_MAX_ACTIVE : e' il numero massimo di disegnatori procedurali contemporaneamente attivi;
+
 
 == Parametri specifici di Grass ==
 
