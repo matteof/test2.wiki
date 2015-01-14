@@ -371,8 +371,9 @@ DataInputs=msg=AddRasterDataSrc fileName=E:/DEVEL/ComputingServer/conf/procview/
 
  * msg=GetRasterCompositions fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
 
-Restituisce l'insieme dei RasterComposition definiti nel progetto.
+Restituisce l'insieme dei raster composition definiti nel progetto.
 Un RasterComposition definisce la sequenza di rasterizzazione dei rastersource da impiegare nello shading. 
+Possono essere presenti piu' raster compositions nel progetto.
 
 Es:
 {{{
