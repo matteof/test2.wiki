@@ -391,7 +391,7 @@ DataInputs=msg=GetRasterCompositions fileName=E:/DEVEL/ComputingServer/conf/proc
 </Response>
 }}}
 
- * msg=AddRasterComposition fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> url=URL_DEL_DATASOURCE_DA_IMPIEGARE rasterSrcIds=<sequenza_ordinata_di_rasteDataSrc>
+ * msg=AddRasterComposition fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> rasterSrcIds=<sequenza_ordinata_di_rasteDataSrc>
 
 Il parametro ''rasterSrcIds'' definisce la sequenza dei rastersource DEM da rasterizzare per lo shading.
 
@@ -409,7 +409,8 @@ DataInputs=msg=AddRasterComposition fileName=E:/DEVEL/ComputingServer/conf/procv
 </Response>
 }}}
 
- * msg=UpdateRasterComposition fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> rasterSrcIds=sequenza_ordinata_di_rasteDataSrc
+ * msg=UpdateRasterComposition fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> rasterSrcIds=sequenza_ordinata_di_rasteDataSrc id=rasterComposition_0
+
  es:
 
 {{{
