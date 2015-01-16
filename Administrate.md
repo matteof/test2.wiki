@@ -266,7 +266,7 @@ rawdataoutput=XMLOutput
 		* materialId=
 	* Coverage:  
 		* rotationAngle=
-		* rotationMode=none,fixed,maxLengthSegm,maxLengthSegment,random
+		* rotationMode=none,fixed,maxLenSegm,maxLengthSegment,random
 		* seedMode=global,local,random
 	* Vegetation:
 		* distance=
