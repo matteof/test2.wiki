@@ -225,7 +225,7 @@ RawDataOutput=XMLOutput
 === DataSource ===
  * msg=GetDataSrcs fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
 
- * msg=TestDataSrc  fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x_min,y_min,x_min,y_min> databaseId=<ID_DEL_DATABASE> <attributeFields=ATTRIBUTI_DA_LEGGERE> 
+ * msg=TestDataSrc  fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x_min,y_min,x_max,y_max> databaseId=<ID_DEL_DATABASE> <attributeFields=ATTRIBUTI_DA_LEGGERE> 
  
   Effettua una tentivo di connessione al db indicato da ''databaseId'' e successivamente di interrogazione sul dataSrc indicato.
 
