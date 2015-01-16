@@ -435,51 +435,99 @@ Elimina il raster Composition indicato da ''ID''.
 
 === Shading ===
 
+ * msg=GetDemShading fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
+
+Ritorna la descrizione dello shading se presente. Altrimenti ritorna un nodo XML vuoto.
+
+{{{
+http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ConfigProcView&rawdataoutput=XMLOutput&DataInputs=msg=GetDemShading fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml
+}}}
+
+Es:
+{{{
+<Response>
+  <DemShading rasterCompositionId="0" elevationDeg="10" verticalExaggeration="0.5" ambient="0.9"/>
+</Response>
+}}}
+
  * msg=SetDemShading fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING rasterCompositionId=ID_RASTER_COMPOSITION
 
+Es:
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
 Identifier=ConfigProcView&
 rawdataoutput=XMLOutput&
-DataInputs=msg=%20fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml%20tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml%20rasterCompositionId=0%20elevationDeg=10%20verticalExaggeration=.5%20ambient=.9
+DataInputs=msg=SetDemShading  fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml rasterCompositionId=0 elevationDeg=10 verticalExaggeration=.5 ambient=.9
 }}}
 
+{{{
+<Response>
+  <DemShading rasterCompositionId="0" elevationDeg="10" verticalExaggeration="0.5" ambient="0.9"/>
+</Response>
+}}}
+
+ * msg=RemoveDemShading fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING rasterCompositionId=ID_RASTER_COMPOSITION
+Es:
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
 Identifier=ConfigProcView&
 rawdataoutput=XMLOutput&
 DataInputs=msg=RemoveDemShading fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml
 }}}
-http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ConfigProcView&rawdataoutput=XMLOutput&DataInputs=msg=SetBackgroundColor%20fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml%20tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml%20color=100,200,33,1
 
+=== BackGround Color ===
+
+ * msg=GetBackgroundColor 
+{{{
+http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
+Identifier=ConfigProcView&
+rawdataoutput=XMLOutput&
+DataInputs=msg=GetBackgroundColor fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml
+}}}
+
+ * msg=SetBackgroundColor
+{{{
+http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
+Identifier=ConfigProcView&
+rawdataoutput=XMLOutput&
+DataInputs=msg=SetBackgroundColor fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml color=100,200,33,1
+}}}
+
+{{{
 <Response>
 <BackgroundColor>100,200,33,1</BackgroundColor>
 </Response>
+}}}
+
+
+
+=== DropShadowLight ===
+
+ * msg=GetDropShadowLight
 
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
 Identifier=ConfigProcView&
-rawdataoutput=XMLOutput&DataInputs=msg=GetBackgroundColor%20fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml%20tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml
-}}}
-
-
-{{{
-http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
-Identifier=ConfigProcView&
-rawdataoutput=XMLOutput&DataInputs=msg=GetDropShadowLight%20fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml%20tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml
+rawdataoutput=XMLOutput&
+DataInputs=msg=GetDropShadowLight fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml
 }}}
 
 {{{
 <Response>
-<DropShadowLight ambient="0.66" lightDirection="-1,1,1.4"/>
+  <DropShadowLight ambient="0.66" lightDirection="-1,1,1.4"/>
 </Response>
 }}}
-http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ConfigProcView&rawdataoutput=XMLOutput&DataInputs=msg=SetDropShadowLight%20fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml%20tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml%20ambient=.5%20lightDirection=-1,1,1.4
 
+ * msg=SetDropShadowLight
+{{{
+http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ConfigProcView&rawdataoutput=XMLOutput&DataInputs=msg=SetDropShadowLight fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml ambient=.5 lightDirection=-1,1,1.4
+}}}
+
+{{{
 <Response>
-<DropShadowLight ambient="0.5" lightDirection="-1,1,1.4"/>
+  <DropShadowLight ambient="0.5" lightDirection="-1,1,1.4"/>
 </Response>
-
+}}}
 
 
 ==== Messaggi di Warning ====
@@ -497,4 +545,5 @@ GRAVITY : 2 Missing "RasterSource" child node in "RasterComposition" node (Raste
    </MessageLog>
 </Response>
 }}}
+
 
