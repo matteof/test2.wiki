@@ -519,12 +519,13 @@ DataInputs=msg=SetBackgroundColor fileName=D:/DEVEL/ComputingServer/conf/procvie
 }}}
 
 
-
 === DropShadowLight ===
 
  * msg=GetDropShadowLight fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
 
 Ritorna lo stato DropShadowLight (configurazione del disegno delle ombre di edifici e alberi). 
+
+Es:
 
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
@@ -541,7 +542,10 @@ DataInputs=msg=GetDropShadowLight fileName=D:/DEVEL/ComputingServer/conf/procvie
 
  * msg=SetDropShadowLight <ambient=AMBIENT> <lightDirection=VETTORE_DIREZIONE_DDELLA_LUCE>
 
- note: ''ambient'' e ''lightDirection'' sono opzionali, ma almeno uno dei due deve essere presente; ''lightDirection'' e' il vettore 3d della direzione della luce, ne lformato 3 coordinate comma-separated
+ note: ''ambient'' e ''lightDirection'' sono opzionali, ma almeno uno dei due deve essere presente; ''lightDirection'' e' il vettore 3d della direzione della luce, nel formato 3 coordinate comma-separated.
+
+Es:
+
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ConfigProcView&
 rawdataoutput=XMLOutput&
