@@ -508,7 +508,9 @@ DataInputs=msg=SetBackgroundColor fileName=D:/DEVEL/ComputingServer/conf/procvie
 
 === DropShadowLight ===
 
- * msg=GetDropShadowLight
+ * msg=GetDropShadowLight fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
+
+Ritorna lo stato della DropShadowLight. 
 
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
