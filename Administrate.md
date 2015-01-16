@@ -472,6 +472,7 @@ DataInputs=msg=SetDemShading  fileName=D:/DEVEL/ComputingServer/conf/procview/ve
 }}}
 
  * msg=RemoveDemShading fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING rasterCompositionId=ID_RASTER_COMPOSITION
+
 Es:
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
@@ -495,7 +496,7 @@ DataInputs=msg=GetBackgroundColor fileName=D:/DEVEL/ComputingServer/conf/procvie
 
 {{{
 <Response>
-<BackgroundColor>100,200,33,1</BackgroundColor>
+  <BackgroundColor>100,200,33,1</BackgroundColor>
 </Response>
 }}}
 
@@ -513,7 +514,7 @@ DataInputs=msg=SetBackgroundColor fileName=D:/DEVEL/ComputingServer/conf/procvie
 
 {{{
 <Response>
-<BackgroundColor>100,200,33,1</BackgroundColor>
+  <BackgroundColor>100,200,33,1</BackgroundColor>
 </Response>
 }}}
 
@@ -523,7 +524,7 @@ DataInputs=msg=SetBackgroundColor fileName=D:/DEVEL/ComputingServer/conf/procvie
 
  * msg=GetDropShadowLight fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
 
-Ritorna lo stato della DropShadowLight. 
+Ritorna lo stato DropShadowLight (configurazione del disegno delle ombre di edifici e alberi). 
 
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
