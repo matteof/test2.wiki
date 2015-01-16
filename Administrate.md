@@ -541,7 +541,7 @@ DataInputs=msg=GetDropShadowLight fileName=D:/DEVEL/ComputingServer/conf/procvie
 </Response>
 }}}
 
- * msg=SetDropShadowLight <ambient=AMBIENT> <lightDirection=VETTORE_DIREZIONE_DDELLA_LUCE>
+ * msg=SetDropShadowLight <ambient=AMBIENT> <lightDirection=VETTORE_DIREZIONE_DELLA_LUCE>
 
  note: ''ambient'' e ''lightDirection'' sono opzionali, ma almeno uno dei due deve essere presente; ''lightDirection'' e' il vettore 3d della direzione della luce, nel formato 3 coordinate comma-separated.
 
