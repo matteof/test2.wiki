@@ -450,8 +450,10 @@ Es:
 </Response>
 }}}
 
- * msg=SetDemShading fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING rasterCompositionId=ID_RASTER_COMPOSITION
+ * msg=SetDemShading fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING rasterCompositionId=ID_RASTER_COMPOSITION_DA_USARE_PER_LO_SHADING elevationDeg=ELEVATION_DEG verticalExaggeration=VERTICAL_EXAGERATION ambient=AMBIENT
 
+ note: 
+ ''ambient'' : compreso tra 0 e 1; ''verticalExaggeration'' : numero positivo; 
 Es:
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
