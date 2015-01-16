@@ -6,24 +6,17 @@ La Modalita' di amministrazione (o admin mode ) e' la modalita' di funzionamento
 
 == Note ==
 
-1) Nel seguito  gli url dei datasource e dei database sono codificati in modo che non compaiono i caratteri '@' e ';':
+1) Ogni parametro puo' essere inviato in chiaro o encodato Base64url nel caso vi compaiano i seguient i caratteri : "@" "," ";" <spazio> in tal caso al nome del parametro va concatenato B64 es:
 
 {{{
- Il carattere '@'       -->       __ESCAPE_AT__
+url=postgres/password@PG:192.168.211.101:5432/Raster_Format?pkId=33
 }}}
 
-Alternativamente gli url possono essero codificati con un doppio url-encoding.
-Inoltre, poiche' il carattere @ viene utilizzato per comporre le stringhe di connessione a db in una sola url, e' previsto che laddove sia necessario esprimere il parametro url, sia possibile scorporarne la parte username e password come parametri separati.
+diviene:
 
- Esempio:
-
-Il parametro di connessione ad un db Oracle presente nella seguente richiesta di aggiunta di db al workspace:
-
- {{{msg==AddDataBase id=mio_id url=DEVEL/mia_pass@192.168.211.101:1521}}}
-
-opzionalmente puo' essere splittata come segue:
-
-  {{{msg==AddDataBase id=mio_id url=192.168.211.101:1521 password=mypass username=DEVEL}}}
+{{{
+urlB64=cG9zdGdyZXMvcGFzc3dvcmRAUEc6MTkyLjE2OC4yMTEuMTAxOjU0MzIvUmFzdGVyX0Zvcm1hdD9wa0lkPTMz
+}}}
 
 2) I parametri tra parentesi angolari sono opzionali. 
    Esempio: 
