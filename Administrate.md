@@ -19,58 +19,59 @@ Inoltre, poiche' il carattere @ viene utilizzato per comporre le stringhe di con
 
 Il parametro di connessione ad un db Oracle presente nella seguente richiesta di aggiunta di db al workspace:
 
- msg=AddDataBase id=mio_id url=DEVEL/mia_pass@192.168.211.101:1521
+ {{{msg==AddDataBase id=mio_id url=DEVEL/mia_pass@192.168.211.101:1521}}}
 
 opzionalmente puo' essere splittata come segue:
 
-  msg=AddDataBase id=mio_id url=192.168.211.101:1521 password=mypass username=DEVEL
+  {{{msg==AddDataBase id=mio_id url=192.168.211.101:1521 password=mypass username=DEVEL}}}
 
 2) I parametri tra parentesi angolari sono opzionali. 
-   Esempio: msg=Save  <PARAM1=VAL1> <PARAM2=VAL2> ... significa che la lista di assegnazione PARAM1=VAL1 ... e' facoltativa.
+   Esempio: 
+   {{{msg==Save  <PARAM1=VAL1> <PARAM2=VAL2>}}} ... significa che la lista di assegnazione PARAM1=VAL1 ... e' facoltativa.
 
 
 == identifier=Administrate==
 
- * msg=IsAdminMode
+ {{{msg=IsAdminMode}}} ::
 
   Restituisce lo stato dell'admin mode.
 
- * msg=EnterAdminMode 
+ {{{msg==EnterAdminMode }}} ::
 
    Entra in Admin mode. La sequenza di ingresso nel modo Admin e' la seguente:  
 
-    -> si pone il RequestMgr nello stato di Admin (se lo e' gia', l'operazione fallisce) : in tale stato non verranno accettate altre richieste se non quelle di tipo Administrate e TalkWithMgr (per conoscere lo stato attuale delle richieste in corso ed eventualmente interrompere la sequenza di ingresso nel modo Admnistrate;
+    -> si pone il !RequestMgr nello stato di Admin (se lo e' gia', l'operazione fallisce) : in tale stato non verranno accettate altre richieste se non quelle di tipo Administrate e TalkWithMgr (per conoscere lo stato attuale delle richieste in corso ed eventualmente interrompere la sequenza di ingresso nel modo Admnistrate;
 
     -> a tutti i processi in corso viene inviato messaggio di abort;
 
     -> si attende che non ci siano altri processi in corso : questa operazione e' interrompibile, nel caso alcuni processi ritardino a concludere. In tal caso, e' comunque possibile riavviare il server in modalita' admin ( si deve settare il parametro "CS_StartInAdminMode"), in questo modo, sara' possibile effettuare fin da subito operazioni di amministrazione senza interferenze da parte di altri processi;
 
- * msg=ExitAdminMode
+ {{{msg==ExitAdminMode}}} ::
 
    Esce dall' Admin mode. Se non in Admin mode genera errore.
 
- * msg=Configure PARAM1=VAL1 PARAM2=VAL2 ...
+ {{{msg==Configure PARAM1=VAL1 PARAM2=VAL2 ...}}} ::
 
-   Imposta i parametri correnti;  attenzione! il salvataggio va effettuato con la msg=Save (vedi sotto).
-   Per i parametri generali vedi [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/Config Parametri di configurazione]. Oltre ai parametri di configurazione generali, ogni Algoritmo ha la possibilita' di esporre un proprio insieme di parametri privati, anche questi configurabili con msg=Configure.
+   Imposta i parametri correnti;  attenzione! il salvataggio va effettuato con la {{{msg==Save}}} (vedi sotto).
+   Per i parametri generali vedi [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/Config Parametri di configurazione]. Oltre ai parametri di configurazione generali, ogni Algoritmo ha la possibilita' di esporre un proprio insieme di parametri privati, anche questi configurabili con {{{msg==Configure}}}.
 
- * msg=GetParameters PARAM1 PARAM2 ...
+ {{{msg==GetParameters PARAM1 PARAM2 ...}}} ::
 
    Ritorna il valore dei parametri desiderati
 	
- * msg=Save  <PARAM1=VAL1> <PARAM2=VAL2> ...
+ {{{msg==Save  <PARAM1=VAL1> <PARAM2=VAL2> ...}}} ::
 
-   Rende persistente la configurazione. E' possibile impostare i parametri prima del salvataggio (come la msg=Configure), opzionalmente esprimendo la sequenza di parametri da modificare;
+   Rende persistente la configurazione. E' possibile impostare i parametri prima del salvataggio (come la {{{msg==Configure), opzionalmente esprimendo la sequenza di parametri da modificare;
 
- * msg=GetDataBaseList 
+ {{{msg==GetDataBaseList }}} ::
 
    Ritorna la lista dei database configurati
  
- * msg=GetDataStoreList id=ID_DEL_DATABASE
+ {{{msg==GetDataStoreList id=ID_DEL_DATABASE}}} ::
 
    Ritorna la lista dei raster presenti nel db identificato da ID_DEL_DATABASE
 
- * msg=CreateDemRaster name=NOME_UMANO <dateTime=DATA> w=WIDH h=HEIGHT lt=TIE_POINT res=RESOLUTION_X srid=SRID db=ID_DEL_DB
+ {{{msg=CreateDemRaster name=NOME_UMANO <dateTime=DATA> w=WIDH h=HEIGHT lt=TIE_POINT res=RESOLUTION_X srid=SRID db=ID_DEL_DB}}} ::
 
 Il parametro lt designa la coordinata dele vertice xmin,ymax ossia il punto piu' a nord/ovest del raster.
 La DATA e' nel formato : 
@@ -99,9 +100,9 @@ ritorna un xml del tipo:
 </Response>
 }}}
 
- * msg=DestroyRaster url=RASTER_DA_DISTRUGGERE
+ {{{msg==DestroyRaster url=RASTER_DA_DISTRUGGERE}}} ::
 
- * msg=AddDataStore  id=ID_HINT url=URL_DEL_RASTER_DA_AGGIUNGERE name=NOME_UMANO format=FORMATO 
+ {{{msg==AddDataStore  id=ID_HINT url=URL_DEL_RASTER_DA_AGGIUNGERE name=NOME_UMANO format=FORMATO }}} ::
 
 Esempio:
 {{{
@@ -111,15 +112,15 @@ DataInputs=msg=AddDataStore url=postgres/password__ESCAPE_AT__PG:192.168.211.38:
 RawDataOutput=XMLOutput
 }}}	
 
- * msg=AddDataBase id=ID_HINT url=URL_DEL_RASTER_DA_AGGIUNGERE name=NOME_UMANO format=FORMATO 
+ {{{msg==AddDataBase id=ID_HINT url=URL_DEL_RASTER_DA_AGGIUNGERE name=NOME_UMANO format=FORMATO }}} ::
 
- * msg=Remove id=ID 
+ {{{msg==Remove id=ID }}} ::
 
    Rimozione NON tipizzata di una risorsa, ossia la risorsa identificato da ''id'' viene rimosso senza controlli di tipo;
 
- * msg=RemoveDataStore id=ID
+ {{{msg==RemoveDataStore id=ID}}} ::
 
-   Rimozione di un DataStore raster;
+   Rimozione di un !DataStore raster;
 
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
@@ -128,9 +129,9 @@ DataInputs=msg=removeDataStore id=bolzano_3drf&
 RawDataOutput=XMLOutput
 }}}
 
- * msg=RemoveDataBase id=ID
+ {{{msg==RemoveDataBase id=ID}}} ::
 
-   Rimozione di una risorsa di tipo DataBase;
+   Rimozione di una risorsa di tipo !DataBase;
 
 {{{
 http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
@@ -139,7 +140,7 @@ DataInputs=msg=removeDataBase id=pg_marte&
 RawDataOutput=XMLOutput
 }}}
 
- * msg=RemoveProceduralConfig id=ID
+ {{{msg==RemoveProceduralConfig id=ID}}} ::
 
    Rimozione di una configurazione procedurale;
 
@@ -150,13 +151,13 @@ DataInputs=msg=removeProceduralConfig id=guidonia&
 RawDataOutput=XMLOutput
 }}}
 
- * algo=ID_ALGO msg=.... 
+ {{{algo=ID_ALGO msg=.... }}} ::
     
-   Dispaccia il messaggio di amministrazione all' algo ID_ALGO, ad esempio per il procedurale: algo=ConfigProcView
+   Dispaccia il messaggio di amministrazione all' algo ID_ALGO, ad esempio per il procedurale: {{{algo=ConfigProcView}}}
 
  Esempio:
 
-Si noti che (per la descrizione di ''ConfigProcView'', vedi [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/Administrate#identifierConfigProcView qui]) :
+Si noti che (per la descrizione di ''!ConfigProcView'', vedi [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/Administrate#identifierConfigProcView qui]) :
 
 {{{
 http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute
@@ -174,7 +175,7 @@ http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=
 &rawdataoutput=XMLOutput
 }}}
 
-che restituisce la lista dei datasources configurati nel layer ProceduralTxtLayerConfig.xml
+che restituisce la lista dei datasources configurati nel layer !ProceduralTxtLayerConfig.xml
 
 
 
@@ -182,38 +183,40 @@ che restituisce la lista dei datasources configurati nel layer ProceduralTxtLaye
 
 === Configurazioni ===
 
- * msg=GetConfigList
+ {{{msg==GetConfigList}}} ::
 
   Ritorna la lista delle configurazioni
 
- * msg=Create name=NOME_DESCRITTIVO_DELLA_NUOVA_CONFIGURAZIONE
+ {{{msg==Create name=NOME_DESCRITTIVO_DELLA_NUOVA_CONFIGURAZIONE}}} ::
 
   Ritorna la coppia fileName e tempName da impiegare per le successive operazioni di editing dell configurazione appena creata.
   Il nome descrittivo della configurazione (es: olanda, employ, empoly_with_ways) deve essere specificato.
 
- * msg=Edit id=ID
+ {{{msg==Edit id=ID}}} ::
 
   Ritorna la coppia fileName e tempName da impiegare per le successive operazioni di editing dell configurazione identificata da ID
 
- * msg=Deploy fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING
+ {{{msg==Deploy fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING}}} ::
 
   Effettua il deploy del file editato ''tempName'' sulla configurazione ''fileName''
 
- * msg=Cleanup : cancella i files di editing non modificati da piu' di un'ora.
+ {{{msg==Cleanup}}}:  ::
 
-=== DataBase ===
+  Cancella i files di editing non modificati da piu' di un'ora.
 
- * msg=GetDbs fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
+=== !DataBase ===
 
- * msg=TestDb username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis,OCI,PG}
+ {{{msg==GetDbs fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>}}} ::
+
+ {{{msg==TestDb username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis,OCI,PG} }}} ::
 
   Effettua una tentivo di connessione al db indicato.
 
- * msg=AddDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis,OCI,PG}
+ {{{msg==AddDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis,OCI,PG}  }}} ::
 
- * msg=EditDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis}
+ {{{msg==EditDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis} }}} ::
 
- * msg=RemoveDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING ID=ID_DEL_DATABASE
+ {{{msg==RemoveDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING ID=ID_DEL_DATABASE }}} ::
 
 {{{
 http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
@@ -222,15 +225,15 @@ DataInputs=msg=remove id=new_layer&
 RawDataOutput=XMLOutput
 }}}
 
-=== DataSource ===
- * msg=GetDataSrcs fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
+=== !DataSource ===
+ {{{msg==GetDataSrcs fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>}}} ::
 
- * msg=TestDataSrc  fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x_min,y_min,x_max,y_max> databaseId=<ID_DEL_DATABASE> <attributeFields=ATTRIBUTI_DA_LEGGERE> 
+ {{{msg==TestDataSrc  fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x_min,y_min,x_max,y_max> databaseId=<ID_DEL_DATABASE> <attributeFields=ATTRIBUTI_DA_LEGGERE> }}} ::
  
   Effettua una tentivo di connessione al db indicato da ''databaseId'' e successivamente di interrogazione sul dataSrc indicato.
 
 
- * msg=AddDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING tableName=NOME_DELLA_TABELLA <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x_min,y_min,x_max,y_max> databaseId=<ID_DEL_DATABASE> <attributeFields=ATTRIBUTI_DA_LEGGERE> <ID>=HINT_DELL_ID_DEL_DATASOURCE 
+ {{{msg==AddDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING tableName=NOME_DELLA_TABELLA <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x_min,y_min,x_max,y_max> databaseId=<ID_DEL_DATABASE> <attributeFields=ATTRIBUTI_DA_LEGGERE> <ID>=HINT_DELL_ID_DEL_DATASOURCE }}} ::
     * Attributi specifici dei datasources:
       * tableName=NOME DELLA TABELLA
       * additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME (per una descrizione : [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/ProcTxt#AdditionalFilterStringeiparametridibind vedi qui] )
@@ -240,16 +243,17 @@ RawDataOutput=XMLOutput
       * attributeFields=LISTA COMMA SEPARATED DI ATTRIBUTI DA LEGGERE DALLA TABELLA
       * ID=HINT_DELL_ID_DEL_DATASOURCE
 
- * msg=EditDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x_min,y_min,x_max,y_max> databaseId=<ID_DEL_DATABASE> <attributeField=ATTRIBUTO_1_DA_LEGGERE_DALLA_TABELLA> 
+ {{{msg==EditDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x_min,y_min,x_max,y_max> databaseId=<ID_DEL_DATABASE> <attributeField=ATTRIBUTO_1_DA_LEGGERE_DALLA_TABELLA> }}} ::
  <attributeField=ATTRIBUTO_2_DA_LEGGERE_DALLA_TABELLA> ...... ID=HINT_DELL_ID_DEL_DATASOURCE
 
  
- * msg=RemoveDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING ID=ID_DEL_DATASOURCE
+ {{{msg==RemoveDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING ID=ID_DEL_DATASOURCE}}} ::
 
 
-=== MatMapping ===
+=== !MatMapping ===
 
- * msg=GetMatMappings fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
+ {{{msg==GetMatMappings fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>}}} ::
+ e.g.
 {{{
 http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
 Identifier=Administrate&
@@ -257,7 +261,7 @@ DataInputs=algo=ConfigProcView;msg=GetMatMappings fileName=ProceduralTxtLayerCon
 rawdataoutput=XMLOutput
 }}}
 
- * msg=AddMatMapping fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING id=ID_MAT_MAPPING_DA_CREARE ...
+ {{{msg==AddMatMapping fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING id=ID_MAT_MAPPING_DA_CREARE ...}}} ::
       
    * Attributi specifici
     * Generali:
@@ -290,16 +294,16 @@ rawdataoutput=XMLOutput
 
 
 
- * msg=EditMatMapping fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING id=ID_MAT_MAPPING_IN_EDITING
+ {{{msg==EditMatMapping fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING id=ID_MAT_MAPPING_IN_EDITING}}} ::
       
-           Stessi attributi di msg=AddMatmapping e in piu' il parametro opzionale <oldId=VECCHIO_MATMAPPING_ID> nel caso si voglia cambiare identificativo di un Material Mapping esistente.
+           Stessi attributi di {{{msg=AddMatmapping}}} e in piu' il parametro opzionale <oldId=VECCHIO_MATMAPPING_ID> nel caso si voglia cambiare identificativo di un Material Mapping esistente.
 		
- * msg=RemoveMatMapping fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING id=ID_MAT_MAPPING_IN_EDITING
+ {{{msg==RemoveMatMapping fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING id=ID_MAT_MAPPING_IN_EDITING}}} ::
 
 
 
 
- * msg=getAvailableMaterials <matType=Ways>
+ {{{msg==getAvailableMaterials <matType=Ways> }}} ::
 
            Ritorna un documento xml con gli ID dei materiali associati al tipo richiesto. Se il tipo non e' specificato tutti i materiali vengono ritornati.
 Il nome di ogni nodo definisce il tipo di materiale (Coverage, Vegetation, Buildings, Ways). L'attributo "id" definisce l'id del materiale.
@@ -325,11 +329,11 @@ puo' ritornare:
 }}}
 
 
-=== RasterDataSource ===
+=== !RasterDataSource ===
 
- * msg=GetRasterDataSrcs fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
+ {{{msg==GetRasterDataSrcs fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING> }}} ::
 
-Restituisce la lista dei rasterSource utilizzabili per la definizione dei RasterComposition (vedi sotto).
+Restituisce la lista dei rasterSource utilizzabili per la definizione dei !RasterComposition (vedi sotto).
 
 Es:
 {{{
@@ -346,7 +350,7 @@ DataInputs=msg=GetRasterDataSrcs fileName=E:/DEVEL/ComputingServer/conf/procview
 </Response>
 }}}
 
- * msg=AddRasterDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> url=URL_DEL_DATASOURCE_DA_IMPIEGARE
+ {{{msg==AddRasterDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> url=URL_DEL_DATASOURCE_DA_IMPIEGARE }}} ::
 
 es:
 
@@ -363,17 +367,17 @@ DataInputs=msg=AddRasterDataSrc fileName=E:/DEVEL/ComputingServer/conf/procview/
 </Response>
 }}}
 
- * msg=EditRasterDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> url=<URL_DEL_DATASOURCE_DA_IMPIEGARE>
+ {{{msg==EditRasterDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> url=<URL_DEL_DATASOURCE_DA_IMPIEGARE> }}} ::
  
- * msg=RemoveRasterDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING ID=ID_DEL_DATASOURCE
+ {{{msg==RemoveRasterDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING ID=ID_DEL_DATASOURCE }}} ::
 
 
-=== RasterComposition ===
+=== !RasterComposition ===
 
- * msg=GetRasterCompositions fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
+ {{{msg==GetRasterCompositions fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING> }}} ::
 
 Restituisce l'insieme dei raster composition definiti nel progetto.
-Un RasterComposition definisce la sequenza di rasterizzazione dei rastersource da impiegare nello shading. 
+Un !RasterComposition definisce la sequenza di rasterizzazione dei rastersource da impiegare nello shading. 
 Possono essere presenti piu' raster compositions nel progetto.
 
 Es:
@@ -392,7 +396,7 @@ DataInputs=msg=GetRasterCompositions fileName=E:/DEVEL/ComputingServer/conf/proc
 </Response>
 }}}
 
- * msg=AddRasterComposition fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> rasterSrcIds=<sequenza_ordinata_di_rasteDataSrc>
+ {{{msg==AddRasterComposition fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> rasterSrcIds=<sequenza_ordinata_di_rasteDataSrc> }}} ::
 
 Il parametro ''rasterSrcIds'' definisce la sequenza dei rastersource DEM da rasterizzare per lo shading.
 
@@ -410,7 +414,7 @@ DataInputs=msg=AddRasterComposition fileName=E:/DEVEL/ComputingServer/conf/procv
 </Response>
 }}}
 
- * msg=UpdateRasterComposition fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> rasterSrcIds=sequenza_ordinata_di_rasteDataSrc id=rasterComposition_0
+ {{{msg=UpdateRasterComposition fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING name=<NOME_DESCRITTIVO> rasterSrcIds=sequenza_ordinata_di_rasteDataSrc id=rasterComposition_0}}} ::
 
  es:
 
@@ -430,13 +434,13 @@ DataInputs=msg=UpdateRasterComposition fileName=E:/DEVEL/ComputingServer/conf/pr
 </Response>
 }}}
 
- * msg=RemoveRasterComposition fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING ID=ID_RASTER_COMPOSITION
+ {{{msg==RemoveRasterComposition fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING ID=ID_RASTER_COMPOSITION }}} ::
 
 Elimina il raster Composition indicato da ''ID''.
 
 === Shading ===
 
- * msg=GetDemShading fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
+ {{{msg==GetDemShading fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING> }}} ::
 
 Ritorna la descrizione dello shading se presente. Altrimenti ritorna un nodo XML <Response> vuoto.
 
@@ -454,7 +458,7 @@ Es:
 </Response>
 }}}
 
- * msg=SetDemShading fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING rasterCompositionId=ID_RASTER_COMPOSITION_DA_USARE_PER_LO_SHADING elevationDeg=ELEVATION_DEG verticalExaggeration=VERTICAL_EXAGERATION ambient=AMBIENT
+ {{{msg==SetDemShading fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING rasterCompositionId=ID_RASTER_COMPOSITION_DA_USARE_PER_LO_SHADING elevationDeg=ELEVATION_DEG verticalExaggeration=VERTICAL_EXAGERATION ambient=AMBIENT }}} ::
 
  note: 
  ''ambient'' : compreso tra 0 e 1; ''verticalExaggeration'' : numero positivo; 
@@ -472,7 +476,7 @@ DataInputs=msg=SetDemShading  fileName=D:/DEVEL/ComputingServer/conf/procview/ve
 </Response>
 }}}
 
- * msg=RemoveDemShading fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING rasterCompositionId=ID_RASTER_COMPOSITION
+ {{{msg==RemoveDemShading fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING rasterCompositionId=ID_RASTER_COMPOSITION }}} ::
 
 Es:
 {{{
@@ -482,9 +486,9 @@ rawdataoutput=XMLOutput&
 DataInputs=msg=RemoveDemShading fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml
 }}}
 
-=== BackGround Color ===
+=== !BackGround Color ===
 
- * msg=GetBackgroundColor fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
+ {{{msg==GetBackgroundColor fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING> }}} ::
 Restituisce lo stato del colore di sfondo nel formato comma-separated R,G,B,A
 
 Es:
@@ -501,7 +505,7 @@ DataInputs=msg=GetBackgroundColor fileName=D:/DEVEL/ComputingServer/conf/procvie
 </Response>
 }}}
 
- * msg=SetBackgroundColor fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING color=R,G,B,A
+ {{{msg==SetBackgroundColor fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING color=R,G,B,A }}} ::
 
 Imposta lo stato del colore di sfondo nel formato comma-separated R,G,B,A e ritorna lo stato corrente.
 Es:
@@ -520,11 +524,11 @@ DataInputs=msg=SetBackgroundColor fileName=D:/DEVEL/ComputingServer/conf/procvie
 }}}
 
 
-=== DropShadowLight ===
+=== !DropShadowLight ===
 
- * msg=GetDropShadowLight fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
+ {{{msg==GetDropShadowLight fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING> }}} ::
 
-Ritorna lo stato DropShadowLight (configurazione del disegno delle ombre di edifici e alberi). 
+Ritorna lo stato !DropShadowLight (configurazione del disegno delle ombre di edifici e alberi). 
 
 Es:
 
@@ -541,7 +545,7 @@ DataInputs=msg=GetDropShadowLight fileName=D:/DEVEL/ComputingServer/conf/procvie
 </Response>
 }}}
 
- * msg=SetDropShadowLight <ambient=AMBIENT> <lightDirection=VETTORE_DIREZIONE_DELLA_LUCE>
+ {{{msg==SetDropShadowLight <ambient=AMBIENT> <lightDirection=VETTORE_DIREZIONE_DELLA_LUCE> }}} ::
 
  note: ''ambient'' e ''lightDirection'' sono opzionali, ma almeno uno dei due deve essere presente; ''lightDirection'' e' il vettore 3d della direzione della luce, nel formato 3 coordinate comma-separated.
 
@@ -575,6 +579,5 @@ GRAVITY : 2 Missing "RasterSource" child node in "RasterComposition" node (Raste
    </MessageLog>
 </Response>
 }}}
-
 
 
