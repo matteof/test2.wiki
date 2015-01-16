@@ -483,7 +483,7 @@ DataInputs=msg=RemoveDemShading fileName=D:/DEVEL/ComputingServer/conf/procview/
 === BackGround Color ===
 
  * msg=GetBackgroundColor fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
-Restituisce lo stato del colore di sfondo nel formato (R,G,B,A)
+Restituisce lo stato del colore di sfondo nel formato comma-separated R,G,B,A
 
 Es:
 {{{
@@ -540,7 +540,7 @@ DataInputs=msg=GetDropShadowLight fileName=D:/DEVEL/ComputingServer/conf/procvie
 
  * msg=SetDropShadowLight <ambient=AMBIENT> <lightDirection=VETTORE_DIREZIONE_DDELLA_LUCE>
 
- note: ''ambient'' e lightDirection sono opzionali
+ note: ''ambient'' e ''lightDirection'' sono opzionali, ma almeno uno dei due deve essere presente; ''lightDirection'' e' il vettore 3d della direzione della luce, ne lformato 3 coordinate comma-separated
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ConfigProcView&
 rawdataoutput=XMLOutput&
