@@ -229,17 +229,17 @@ RawDataOutput=XMLOutput
  
   Effettua una tentivo di connessione al db indicato da ''databaseId'' e successivamente di interrogazione sul dataSrc indicato.
 
- * msg=AddDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING tableName=NOME_DELLA_TABELLA <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x1,y1,x2,y2> databaseId=<ID_DEL_DATABASE> <attributeFields=ATTRIBUTI_DA_LEGGERE> <ID>=HINT_DELL_ID_DEL_DATASOURCE 
+ * msg=AddDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING tableName=NOME_DELLA_TABELLA <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x_min,y_min,x_max,y_max> databaseId=<ID_DEL_DATABASE> <attributeFields=ATTRIBUTI_DA_LEGGERE> <ID>=HINT_DELL_ID_DEL_DATASOURCE 
     * Attributi specifici dei datasources:
       * tableName=NOME DELLA TABELLA
       * additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME
       * filterString=STRINGA_DI_FILTRAGGIO
-      * maxBound=x1,y1,x2,y2
+      * maxBound=x_min,y_min,x_max,y_max
       * databaseId=ID_DEL_DATABASE
       * attributeFields=LISTA COMMA SEPARATED DI ATTRIBUTI DA LEGGERE DALLA TABELLA
       * ID=HINT_DELL_ID_DEL_DATASOURCE
 
- * msg=EditDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x1,y1,x2,y2> databaseId=<ID_DEL_DATABASE> <attributeField=ATTRIBUTO_1_DA_LEGGERE_DALLA_TABELLA> 
+ * msg=EditDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x_min,y_min,x_max,y_max> databaseId=<ID_DEL_DATABASE> <attributeField=ATTRIBUTO_1_DA_LEGGERE_DALLA_TABELLA> 
  <attributeField=ATTRIBUTO_2_DA_LEGGERE_DALLA_TABELLA> ...... ID=HINT_DELL_ID_DEL_DATASOURCE
 
  
@@ -574,5 +574,6 @@ GRAVITY : 2 Missing "RasterSource" child node in "RasterComposition" node (Raste
    </MessageLog>
 </Response>
 }}}
+
 
 
