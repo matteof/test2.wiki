@@ -502,7 +502,7 @@ DataInputs=msg=GetBackgroundColor fileName=D:/DEVEL/ComputingServer/conf/procvie
 
  * msg=SetBackgroundColor fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING color=R,G,B,A
 
-Imposta lo stato del colore di sfondo nel formato (R,G,B,A) e ritorna lo stato.
+Imposta lo stato del colore di sfondo nel formato comma-separated R,G,B,A e ritorna lo stato corrente.
 Es:
 
 {{{
