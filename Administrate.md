@@ -476,7 +476,7 @@ DataInputs=msg=SetDemShading  fileName=D:/DEVEL/ComputingServer/conf/procview/ve
 </Response>
 }}}
 
- {{{msg==RemoveDemShading fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING rasterCompositionId=ID_RASTER_COMPOSITION }}} ::
+ {{{msg==RemoveDemShading fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING }}} ::
 
 Es:
 {{{
