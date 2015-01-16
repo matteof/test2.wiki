@@ -440,7 +440,10 @@ Elimina il raster Composition indicato da ''ID''.
 Ritorna la descrizione dello shading se presente. Altrimenti ritorna un nodo XML vuoto.
 
 {{{
-http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ConfigProcView&rawdataoutput=XMLOutput&DataInputs=msg=GetDemShading fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml
+http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
+Identifier=ConfigProcView&
+rawdataoutput=XMLOutput&
+DataInputs=msg=GetDemShading fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml
 }}}
 
 Es:
@@ -522,7 +525,9 @@ DataInputs=msg=GetDropShadowLight fileName=D:/DEVEL/ComputingServer/conf/procvie
 
  * msg=SetDropShadowLight
 {{{
-http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ConfigProcView&rawdataoutput=XMLOutput&DataInputs=msg=SetDropShadowLight fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml ambient=.5 lightDirection=-1,1,1.4
+http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ConfigProcView&
+rawdataoutput=XMLOutput&
+DataInputs=msg=SetDropShadowLight fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml ambient=.5 lightDirection=-1,1,1.4
 }}}
 
 {{{
