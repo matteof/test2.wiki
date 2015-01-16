@@ -523,7 +523,9 @@ DataInputs=msg=GetDropShadowLight fileName=D:/DEVEL/ComputingServer/conf/procvie
 </Response>
 }}}
 
- * msg=SetDropShadowLight
+ * msg=SetDropShadowLight <ambient=AMBIENT> <lightDirection=VETTORE_DIREZIONE_DDELLA_LUCE>
+
+ note: ''ambient'' e lightDirection sono opzionali
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ConfigProcView&
 rawdataoutput=XMLOutput&
