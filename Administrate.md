@@ -269,11 +269,11 @@ rawdataoutput=XMLOutput
 		* rotationMode=none,fixed,maxLenSegm,maxLengthSegment,random
 		* seedMode=global,local,random
 	* Vegetation:
-		* distance=
-		* varDistance=
+		* distance=DX,DY
+		* varDistance=VARIANCE_X,VARIANCE_Y
 	* Buildings:
-		* distance=
-		* varDistance=
+		* distance=DX,DY
+		* varDistance=VARIANCE_X,VARIANCE_Y
 	* Ways:
 		* wayPriority
 		* oneWayField
