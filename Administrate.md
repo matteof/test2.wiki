@@ -229,10 +229,11 @@ RawDataOutput=XMLOutput
  
   Effettua una tentivo di connessione al db indicato da ''databaseId'' e successivamente di interrogazione sul dataSrc indicato.
 
+
  * msg=AddDataSrc fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING tableName=NOME_DELLA_TABELLA <additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME>  <filterString=STRINGA_DI_FILTRAGGIO> <maxBound=x_min,y_min,x_max,y_max> databaseId=<ID_DEL_DATABASE> <attributeFields=ATTRIBUTI_DA_LEGGERE> <ID>=HINT_DELL_ID_DEL_DATASOURCE 
     * Attributi specifici dei datasources:
       * tableName=NOME DELLA TABELLA
-      * additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME
+      * additionalFilterString=STRINGA_DI_FILTRAGGIO_AGGIUNTIVA_PER_I_PARAMETRI_RUNTIME (per una descrizione : [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/ProcTxt#AdditionalFilterStringeiparametridibind vedi qui] )
       * filterString=STRINGA_DI_FILTRAGGIO
       * maxBound=x_min,y_min,x_max,y_max
       * databaseId=ID_DEL_DATABASE
