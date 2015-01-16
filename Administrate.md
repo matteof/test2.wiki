@@ -437,7 +437,7 @@ Elimina il raster Composition indicato da ''ID''.
 
  * msg=GetDemShading fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
 
-Ritorna la descrizione dello shading se presente. Altrimenti ritorna un nodo XML vuoto.
+Ritorna la descrizione dello shading se presente. Altrimenti ritorna un nodo XML <Response> vuoto.
 
 {{{
 http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
