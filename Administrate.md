@@ -482,7 +482,10 @@ DataInputs=msg=RemoveDemShading fileName=D:/DEVEL/ComputingServer/conf/procview/
 
 === BackGround Color ===
 
- * msg=GetBackgroundColor 
+ * msg=GetBackgroundColor fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>
+Restituisce lo stato del colore di sfondo nel formato (R,G,B,A)
+
+Es:
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
 Identifier=ConfigProcView&
@@ -490,7 +493,17 @@ rawdataoutput=XMLOutput&
 DataInputs=msg=GetBackgroundColor fileName=D:/DEVEL/ComputingServer/conf/procview/vector/ProceduralTxtLayerConfig_olanda.xml tempName=D:/DEVEL/ComputingServer/cache/89185824_682128458_procview_config.xml
 }}}
 
- * msg=SetBackgroundColor
+{{{
+<Response>
+<BackgroundColor>100,200,33,1</BackgroundColor>
+</Response>
+}}}
+
+ * msg=SetBackgroundColor fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING color=R,G,B,A
+
+Imposta lo stato del colore di sfondo nel formato (R,G,B,A) e ritorna lo stato.
+Es:
+
 {{{
 http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
 Identifier=ConfigProcView&
