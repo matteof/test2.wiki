@@ -13,7 +13,7 @@ Associata ad ogni curve di livello e' presenet anche l'altezza di tale curva.
 === Parametri ===
 
  * source: identificativo della DEM su cui effettuare il calcolo;
- * bbox: (opzionale) poligono di input in formato wkt;
+ * bbox: (opzionale) rettangolo in formato XMIN,YMIN,XMAX,YMAX;
  * x: (opzionale) ascissa del centro dell'area di interesse;
  * y:(opzionale) ordinata del centro dell'area di interesse;
  * maxrange: (opzionale) raggio dell'area di interesse;
@@ -24,6 +24,7 @@ Associata ad ogni curve di livello e' presenet anche l'altezza di tale curva.
  * constantInterval (opzionale): decide se calcolare le curve di livello usando (zmin,zmax,interval) oppure il vettore heights;
  * resolution (opzionale) : definisce il livello di risoluzione a cui si vuole effettuare il calcolo;
  * format: formato (opzionale) in cui si desidera la risposta (plain/text e' il default).
+ * tolerance: tolleranza da usare nell semplificazione (default: 2m)
 
 L'area di calcolo puo' essere indicata nei due modi alternativi:
 
@@ -67,6 +68,22 @@ Calcolo della regione della DEM di Bolzano la cui altezza e' compresa tra tra 50
 
 === Parametri ===
 
+ * source: identificativo della DEM su cui effettuare il calcolo;
+ * bbox: (opzionale) rettangolo in formato XMIN,YMIN,XMAX,YMAX;
+ * x: (opzionale) ascissa del centro dell'area di interesse;
+ * y:(opzionale) ordinata del centro dell'area di interesse;
+ * maxrange: (opzionale) raggio dell'area di interesse;
+ * zmin: (opzionale) altezza minima per il calcolo;
+ * zmax: (opzionale) altezza massima per il calcolo;
+ * resolution (opzionale) : definisce il livello di risoluzione a cui si vuole effettuare il calcolo;
+ * format: formato (opzionale) in cui si desidera la risposta (plain/text e' il default).
+ * tolerance: tolleranza da usare nell semplificazione (default: 2m)
+
+L'area di calcolo puo' essere indicata nei due modi alternativi:
+
+ * bbox
+ * x,y,maxrange
+
 === Esempi ===
 
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcHeightAreas&&DataInputs=x=678686.25;y=5142427.25;source=bolzano_3drf;maxRange=100000;zmin=500;zmax=1000;resolution=100;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
@@ -96,11 +113,30 @@ Data una regione rettangolare di una DEM, '''CalcHeightArea ''' calcola le regio
 [[Image(CalcSlopeAreas.jpg)]]
 Calcolo della regione della DEM di Bolzano la cui pendenza locale e' superiore ai 30 gradi.
 
-http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcSlopeAreas&&DataInputs=x=678686.25;y=5142427.25;source=bolzano_3drf;maxRange=40000;slopemin=30;slopemax=90;resolution=100;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
-
 === Parametri ===
 
+ * source: identificativo della DEM su cui effettuare il calcolo;
+ * bbox: (opzionale) rettangolo in formato XMIN,YMIN,XMAX,YMAX;
+ * x: (opzionale) ascissa del centro dell'area di interesse;
+ * y:(opzionale) ordinata del centro dell'area di interesse;
+ * maxrange: (opzionale) raggio dell'area di interesse;
+ * slopemin: pendenza minima in gradi;
+ * slopemax: (opzionale) pendenza massima in gradi;
+ * resolution (opzionale) : definisce il livello di risoluzione a cui si vuole effettuare il calcolo;
+ * format: formato (opzionale) in cui si desidera la risposta (plain/text e' il default).
+ * tolerance: tolleranza da usare nell semplificazione (default: 2m)
+
+L'area di calcolo puo' essere indicata nei due modi alternativi:
+
+ * bbox
+ * x,y,maxrange
+
 === Esempi ===
+
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcSlopeAreas&&DataInputs=x=678686.25;y=5142427.25;source=bolzano_3drf;maxRange=40000;slopemin=30;slopemax=90;resolution=100;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
+
+
 
 = Funzioni di misurazione della dem mediate su poligono =
 
