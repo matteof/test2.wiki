@@ -1,7 +1,6 @@
-= Funzioni di misurazione della dem mediate su poligono =
-
 [[TOC]]
 
+= Funzioni di misurazione della dem mediate su poligono =
 
 == GetAverageZ ==
 
