@@ -6,7 +6,8 @@ Data una regione rettangolare di una DEM, '''CalcContours''' calcola le curve di
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcContours&&DataInputs=x=673886.25;y=5153307.25;source=bolzano;maxRange=10000;zmin=0;interval=100;zmax=1000;resolution=32;format=plain&RawDataOutput=wktgeometry
 
 le curve di livello vengono ritornate in forma vettoriale nei formati geojson e plain text.
-
+=== Parametri ===
+=== Esempi ===
 Format plain/text
 {{{
 LINESTRING (667300.0 5156521.9095747713,667318.80180931557 5156501.0,667300.63178125629 5156441.0,667280.0 5156437.8766988982,667260.0 5156440.8516711006,667261.68005909806 5156461.0,667274.58877862839 5156501.0,667280.0 5156509.1096985871,667300.0 5156521.9095747713)	900.000000
@@ -26,6 +27,8 @@ Data una regione rettangolare di una DEM, '''CalcHeightArea ''' calcola le regio
 
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcContours&&DataInputs=x=673886.25;y=5153307.25;source=bolzano;maxRange=10000;zmin=0;interval=100;zmax=1000;resolution=32;format=plain&RawDataOutput=wktgeometry
 
+=== Parametri ===
+=== Esempi ===
 
 Format plain/text
 {{{
@@ -37,6 +40,8 @@ Format application/json
 
 == CalcSlopeArea ==
 
+=== Parametri ===
+=== Esempi ===
 
 = Funzioni di misurazione della dem mediate su poligono =
 
