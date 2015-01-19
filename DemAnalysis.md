@@ -61,6 +61,8 @@ Format application/json
 Data una regione rettangolare di una DEM, '''CalcHeightArea ''' calcola le regioni poligonali della dem comprese tra due due altezze.
 
 [[Image(CalcSlopeAreas.jpg)]]
+Calcolo della regione della DEM di Bolzano la cui pendenza locale e' superiore ai 30 gradi.
+
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcSlopeAreas&&DataInputs=x=678686.25;y=5142427.25;source=bolzano_3drf;maxRange=40000;slopemin=30;slopemax=90;resolution=100;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
 
 === Parametri ===
