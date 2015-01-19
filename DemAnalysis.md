@@ -1,10 +1,39 @@
 [[TOC]]
 
 == CalcContours ==
+Data una regione rettangolare di una DEM, '''CalcContours''' calcola le curve di livello comprese tra due altezze ad intervalli prefissati, oppure su un insieme definito.
 
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcContours&&DataInputs=x=673886.25;y=5153307.25;source=bolzano;maxRange=10000;zmin=0;interval=100;zmax=1000;resolution=32;format=plain&RawDataOutput=wktgeometry
 
+le curve di livello vengono ritornate in forma vettoriale nei formati geojson e plain text.
+
+Format plain/text
+{{{
+LINESTRING (667300.0 5156521.9095747713,667318.80180931557 5156501.0,667300.63178125629 5156441.0,667280.0 5156437.8766988982,667260.0 5156440.8516711006,667261.68005909806 5156461.0,667274.58877862839 5156501.0,667280.0 5156509.1096985871,667300.0 5156521.9095747713)	900.000000
+...
+}}}
+
+Format application/json
+
+{{{
+{ "type": "Feature", "geometry":{ "type": "LineString", "coordinates": [ [ 664105.76383798372, 5163361.0 ], [ 664104.21843527467, 5163321.0 ], [ 664088.37259309308, 5163221.0 ], [ 664080.35336400499, 5163121.0 ], [ 664089.28808106366, 5163061.0 ], [ 664100.0, 5163013.8505976731 ], [ 664120.0, 5162994.5207488481 ], [ 664140.0, 5163013.1751312325 ], [ 664160.0, 5163049.6762749022 ], ... [ 670767.17024685873, 5152961.0 ] ] },"property": {"height":"600.000000"} }
+....
+}}}
+
 == CalcHeightArea ==
+
+Data una regione rettangolare di una DEM, '''CalcHeightArea ''' calcola le regioni poligonali della dem comprese tra due due altezze.
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcContours&&DataInputs=x=673886.25;y=5153307.25;source=bolzano;maxRange=10000;zmin=0;interval=100;zmax=1000;resolution=32;format=plain&RawDataOutput=wktgeometry
+
+
+Format plain/text
+{{{
+LINESTRING (667300.0 5156521.9095747713,667318.80180931557 5156501.0,667300.63178125629 5156441.0,667280.0 5156437.8766988982,667260.0 5156440.8516711006,667261.68005909806 5156461.0,667274.58877862839 5156501.0,667280.0 5156509.1096985871,667300.0 5156521.9095747713)	900.000000
+...
+}}}
+
+Format application/json
 
 == CalcSlopeArea ==
 
