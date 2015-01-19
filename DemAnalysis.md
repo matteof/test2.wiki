@@ -61,9 +61,10 @@ Format application/json
 
 Data una regione rettangolare di una DEM, '''CalcHeightArea ''' calcola le regioni poligonali della dem comprese tra due due altezze.
 
-http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcContours&&DataInputs=x=673886.25;y=5153307.25;source=bolzano;maxRange=10000;zmin=0;interval=100;zmax=1000;resolution=32;format=plain&RawDataOutput=wktgeometry
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcSlopeAreas&&DataInputs=x=678686.25;y=5142427.25;source=bolzano_3drf;maxRange=40000;slopemin=30;slopemax=90;resolution=100;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
 
 === Parametri ===
+
 === Esempi ===
 
 = Funzioni di misurazione della dem mediate su poligono =
