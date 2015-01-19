@@ -29,10 +29,12 @@ Format application/json
 
 Data una regione rettangolare di una DEM, '''CalcHeightArea ''' calcola le regioni poligonali della dem comprese tra due due altezze.
 
-http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcContours&&DataInputs=x=673886.25;y=5153307.25;source=bolzano;maxRange=10000;zmin=0;interval=100;zmax=1000;resolution=32;format=plain&RawDataOutput=wktgeometry
-
+[[Image(calcheightareas.jpg)]]
 === Parametri ===
 === Esempi ===
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcContours&&DataInputs=x=673886.25;y=5153307.25;source=bolzano;maxRange=10000;zmin=0;interval=100;zmax=1000;resolution=32;format=plain&RawDataOutput=wktgeometry
+
 
 Format plain/text
 {{{
@@ -43,6 +45,11 @@ LINESTRING (667300.0 5156521.9095747713,667318.80180931557 5156501.0,667300.6317
 Format application/json
 
 == CalcSlopeArea ==
+
+
+Data una regione rettangolare di una DEM, '''CalcHeightArea ''' calcola le regioni poligonali della dem comprese tra due due altezze.
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcContours&&DataInputs=x=673886.25;y=5153307.25;source=bolzano;maxRange=10000;zmin=0;interval=100;zmax=1000;resolution=32;format=plain&RawDataOutput=wktgeometry
 
 === Parametri ===
 === Esempi ===
