@@ -11,6 +11,30 @@ Le curve di livello vengono ritornate in forma vettoriale nei formati geojson e 
 Associata ad ogni curve di livello e' presenet anche l'altezza di tale curva.
 
 === Parametri ===
+
+ * source: identificativo della DEM su cui effettuare il calcolo;
+ * bbox: (opzionale) poligono di input in formato wkt;
+ * x: (opzionale) ascissa del centro dell'area di interesse;
+ * y:(opzionale) ordinata del centro dell'area di interesse;
+ * maxrange: (opzionale) raggio dell'area di interesse;
+ * zmin: (opzionale) altezza minima per il calcolo dell curve di livello;
+ * zmax: (opzionale) altezza massima per il calcolo dell curve di livello;
+ * interval: (opzionale) intervallo di altezza per il calcolo dell curve di livello;
+ * heights: vettore di altezze da impiegare per il calcolo dell curve di livello;
+ * constantInterval (opzionale): decide se calcolare le curve di livello usando (zmin,zmax,interval) oppure il vettore heights;
+ * resolution (opzionale) : definisce il livello di risoluzione a cui si vuole effettuare il calcolo;
+ * format: formato (opzionale) in cui si desidera la risposta (plain/text e' il default).
+
+L'area di calcolo puo' essere indicata nei due modi alternativi:
+
+ * bbox
+ * x,y,maxrange
+
+Le altezze da impiegare per il calcolo possono essere definite nei due modi alternativi:
+
+ * zmin, zmax, interval
+ * heights
+
 === Esempi ===
 Format plain/text
 {{{
