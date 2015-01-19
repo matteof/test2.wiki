@@ -30,19 +30,30 @@ Format application/json
 Data una regione rettangolare di una DEM, '''CalcHeightArea ''' calcola le regioni poligonali della dem comprese tra due due altezze.
 
 [[Image(calcheightareas.jpg)]]
+
 === Parametri ===
+
 === Esempi ===
 
-http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcContours&&DataInputs=x=673886.25;y=5153307.25;source=bolzano;maxRange=10000;zmin=0;interval=100;zmax=1000;resolution=32;format=plain&RawDataOutput=wktgeometry
-
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcHeightAreas&&DataInputs=x=678686.25;y=5142427.25;source=bolzano_3drf;maxRange=100000;zmin=500;zmax=1000;resolution=100;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
 
 Format plain/text
+
 {{{
-LINESTRING (667300.0 5156521.9095747713,667318.80180931557 5156501.0,667300.63178125629 5156441.0,667280.0 5156437.8766988982,667260.0 5156440.8516711006,667261.68005909806 5156461.0,667274.58877862839 5156501.0,667280.0 5156509.1096985871,667300.0 5156521.9095747713)	900.000000
-...
+MULTIPOLYGON (((676121.27592134732 5152991.0 0,676070.0 5153006.8660392659 0, ... )))
+1935621856.507723
 }}}
 
+
 Format application/json
+
+{{{
+{"geom": "MULTIPOLYGON (((676121.27592134732 5152991.0 0,676070.0 5153006.8660392659 0,
+675990.0 5153037.7288010688...
+...,774387.53025998827 5137631.0 0,774451.34958701849 5137711.0 0,774491.25476040191 5137791.0 0,774516.06901592261 5137871.0 0
+
+ "area": "1935621856.507723"}
+}}}
 
 == CalcSlopeArea ==
 
