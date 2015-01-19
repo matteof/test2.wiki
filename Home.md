@@ -51,6 +51,12 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:DemAnalysis#LineOfSightTest " > Visibilita' tra due posizioni. "] ''new! ''
 
+[wiki:DemAnalysis#CalcContours" > Calcolo delle curve di livello su DEM"] ''new! ''
+
+[wiki:DemAnalysis#CalcHeightArea" > Calcolo della parte di DEM di altezza compresa in un intervallo. "] ''new! ''
+
+[wiki:DemAnalysis#CalcSlopeArea" > Calcolo della parte di DEM di pendenza compresa in un intervallo. "] ''new! ''
+
 [wiki:DemAnalysis#CalcStats " > Calcolo di statistiche sulla DEM. "] ''new! ''
 
 [wiki:Administrate " > Amministrazione "] ''new! ''
