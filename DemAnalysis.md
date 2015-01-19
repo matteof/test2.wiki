@@ -27,9 +27,10 @@ Format application/json
 
 == CalcHeightArea ==
 
-Data una regione rettangolare di una DEM, '''CalcHeightArea ''' calcola le regioni poligonali della dem comprese tra due due altezze.
+Data una regione rettangolare di una DEM, '''CalcHeightArea''' calcola le regioni poligonali della dem comprese tra due due altezze.
 
-[[Image(calcheightareas.jpg)]]
+[[Image(CalcHeightAreas.jpg)]]
+Calcolo della regione della DEM di Bolzano la cui altezza e' compresa tra tra 500m e 1000 m.
 
 === Parametri ===
 
