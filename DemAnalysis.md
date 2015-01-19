@@ -1,5 +1,14 @@
 [[TOC]]
 
+== CalcContours ==
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcContours&&DataInputs=x=673886.25;y=5153307.25;source=bolzano;maxRange=10000;zmin=0;interval=100;zmax=1000;resolution=32;format=plain&RawDataOutput=wktgeometry
+
+== CalcHeightArea ==
+
+== CalcSlopeArea ==
+
+
 = Funzioni di misurazione della dem mediate su poligono =
 
 == GetAverageZ ==
@@ -205,3 +214,4 @@ ritorna il seguente documento json:
   "area": "630822912.00" , 
   "coveredAreaPercentage": "100" }
 }}}
+
