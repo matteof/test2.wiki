@@ -3,6 +3,8 @@
 == CalcContours ==
 Data una regione rettangolare di una DEM, '''CalcContours''' calcola le curve di livello comprese tra due altezze ad intervalli prefissati, oppure su un insieme definito.
 
+[[Image(isolines.jpg)]]
+
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcContours&&DataInputs=x=673886.25;y=5153307.25;source=bolzano;maxRange=10000;zmin=0;interval=100;zmax=1000;resolution=32;format=plain&RawDataOutput=wktgeometry
 
 Le curve di livello vengono ritornate in forma vettoriale nei formati geojson e plain text.
