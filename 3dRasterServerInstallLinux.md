@@ -204,7 +204,7 @@ Per la configurazione del processo !GetProcViewMap si veda [http://www.geoflyer.
 [[BR]][[BR]]
 
 == Programma di test ==
- * Accedere all'applicativo web di test [http://localhost:8080/DbMAP_CsWps/]  
+ * Accedere all'applicativo web di test [http://www.geoflyer.it/stoc3/DbMAP_CsWps/]  
 
 
 [[BR]][[BR]]
