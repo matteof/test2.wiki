@@ -66,7 +66,7 @@ Data una regione rettangolare di una DEM, '''CalcHeightArea''' calcola le region
 [[Image(CalcHeightAreas.jpg)]]
 Calcolo della regione della DEM di Bolzano la cui altezza e' compresa tra tra 500m e 1000 m.
 
-[[Image(areas_polygon.jpg]]
+[[Image(areas_polygon.jpg)]]
 Calcolo della regione della DEM di Bolzano la cui altezza e' compresa tra tra 0m e 400 m all'interno di un polygon in input.
 
 === Parametri ===
