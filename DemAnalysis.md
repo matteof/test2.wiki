@@ -91,6 +91,15 @@ L'area di calcolo puo' essere indicata nei due modi alternativi:
 
 === Esempi ===
 
+==== CalcHeightAreas con poligono in input ====
+
+Format plain/json
+
+http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcHeightAreas&&DataInputs=polygon=POLYGON((667806.25%205153307.25,%20683806.25%205158107.25,%20689246.25%205147227.25,%20688926.25%205138587.25,%20671646.25%205139867.25,%20673246.25%205146907.25,%20667806.25%205153307.25));source=bolzano;zmin=0;zmax=400;resolution=64;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
+
+
+==== CalcHeightAreas con rettabgolo in input ====
+
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcHeightAreas&&DataInputs=x=678686.25;y=5142427.25;source=bolzano_3drf;maxRange=100000;zmin=500;zmax=1000;resolution=100;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
 
 Format plain/text
