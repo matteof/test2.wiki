@@ -61,13 +61,13 @@ Format application/geojson
 
 == CalcHeightArea ==
 
-Data una regione rettangolare di una DEM, '''CalcHeightArea''' calcola le regioni poligonali della dem comprese tra due due altezze.
+Data una regione rettangolare di una DEM, '''CalcHeightArea''' calcola le regioni poligonali della dem comprese tra due altezze.
 
 [[Image(CalcHeightAreas.jpg)]]
 Calcolo della regione della DEM di Bolzano la cui altezza e' compresa tra tra 500m e 1000 m.
 
 [[Image(areas_polygon.jpg)]]
-Calcolo della regione della DEM di Bolzano la cui altezza e' compresa tra tra 0m e 400 m all'interno di un polygon in input.
+Calcolo della regione della DEM di Bolzano la cui altezza e' compresa tra tra 0m e 400 m all'interno di un poligono in input (in rosso)
 
 === Parametri ===
 
@@ -98,7 +98,7 @@ Format plain/json
 http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcHeightAreas&&DataInputs=polygon=POLYGON((667806.25%205153307.25,%20683806.25%205158107.25,%20689246.25%205147227.25,%20688926.25%205138587.25,%20671646.25%205139867.25,%20673246.25%205146907.25,%20667806.25%205153307.25));source=bolzano;zmin=0;zmax=400;resolution=64;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
 
 
-==== CalcHeightAreas con rettabgolo in input ====
+==== CalcHeightAreas con rettangolo in input ====
 
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcHeightAreas&&DataInputs=x=678686.25;y=5142427.25;source=bolzano_3drf;maxRange=100000;zmin=500;zmax=1000;resolution=100;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
 
@@ -122,7 +122,7 @@ Format application/json
 
 == CalcSlopeArea ==
 
-Data una regione rettangolare di una DEM, '''CalcHeightArea ''' calcola le regioni poligonali della dem comprese tra due due altezze.
+Data una regione rettangolare di una DEM, '''CalcHeightArea ''' calcola le regioni poligonali della dem comprese tra due pendenze.
 
 [[Image(CalcSlopeAreas.jpg)]]
 Calcolo della regione della DEM di Bolzano la cui pendenza locale e' superiore ai 30 gradi.
@@ -147,8 +147,21 @@ L'area di calcolo puo' essere indicata nei due modi alternativi:
  * bbox
  * x,y,maxrange
 
+[[Image(slope_areas_polygon.jpg)]]
+
+Calcolo della regione della DEM di Bolzano la cui pendenza locale e' compresa tra 3 e 5 gradi all'interno del poligono in input (in rosso).
+
+
 === Esempi ===
 
+==== CalcSlopeAreas con rettangolo in input ====
+
+Format application/json
+
+http://www.geoflyer.it/stoc3:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcSlopeAreas&&DataInputs=polygon=POLYGON%28%28667806.25%205153307.25,%20683806.25%205158107.25,%20689246.25%205147227.25,%20688926.25%205138587.25,%20671646.25%205139867.25,%20673246.25%205146907.25,%20667806.25%205153307.25%29%29;source=bolzano;slopemin=0;slopemax=3;resolution=64;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
+
+
+==== CalcSlopeAreas con poligono in input ====
 
 http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=CalcSlopeAreas&&DataInputs=x=678686.25;y=5142427.25;source=bolzano_3drf;maxRange=40000;slopemin=30;slopemax=90;resolution=100;dateTime=2014,9,15,0,0,0;format=json&RawDataOutput=wktgeometry
 
