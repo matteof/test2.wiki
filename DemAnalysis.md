@@ -66,9 +66,13 @@ Data una regione rettangolare di una DEM, '''CalcHeightArea''' calcola le region
 [[Image(CalcHeightAreas.jpg)]]
 Calcolo della regione della DEM di Bolzano la cui altezza e' compresa tra tra 500m e 1000 m.
 
+[[Image(areas_polygon.jpg]]
+Calcolo della regione della DEM di Bolzano la cui altezza e' compresa tra tra 0m e 400 m all'interno di un polygon in input.
+
 === Parametri ===
 
  * source: identificativo della DEM su cui effettuare il calcolo;
+ * polygon:(opzionale) poligono in formato WKT, definisce l'area su cui effettuare il calcolo;
  * bbox: (opzionale) rettangolo in formato XMIN,YMIN,XMAX,YMAX;
  * x: (opzionale) ascissa del centro dell'area di interesse;
  * y:(opzionale) ordinata del centro dell'area di interesse;
@@ -81,6 +85,7 @@ Calcolo della regione della DEM di Bolzano la cui altezza e' compresa tra tra 50
 
 L'area di calcolo puo' essere indicata nei due modi alternativi:
 
+ * polygon
  * bbox
  * x,y,maxrange
 
@@ -116,6 +121,7 @@ Calcolo della regione della DEM di Bolzano la cui pendenza locale e' superiore a
 === Parametri ===
 
  * source: identificativo della DEM su cui effettuare il calcolo;
+ * polygon:(opzionale) poligono in formato WKT, definisce l'area su cui effettuare il calcolo;
  * bbox: (opzionale) rettangolo in formato XMIN,YMIN,XMAX,YMAX;
  * x: (opzionale) ascissa del centro dell'area di interesse;
  * y:(opzionale) ordinata del centro dell'area di interesse;
@@ -128,6 +134,7 @@ Calcolo della regione della DEM di Bolzano la cui pendenza locale e' superiore a
 
 L'area di calcolo puo' essere indicata nei due modi alternativi:
 
+ * polygon
  * bbox
  * x,y,maxrange
 
