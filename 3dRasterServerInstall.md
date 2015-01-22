@@ -11,7 +11,7 @@ Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.i
  I pacchetti non sono ancora nel nostro sistema di rilasci con versionamento (apprelease), perché la versione è preliminare. In futuro saranno spostati.
 
 === Librerie ===
- * DLL 3D Raster Server (1.3.0) Versioni Linux 64, Win 64/32. Nuove funzioni: curve di livello; calcolo area compresa in un range di altezze; calcolo area con pendenza compresa in un range di pendenze; disegno dello shading della DEM nella visualizzaione procedurale; API per l'amministrazione del Computing Server e del sottosistema procedurale.
+ * DLL 3D Raster Server (1.3.0) Versioni Linux 64, Win 64/32. Nuove funzioni: curve di livello; calcolo area compresa in un range di altezze; calcolo area con pendenza compresa in un range di pendenze; disegno dello shading della DEM nella visualizzazione procedurale; API per l'amministrazione del Computing Server e del sottosistema procedurale.
 
   [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.0_win32.rar DLL 3D Raster Server (1.3.0) Windows 32 bit].
 
