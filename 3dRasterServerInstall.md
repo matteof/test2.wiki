@@ -42,7 +42,7 @@ Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.i
 === Servlet ===
 
 versione 1.3.0
- * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.3.0.rar 3D Raster Servlet ] : applicazione Web per l'amministrazione del Computing Server e del sottosistema procedurale. Nuova funzionalita' di upload "trasparente" ai processi WPS.
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.3.0.rar 3D Raster Servlet ] : applicazione Web per l'amministrazione del Computing Server e del sottosistema procedurale. 
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.3.0.rar Applicativo client web 1.3.0] : area della porzione della DEM a quota compresa in intervallo; area della porzione della DEM a pendenza compresa in intervallo; curve di livello.
 
 versione 1.2.1
