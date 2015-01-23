@@ -69,6 +69,8 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 Questa sezione contiene documentazione di design del progetto '''Computing Server''' e di tutte le librerie che lo compongono. [[BR]]
 
+[[Image(sdk.png)]]
+
 - [wiki:MinutesOfMeetings "> Minutes of Meetings"]
 
 - [wiki:GeoRasterLib "> GeoRasterLib"]: contiene documenti di design e altra documentazione utile per la libreria !GeoRasterLib e le relative librerie di supporto (!RasterLib, !ProjectionLib). 
