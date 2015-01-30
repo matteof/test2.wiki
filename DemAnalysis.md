@@ -291,7 +291,7 @@ L’algoritmo e’ eseguito in un processo separato.
 * source: identificativo della DEM su cui effettuare il calcolo;
 * x: ascissa del punto di vista;
 * y: ordinata del punto di vista;
-* w: larghezza dell'immagine;
+* w: larghezza dell'immagine in pixel;
 * maxRange: distanza massima a partire dal punto di vista entro la quale si vuole effettuare il calcolo;
 * format: in cui si desidera la risposta: png, tiff (georiferita);
 
