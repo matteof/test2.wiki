@@ -2,16 +2,16 @@
 [[TOC(heading="Table of Contents")]]
 [[BR]]
 
-In questa pagina e' illustrata l' installazione per la versione Linux Centos 6.5 a 64 bit.
+In questa pagina e' illustrata l'installazione per la versione Linux Centos 6.5 a 64 bit.
 
 Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall si veda qui]
 
 == Pacchetti da scaricare ==
 
 === Librerie ===
- * 3D Raster Server (1.2.1) Versione Linux 64:
+ * 3D Raster Server (1.X.0) Versione Linux 64:
 
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.2.1_linux64.rar DLL 3D Raster Server (1.2.1) Linux 64 bit] 
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.X.0_linux64.rar DLL 3D Raster Server (1.X.0) Linux 64 bit] 
 
  * IPP
 
@@ -19,13 +19,13 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
 
  * libreria di connessione a Oracle Instant Client.
 
- * Altre librerie : Postgresql, cairo ( da installre con yum install )
+ * Altre librerie : Postgresql, cairo ( da installare con yum install )
   
 === Servlet ===
 
 versione 1.2.1 ( e' la minima versione da impiegare su linux ):
- * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.2.1.rar 3D Raster Servlet ] : aggiunto supporto piattaforma per linux.
- * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.2.1.rar Applicativo client web 1.2.1] : per le feature presenti [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall#Servlet si veda qui.]
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.X.1.rar 3D Raster Servlet ] : aggiunto supporto piattaforma per linux.
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.X.1.rar Applicativo client web 1.X.1] : per le feature presenti [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall#Servlet si veda qui.]
 
 === Database ===
  * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format.backup "Dal repository SVN"]
