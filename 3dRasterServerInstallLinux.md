@@ -71,39 +71,47 @@ Se necessario impostare manualmentte la variabile LD_LIBRARY_PATH (come descrito
 
 Si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' i .so del !ComputingServer.
 
+=== Installazione Tomcat ===
+Prerequisiti
+ * '''Java jdk1.6.0_26'''
+ * '''Tomcat''' >= 7.0.11 
 
 
-=== Variabili di ambiente ===
 
-==== CS_DLL_DIR ====
-Impostare la variabile d'ambiente CS_DLL_DIR in modo che punti alla cartella che contiene le librerie dinamiche del Computing Server:
-{{{
+== Variabili di ambiente ==
+
+* Impostare la variabile d'ambiente CS_DLL_DIR in modo che punti alla cartella che contiene le librerie dinamiche del Computing Server:
+ {{{
 export CS_DLL_DIR=/opt/ComputingServer/lib
 }}}
 
-==== LD_LIBRARY_PATH ====
-La variabile d'ambiente LD_LIBRARY_PATH deve contenere il percorso della cartella $CS_DLL_DIR, oltre alle sue sottocartelle contenenti librerie dinamiche ausiliarie.
-Essa deve includere anche il path per raggiungere le librerie IPP.[[BR]] 
-Per esempio: 
-{{{
+* La variabile d'ambiente LD_LIBRARY_PATH deve contenere il percorso della cartella $CS_DLL_DIR, oltre alle  sue sottocartelle contenenti librerie dinamiche ausiliarie.
+ Essa deve includere anche il path per raggiungere le librerie IPP.[[BR]] 
+ Per esempio: 
+ {{{
 export LD_LIBRARY_PATH=$CS_DLL_DIR:$CS_DLL_DIR/drivers/:$CS_DLL_DIR/algos/:$CS_DLL_DIR/gdal_plugins/
 :/opt/intel/composer_xe_2011_sp1/lib/intel64/:/opt/intel/ipp/lib/intel64/:/usr/lib64
 }}}
 
-==== LD_RUN_PATH ====
-La variabile d'ambiente LD_PRELOAD deve essere impostata come segue:
+* La variabile d'ambiente LD_PRELOAD deve essere impostata come segue:
 
-{{{
+ {{{
 export LD_RUN_PATH=$CS_DLL_DIR:/opt/intel/ipp/lib/intel64/:/opt/intel/composer_xe_2011_sp1/lib/intel64/
 }}}
 
-==== LD_PRELOAD ====
-La variabile d'ambiente LD_PRELOAD deve essere impostata come segue:
+* La variabile d'ambiente LD_PRELOAD deve essere impostata come segue:
 
-{{{
+ {{{
 export LD_PRELOAD=$CS_DLL_DIR/libtiff.so:$CS_DLL_DIR/libgeotiff.so:$CS_DLL_DIR/libopencv_core.so
 :$CS_DLL_DIR/libgdal.so:$CS_DLL_DIR/libopencv_imgproc.so:$CS_DLL_DIR/libRasterEdit_dbg.so
 :$CS_DLL_DIR/gdal_plugins/ogr_OCI.so
+}}}
+
+
+* La variabile d'ambiente AFFINITY deve essere impostata come segue:
+
+{{{
+KMP_AFFINITY=none
 }}}
 
 
@@ -149,10 +157,7 @@ cd /home/devel/Tomcat_7.0.11/bin/
 
 [[BR]][[BR]]
 
-== Installazione Tomcat ==
-Prerequisiti
- * '''Java jdk1.6.0_26'''
- * '''Tomcat''' >= 7.0.11 
+
 
 Si noti che il computing server correntemente ha necessita' di almeno 256 MB per cache in memoria, e circa 200 MB per il procedurale.
 
