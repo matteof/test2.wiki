@@ -78,7 +78,7 @@ Prerequisiti
 
 
 
-== Variabili di ambiente ==
+== Variabili d'ambiente ==
 
 * Impostare la variabile d'ambiente CS_DLL_DIR in modo che punti alla cartella che contiene le librerie dinamiche del Computing Server:
  {{{
@@ -93,24 +93,20 @@ export LD_LIBRARY_PATH=$CS_DLL_DIR:$CS_DLL_DIR/drivers/:$CS_DLL_DIR/algos/:$CS_D
 :/opt/intel/composer_xe_2011_sp1/lib/intel64/:/opt/intel/ipp/lib/intel64/:/usr/lib64
 }}}
 
-* La variabile d'ambiente LD_PRELOAD deve essere impostata come segue:
-
+* La variabile d'ambiente LD_LD_RUN_PATH deve essere impostata come segue:
  {{{
 export LD_RUN_PATH=$CS_DLL_DIR:/opt/intel/ipp/lib/intel64/:/opt/intel/composer_xe_2011_sp1/lib/intel64/
 }}}
 
 * La variabile d'ambiente LD_PRELOAD deve essere impostata come segue:
-
  {{{
 export LD_PRELOAD=$CS_DLL_DIR/libtiff.so:$CS_DLL_DIR/libgeotiff.so:$CS_DLL_DIR/libopencv_core.so
 :$CS_DLL_DIR/libgdal.so:$CS_DLL_DIR/libopencv_imgproc.so:$CS_DLL_DIR/libRasterEdit_dbg.so
 :$CS_DLL_DIR/gdal_plugins/ogr_OCI.so
 }}}
 
-
 * La variabile d'ambiente AFFINITY deve essere impostata come segue:
-
-{{{
+ {{{
 KMP_AFFINITY=none
 }}}
 
