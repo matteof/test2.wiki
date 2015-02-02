@@ -82,21 +82,31 @@ export CS_DLL_DIR=/opt/ComputingServer/lib
 }}}
 
 ==== LD_LIBRARY_PATH ====
+La variabile d'ambiente LD_LIBRARY_PATH deve contenere il percorso della cartella $CS_DLL_DIR, oltre alle sue sottocartelle contenenti librerie dinamiche ausiliarie.
+Essa deve includere anche il path per raggiungere le librerie IPP.[[BR]] 
+Per esempio: 
+{{{
+export LD_LIBRARY_PATH=$CS_DLL_DIR:$CS_DLL_DIR/drivers/:$CS_DLL_DIR/algos/:$CS_DLL_DIR/gdal_plugins/
+:/opt/intel/composer_xe_2011_sp1/lib/intel64/:/opt/intel/ipp/lib/intel64/:/usr/lib64
+}}}
 
-La variabile d'ambiente LD_LIBRARY_PATH deve contenere il percorso della cartella $CS_DLL_DIR 
-Esso deve includere anche il path per raggiungere le librerie di connessione a Oracle e le librerie IPP.
-Inoltre i .so ausiliari potranno trovarsi indifferentemente oltre che nelle directory del LD_LIBRARY_PATH anche in:
+==== LD_RUN_PATH ====
+La variabile d'ambiente LD_PRELOAD deve essere impostata come segue:
 
-* ComputingServer
-* ComputingServer/algos
-* ComputingServer/drivers
+{{{
+export LD_RUN_PATH=$CS_DLL_DIR:/opt/intel/ipp/lib/intel64/:/opt/intel/composer_xe_2011_sp1/lib/intel64/
+}}}
 
 ==== LD_PRELOAD ====
 La variabile d'ambiente LD_PRELOAD deve essere impostata come segue:
 
 {{{
-export LD_PRELOAD=$CS_DLL_DIR/lib/libopencv_core.so:$CS_DLL_DIR/libgdal.so:$CS_DLL_DIR/libopencv_imgproc.so:$CS_DLL_DIR/drivers/ogr_OCI.so:$CS_DLL_DIR/algos/libDemAlgos.so
+export LD_PRELOAD=$CS_DLL_DIR/libtiff.so:$CS_DLL_DIR/libgeotiff.so:$CS_DLL_DIR/libopencv_core.so
+:$CS_DLL_DIR/libgdal.so:$CS_DLL_DIR/libopencv_imgproc.so:$CS_DLL_DIR/libRasterEdit_dbg.so
+:$CS_DLL_DIR/gdal_plugins/ogr_OCI.so
 }}}
+
+
 
 ==== Script di esempio per far partire Tomcat+ComputingServer ====
 
