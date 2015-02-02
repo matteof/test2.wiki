@@ -6,7 +6,7 @@ In questa pagina e' illustrata l'installazione per la versione Linux Centos 6.5 
 
 Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall si veda qui]
 
-== Pacchetti da scaricare ==
+== Pacchetti da Scaricare ==
 
 === Librerie ===
  * 3D Raster Server (1.X.0) Versione Linux 64:
@@ -17,8 +17,6 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
 
    [http://www.geoflyer.it/abaco/3drasterserver/ipp7_linux64_redist.rar  ipp7 linux64 redist]
 
- * libreria di connessione a Oracle Instant Client.
-
  * Altre librerie : Postgresql, cairo ( da installare con yum install )
   
 === Servlet ===
@@ -27,66 +25,43 @@ versione 1.2.1 ( e' la minima versione da impiegare su linux ):
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.X.1.rar 3D Raster Servlet ] : aggiunto supporto piattaforma per linux.
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.X.1.rar Applicativo client web 1.X.1] : per le feature presenti [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall#Servlet si veda qui.]
 
-=== Database ===
- * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format.backup "Dal repository SVN"]
- * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/ "Documentazione formato"]
+=== Pacchetti Opzionali ===
 
-=== Dati di esempio ===
- * [http://www.geoflyer.it/abaco/3drasterserver/Dem_Toscana_32m.rar "DEM Toscana 32m"] (dati riservati)
- * [http://www.geoflyer.it/abaco/3drasterserver/procedural_txt_sample.rar "Visualizzazione procedurale: dati vettoriali classificati del territorio del comune di Empoli"] Per l'importazione si veda [wiki:ProcTxt generazione procedurale delle textures]
+ * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format_.backup "Prototipo di Database di tipo "Raster Format""]  - broken link ([source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/ "Documentazione formato"])
+ * Dem di esempio [http://www.geoflyer.it/abaco/3drasterserver/test/input/dem_toscana_32m.rar "DEM Toscana 32m"] (dati riservati)
+ * [http://www.geoflyer.it/abaco/3drasterserver/procedural_txt_sample.rar "Dati vettoriali classificati del territorio del comune di Empoli"]. Utili per la visualizzazione procedurale. Per l'importazione dei dati in un database si veda [wiki:ProcTxt generazione procedurale delle textures]
  
 [[BR]][[BR]]
 
-== Prerequisiti di sistema == 
+== Installazione == 
 
-=== Cartella del ComputingServer e CS_DLL_DIR ===
- * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
- Supponiamo sia {{{/opt/ComputingServer/}}}
+=== Cartella del !ComputingServer ===
+ * Definire una cartella home che ospiti il 3D Raster Server.[[BR]] 
+ Supponiamo sia {{{/opt/ComputingServer/}}}[[BR]]
 
- * Impostare la  variabile di ambiente CS_DLL_DIR che punti a tale cartella:
-
-{{{
-export CS_DLL_DIR=/opt/ComputingServer/
-}}}
-
- * Scompattare in tale cartella il pacchetto " DLL 3D Raster Server"
-L'albero  sara' il seguente:
+ * Scompattare in tale cartella il pacchetto "DLL 3D Raster Server". Al termine, l'albero delle cartelle sara' il seguente:
 {{{
 /opt/ComputingServer/
-                    /lib
-                    /algos
-                    /drivers
-                    /grass-7.1
                     /cache
-                    /nad
+                    /conf
+                         /grass
+                         /procview
+                    /csv
+                    /import
+                    /lib
+                         /algos
+                         /drivers
+                         /gdal_plugins
+                         /GRASS_GIS_7.1
 }}}
-
 
 === IPP ===
-Ci si aspetta che dopo l'installazione di IPP la variabile LD_LIBRARY_PATH contenga anche le directory delle dll di IPP, del tipo : 
+Installare la libreria IPP. Alternativamente, se si vuole evitare di installare IPP, un pacchetto rar contenente soltanto i .so di IPP per linux puo' essere scaricato [http://www.geoflyer.it/abaco/3drasterserver/ipp7_linux64_redist.rar qui.]
 
+Ci si aspetta che dopo l'installazione di IPP la variabile LD_LIBRARY_PATH contenga anche le directory delle dll di IPP, del tipo: 
  * /opt/intel/composerxe-2011/lib/intel64
  * /opt/intel/ipp/lib/intel64
-
-Alternativamente, se si vuole evitare di installare IPP, un pacchetto rar contenente soltanto i .so di IPP per linux puo' essere scaricato [http://www.geoflyer.it/abaco/3drasterserver/ipp7_linux64_redist.rar qui.]
-
-=== Librerie per la connessione a Oracle ===
-Per l'accesso a Oracle sono necessarie (vanno scaricati a parte)
-
-{{{
-libclntsh.so
-libclntshcore.so
-libipc1.so
-libmql1.so
-libnnz12.so
-libociei.so
-libocijdbc12.so
-libons.so
-liboramysql12.so
-}}}
-
-Esse devono essere raggiungibili dal dynamic linker  ad esempio aggiungendo la cartella che le contiene alla variabile di ambiente
-LD_LIBRARY_PATH
+Se necessario impostare manualmentte la variabile LD_LIBRARY_PATH (come descrito piu' avanti).
 
 === Librerie di terze parti ===
 
@@ -94,16 +69,21 @@ LD_LIBRARY_PATH
 
 * Installare le librerie Cairo (per la visualizzazione procedurale) :yum install libcairo
 
-Si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' i .so del ComputingServer.
+Si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' i .so del !ComputingServer.
+
+
 
 === Variabili di ambiente ===
 
-====  CS_DLL_DIR ====
-Come sopravisto va impostata in modo che punti alla directory che contiene il ComputingServer.
+==== CS_DLL_DIR ====
+Impostare la variabile d'ambiente CS_DLL_DIR in modo che punti alla cartella che contiene le librerie dinamiche del Computing Server:
+{{{
+export CS_DLL_DIR=/opt/ComputingServer/lib
+}}}
 
 ==== LD_LIBRARY_PATH ====
 
-La variabile d'ambiente LD_LIBRARY_PATH deve contenere il percorso della cartella home $CS_DLL_DIR e $CS_DLL_DIR/lib
+La variabile d'ambiente LD_LIBRARY_PATH deve contenere il percorso della cartella $CS_DLL_DIR 
 Esso deve includere anche il path per raggiungere le librerie di connessione a Oracle e le librerie IPP.
 Inoltre i .so ausiliari potranno trovarsi indifferentemente oltre che nelle directory del LD_LIBRARY_PATH anche in:
 
