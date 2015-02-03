@@ -120,6 +120,8 @@ KMP_AFFINITY=none
 
 [[BR]]
  
+
+== Avviare Tomcat ==
 === Script di esempio per far partire Tomcat + !ComputingServer ===
 
 Facendo l'ipotesi che la directory del !ComputingServer sia /opt/ComputingServer e che IPP sia installata in /opt/intel/, uno script che puo' essere usato per far partire Tomcat + !ComputingServer si trova [source:"/branches/ComputingServer_18.06.12/docs/Sample scripts/linux64-gcc4.4/400 EXEC_Tomcat.sh" "qui"]
