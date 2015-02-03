@@ -77,11 +77,7 @@ Prerequisiti
  * '''Java jdk1.6.0_26'''
  * '''Tomcat''' >= 7.0.11 
 
-=== Configurazione Tomcat ===
-Modifiche effettuate su Tomcat per il deploy:
- * Cartella "bin": aggiunto uno start.sh con indicazione delle cartelle JAVA_HOME (oppure JRE_HOME) e CS_DLL_DIR: [attachment:start.sh]
- * Modificati gli attributi delle cartelle "work" e "webapps": tolto solo lettura, e acconsentito accesso/controllo a tutti gli utenti.
-
+Se necessario impostare la variabile d'ambiente JAVA_HOME (oppure JRE_HOME)
 Con $CATALINA_HOME indichiamo la directory di installazione di Tomcat
 
 [[BR]]
