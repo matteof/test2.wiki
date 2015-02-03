@@ -28,7 +28,7 @@ versione 1.2.1 ( e' la minima versione da impiegare su linux ):
 
 === Dati di esempio ===
 
- * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format_.backup "Prototipo di Database di tipo "Raster Format""]  - broken link ([source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/ "Documentazione formato"])
+ * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format-postgis-1.5.backup "Prototipo di Database di tipo "Raster Format""] ([source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/ "Documentazione formato"])
  * Dem di esempio [http://www.geoflyer.it/abaco/3drasterserver/test/input/dem_toscana_32m.rar "DEM Toscana 32m"] (dati riservati)
  * [http://www.geoflyer.it/abaco/3drasterserver/procedural_txt_sample.rar "Dati vettoriali classificati del territorio del comune di Empoli"]. Utili per la visualizzazione procedurale. Per l'importazione dei dati in un database si veda [wiki:ProcTxt generazione procedurale delle textures]
  
@@ -134,7 +134,7 @@ Si noti che il computing server correntemente ha necessita' di almeno 256 MB per
 
 === Deploy della 3D Raster Servlet ===
 
- * Effettuare il deploy dal [http://localhost:8080/manager/html "Manager"] (broken link)
+ * Effettuare il deploy dal [http://localhost:8080/manager/html "Manager"] 
  * Installare WAR "3D Raster Servlet" (vedi link precedente)
  * In caso di problemi di Cross Domain Scripting vedi [wiki:CsProcessletIntoDegreeTre#ProblemidiCrossdomainscripting XDS]
 
