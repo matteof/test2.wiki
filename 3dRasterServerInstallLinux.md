@@ -1,10 +1,11 @@
 = Installare 3D Raster Server su Linux =
 [[TOC(heading="Table of Contents")]]
-[[BR]]
 
 In questa pagina e' illustrata l'installazione per la versione Linux Centos 6.5 a 64 bit.
 
 Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall si veda qui]
+
+[[BR]]
 
 == Pacchetti da Scaricare ==
 
@@ -31,9 +32,9 @@ versione 1.2.1 ( e' la minima versione da impiegare su linux ):
  * Dem di esempio [http://www.geoflyer.it/abaco/3drasterserver/test/input/dem_toscana_32m.rar "DEM Toscana 32m"] (dati riservati)
  * [http://www.geoflyer.it/abaco/3drasterserver/procedural_txt_sample.rar "Dati vettoriali classificati del territorio del comune di Empoli"]. Utili per la visualizzazione procedurale. Per l'importazione dei dati in un database si veda [wiki:ProcTxt generazione procedurale delle textures]
  
-[[BR]][[BR]]
+[[BR]]
 
-== Installazione == 
+== Installazione Pacchetti == 
 
 === Cartella del !ComputingServer ===
  * Definire una cartella home che ospiti il 3D Raster Server.[[BR]] 
@@ -83,6 +84,7 @@ Modifiche effettuate su Tomcat per il deploy:
 
 Con $CATALINA_HOME indichiamo la directory di installazione di Tomcat
 
+[[BR]]
 
 == Variabili d'ambiente ==
 
@@ -116,62 +118,21 @@ export LD_PRELOAD=$CS_DLL_DIR/libtiff.so:$CS_DLL_DIR/libgeotiff.so:$CS_DLL_DIR/l
 KMP_AFFINITY=none
 }}}
 
+[[BR]]
+ 
+=== Script di esempio per far partire Tomcat + !ComputingServer ===
 
-
-==== Script di esempio per far partire Tomcat+ComputingServer ====
-
-Si supporra' che la directory del ComputingServer sia
-{{{
-CS_DLL_DIR=/opt/ComputingServer
-}}}
-In questo esempio i .so (vanno scaricati a parte) di accesso a oracle sono stati posti in $CS_DLL_DIR/OCI/so
-
-Inoltre si assumera' che IPP sia installata in /opt/intel/, pertanto andranno aggiunte le cartell:
-
-{{{
-/opt/intel/composer_xe_2011_sp1/lib/intel64/
-/opt/intel/ipp/lib/intel64/
-}}}
-
-Uno script che puo' essere usato per far partire Tomcat+ComputingServer e' il seguente:
-{{{
-#!/bin/sh
-
-export KMP_AFFINITY=none
-export CS_BASE_DIR=/opt/ComputingServer
-
-export CS_DLL_DIR=$CS_BASE_DIR/
-#export CS_DisableCleanup=1
-
-#logging
-export CS_REQUEST_LOG_FILE=/home/devel/cs.log
-
-#dylink
-export LD_RUN_PATH=$CS_DLL_DIR/lib:/opt/intel/ipp/lib/intel64/:/opt/intel/composer_xe_2011_sp1/lib/intel64/
-export LD_LIBRARY_PATH=$CS_DLL_DIR/lib:$CS_DLL_DIR:$CS_DLL_DIR/drivers/:$CS_DLL_DIR/OCI/so/:$CS_DLL_DIR/algos/:/opt/intel/composer_xe_2011_sp1/lib/intel64/:/opt/intel/ipp/lib/intel64/:/usr/lib64
-export LD_PRELOAD=$CS_DLL_DIR/lib/libopencv_core.so:$CS_DLL_DIR/lib/libgdal.so:/$CS_DLL_DIR/lib/libopencv_imgproc.so:$CS_DLL_DIR/drivers/ogr_OCI.so:$CS_DLL_DIR/algos/libDemAlgos.so
-
-#start di tomcat
-cd /home/devel/Tomcat_7.0.11/bin/
-./catalina.sh run
-
-}}}
-
-[[BR]][[BR]]
-
-
+Facendo l'ipotesi che la directory del !ComputingServer sia /opt/ComputingServer e che IPP sia installata in /opt/intel/, uno script che puo' essere usato per far partire Tomcat + !ComputingServer si trova [source:"/branches/ComputingServer_18.06.12/docs/Sample scripts/linux64-gcc4.4/400 EXEC_Tomcat.sh" "qui"]
 
 Si noti che il computing server correntemente ha necessita' di almeno 256 MB per cache in memoria, e circa 200 MB per il procedurale.
-
-
-
+ 
 [[BR]][[BR]]
 
 == Deploy su Tomcat ==
 
 === Deploy della 3D Raster Servlet ===
 
- * Effettuare il deploy dal [http://localhost:8080/manager/html "Manager"]
+ * Effettuare il deploy dal [http://localhost:8080/manager/html "Manager"] (broken link)
  * Installare WAR "3D Raster Servlet" (vedi link precedente)
  * In caso di problemi di Cross Domain Scripting vedi [wiki:CsProcessletIntoDegreeTre#ProblemidiCrossdomainscripting XDS]
 
@@ -180,7 +141,6 @@ Si noti che il computing server correntemente ha necessita' di almeno 256 MB per
  * Configurare oppurtunamente l'indirizzo di test.
 
 [[BR]][[BR]]
-
 
 == Importare 3D Rasters ==
 
