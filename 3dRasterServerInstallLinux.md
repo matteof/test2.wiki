@@ -129,7 +129,7 @@ Si noti che il computing server correntemente ha necessita' di almeno 256 MB per
 
 === Deploy della 3D Raster Servlet ===
 
- * Effettuare il deploy dal [http://localhost:8080/manager/html "Manager"] 
+ * Effettuare il deploy dalla pagina "Manager" di Tomcat, i.e.: {{{http://localhost:8080/manager/html}}}
  * Installare WAR "3D Raster Servlet" (vedi link precedente)
  * In caso di problemi di Cross Domain Scripting vedi [wiki:CsProcessletIntoDegreeTre#ProblemidiCrossdomainscripting XDS]
 
