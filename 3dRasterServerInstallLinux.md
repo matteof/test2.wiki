@@ -124,7 +124,7 @@ KMP_AFFINITY=none
 == Avviare Tomcat ==
 === Script di esempio per far partire Tomcat + !ComputingServer ===
 
-Facendo l'ipotesi che la directory del !ComputingServer sia /opt/ComputingServer e che IPP sia installata in /opt/intel/, uno script che puo' essere usato per far partire Tomcat+!ComputingServer si trova [source:"/branches/ComputingServer_18.06.12/docs/Sample scripts/linux64-gcc4.4/400 EXEC_Tomcat.sh" "qui"]
+Facendo l'ipotesi che la directory del !ComputingServer sia /opt/ComputingServer e che IPP sia installata in /opt/intel/, uno script che puo' essere usato per far partire Tomcat+!ComputingServer si trova [source:"/branches/ComputingServer_18.06.12/docs/Sample scripts/linux64-gcc4.4/400 EXEC_Tomcat.sh" "qui"].
 
 Si noti che il computing server correntemente ha necessita' di almeno 256 MB per cache in memoria, e circa 200 MB per il procedurale.
  
