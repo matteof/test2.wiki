@@ -77,8 +77,7 @@ Prerequisiti
  * '''Java jdk1.6.0_26'''
  * '''Tomcat''' >= 7.0.11 
 
-Se necessario impostare la variabile d'ambiente JAVA_HOME (oppure JRE_HOME)
-Con $CATALINA_HOME indichiamo la directory di installazione di Tomcat
+Se necessario, impostare la variabile d'ambiente JAVA_HOME (oppure JRE_HOME).
 
 [[BR]]
 
