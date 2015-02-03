@@ -101,7 +101,7 @@ export LD_LIBRARY_PATH=$CS_DLL_DIR:$CS_DLL_DIR/drivers/:$CS_DLL_DIR/algos/:$CS_D
 :/opt/intel/composer_xe_2011_sp1/lib/intel64/:/opt/intel/ipp/lib/intel64/:/usr/lib64
 }}}
 
-* La variabile d'ambiente LD_LD_RUN_PATH deve essere impostata come segue:
+* La variabile d'ambiente LD_RUN_PATH deve essere impostata come segue:
  {{{
 export LD_RUN_PATH=$CS_DLL_DIR:/opt/intel/ipp/lib/intel64/:/opt/intel/composer_xe_2011_sp1/lib/intel64/
 }}}
