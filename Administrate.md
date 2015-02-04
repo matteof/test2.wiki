@@ -150,9 +150,9 @@ DataInputs=msg=removeProceduralConfig id=guidonia&
 RawDataOutput=XMLOutput
 }}}
 
- {{{algo=ID_ALGO msg=.... }}} ::
+ {{{algo=ID_ALGO;msg=.... }}} ::
     
-   Dispaccia il messaggio di amministrazione all' algo ID_ALGO, ad esempio per il procedurale: {{{algo=ConfigProcView}}}
+   Dispaccia il messaggio di amministrazione all' algo identificato dal parametro WPS ID_ALGO, ad esempio per il sottosistema procedurale: {{{algo=ConfigProcView}}}
 
  Esempio:
 
