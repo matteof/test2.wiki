@@ -144,7 +144,6 @@ RawDataOutput=XMLOutput
   Rimozione di una configurazione procedurale.
   Il parametro opzionale CAN_REVERT indica se la rimozione debba provocare la distruzione del file xml di configurazione associato:
   se specificato E vale uno dei seguenti valori: '''0''', '''false''', '''no'''  la rimozione implica la distruzione del file xml.
-  Altrimenti il file xml non viene distrutto fino a che le modifiche non vengono rese persistenti.
 
 {{{
 http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
