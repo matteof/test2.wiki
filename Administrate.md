@@ -107,7 +107,11 @@ DataInputs=msg=AddDataStore url=postgres/password__ESCAPE_AT__PG:192.168.211.38:
 RawDataOutput=XMLOutput
 }}}	
 
- {{{msg=AddDataBase id=ID_HINT url=URL_DEL_RASTER_DA_AGGIUNGERE name=NOME_UMANO format=FORMATO }}} ::
+ {{{msg=AddDataBase <id=ID_HINT> url=URL_DEL_RASTER_DA_AGGIUNGERE name=NOME_UMANO format=FORMATO }}} ::
+
+Aggiunge la definizione di un database identificato dal aparemtro ''url''.
+Il parametro ''name'' serve a fornire una descrizione antropomorfa.
+Il parametro ''format'' indica il tipo di driver da impiegare per accedere al database.
 
  {{{msg=Remove id=ID }}} ::
 
