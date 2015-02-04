@@ -170,7 +170,7 @@ http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=
 
 che restituisce la lista dei datasources configurati nel layer !ProceduralTxtLayerConfig.xml
 
-{{{msg=DownloadSupportSoftwareConf}}} ::
+ {{{msg=DownloadSupportSoftwareConf}}}  ::
 
   Ritorna l'XML della configurazione del software di supporto.
 
