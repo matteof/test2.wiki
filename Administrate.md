@@ -257,6 +257,31 @@ non risulta necessario specificare il parametro WPS ''inputFile'', il quale sara
     </wps:Execute>
 
 }}}
+
+
+ {{{msg=DownloadMaterialsConf}}} ::
+
+  Ritorna lo ZIP della directory rsrc che contiene le risorse per la definizione dei materiali.
+
+ {{{msg=UploadMaterialsConf}}}  ::
+
+  Sostituisce la directory rsrc che contiene le risorse per la definizione dei materiali con l'archivio ZIP ( che deve contenere la directory rsrc ) indicato dal parametro WPS ''inputFile'' o uploadato come payload POST (vedi msg=UploadVectorConf per dettagli)
+{{{
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+        <wps:Execute service="WPS" version="1.0.0" xmlns:wps="http://www.opengis.net/wps/1.0.0" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_request.xsd">
+            <ows:Identifier>ConfigProcView</ows:Identifier>
+            <wps:DataInputs>
+            <wps:Input>
+                <ows:Identifier>msg</ows:Identifier>
+                <wps:Data>
+                    <wps:LiteralData>UploadMaterialsConf</wps:LiteralData>
+                </wps:Data>
+            </wps:Input>
+        </wps:DataInputs>
+    </wps:Execute>
+
+}}}
+
 === !DataBase ===
 
  {{{msg=GetDbs fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>}}} ::
