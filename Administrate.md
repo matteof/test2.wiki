@@ -205,7 +205,7 @@ che restituisce la lista dei datasources configurati nel layer !ProceduralTxtLay
 
   Sostituisce la configurazione identificata da ID con l'XML definito dal parametro WPS ''inputFile'' (concatenato con semi-colon al parametro msg=...). Questo e' indispensabile solo se viene effettuata una richiesta GET, in tal caso inputFile deve essere un file sul filesystem del ComputingServer.
 Invece in caso di richiesta POST si puo' utilizzare il meccanismo di upload dei files dl ComputingSever.
-Effettuando una chiamata POST multipart, dove la prima parte e'l'XML di richiesta WPS e la seconda parte e' il payload XML da uploadare, 
+Effettuando una chiamata POST multipart, dove la prima parte e' l'XML di richiesta WPS e la seconda parte e' il payload XML da uploadare, 
 non risulta necessario specificare il parametro WPS ''inputFile'', il quale sara' internamente calcolato dal ComputingSever. Questo e' possibile con la richiesta XML seguente:
 
 {{{
@@ -216,7 +216,7 @@ non risulta necessario specificare il parametro WPS ''inputFile'', il quale sara
             <wps:Input>
                 <ows:Identifier>msg</ows:Identifier>
                 <wps:Data>
-                    <wps:LiteralData>UploadVectorConf id=${id}</wps:LiteralData>
+                    <wps:LiteralData>UploadVectorConf id=ID_DELLA_CONFIGURAZIONE_DA_UPLOADARE</wps:LiteralData>
                 </wps:Data>
             </wps:Input>
         </wps:DataInputs>
