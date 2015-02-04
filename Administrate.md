@@ -135,7 +135,7 @@ RawDataOutput=XMLOutput
 
  {{{msg=RemoveProceduralConfig id=ID}}} ::
 
-   Rimozione di una configurazione procedurale;
+   Rimozione di una configurazione procedurale; La rimozione provoca la distruzione del file xml di configurazione associato.
 
 {{{
 http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
