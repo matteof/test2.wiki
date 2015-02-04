@@ -139,11 +139,11 @@ DataInputs=msg=removeDataBase id=pg_marte&
 RawDataOutput=XMLOutput
 }}}
 
- {{{msg=RemoveProceduralConfig id=ID <canRevert=CAN_REVERT>}}} ::
+ {{{msg=RemoveProceduralConfig id=ID <canRevert=0,1,true,false,yes,no>}}} ::
 
   Rimozione di una configurazione procedurale.
   Il parametro opzionale CAN_REVERT indica se la rimozione debba provocare la distruzione del file xml di configurazione associato:
-  se specificato E vale uno dei seguenti valori: 0, false, no  la rimozione implica la distruzione del file xml.
+  se specificato E vale uno dei seguenti valori: '''0''', '''false''', '''no'''  la rimozione implica la distruzione del file xml.
   Altrimenti il file xml non viene distrutto. In tal modo fino a che le modifiche non vengono rese persistenti il file xml in questione non viene distrutto.
 
 {{{
