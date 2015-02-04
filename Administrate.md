@@ -182,12 +182,12 @@ che restituisce la lista dei datasources configurati nel layer !ProceduralTxtLay
 
  {{{msg=Create name=NOME_DESCRITTIVO_DELLA_NUOVA_CONFIGURAZIONE}}} ::
 
-  Ritorna la coppia fileName e tempName da impiegare per le successive operazioni di editing dell configurazione appena creata.
+  Ritorna la coppia fileName e tempName e l 'ID da impiegare per le successive operazioni di editing dell configurazione appena creata
   Il nome descrittivo della configurazione (es: olanda, employ, empoly_with_ways) deve essere specificato.
 
  {{{msg=Edit id=ID}}} ::
 
-  Ritorna la coppia fileName e tempName da impiegare per le successive operazioni di editing dell configurazione identificata da ID
+  Ritorna la coppia fileName e tempName da impiegare per le successive operazioni di editing dell configurazione identificata da ID.
 
  {{{msg=Deploy fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING}}} ::
 
@@ -197,6 +197,32 @@ che restituisce la lista dei datasources configurati nel layer !ProceduralTxtLay
 
   Cancella i files di editing non modificati da piu' di un'ora.
 
+ {{{msg=DownloadVectorConf id=ID_DELLA_CONFIGURAZIONE DA DOWNLOADARE}}} ::
+
+  Ritorna l'XML di configurazione identificata da ID
+
+ {{{msg=UploadVectorConf id=ID_DELLA_CONFIGURAZIONE_DA_UPLOADARE}}}  ::
+
+  Sostituisce la configurazione identificata da ID con l'XML definito dal parametro WPS ''inputFile'' (concatenato con semi-colon al parametro msg=...). Questo e' indispensabile solo se viene effettuata una richiesta GET, in tal caso inputFile deve essere un file sul filesystem del ComputingServer.
+Invece in caso di richiesta POST si puo' utilizzare il meccanismo di upload dei files dl ComputingSever.
+Effettuando una chiamata POST multipart, dove la prima parte e'l'XML di richiesta WPS e la seconda parte e' il payload XML da uploadare, 
+non risulta necessario specificare il parametro WPS ''inputFile'', il quale sara' internamente calcolato dal ComputingSever. Questo e' possibile con la richiesta XML seguente:
+
+{{{
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+        <wps:Execute service="WPS" version="1.0.0" xmlns:wps="http://www.opengis.net/wps/1.0.0" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_request.xsd">
+            <ows:Identifier>ConfigProcView</ows:Identifier>
+            <wps:DataInputs>
+            <wps:Input>
+                <ows:Identifier>msg</ows:Identifier>
+                <wps:Data>
+                    <wps:LiteralData>UploadVectorConf id=${id}</wps:LiteralData>
+                </wps:Data>
+            </wps:Input>
+        </wps:DataInputs>
+    </wps:Execute>
+
+}}}
 === !DataBase ===
 
  {{{msg=GetDbs fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>}}} ::
