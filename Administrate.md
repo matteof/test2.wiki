@@ -209,6 +209,10 @@ non risulta necessario specificare il parametro WPS ''inputFile'', il quale sara
   Ritorna la coppia fileName e tempName e l 'ID da impiegare per le successive operazioni di editing dell configurazione appena creata
   Il nome descrittivo della configurazione (es: olanda, employ, empoly_with_ways) deve essere specificato.
 
+ {{{msg=Destroy id=ID_DELLA_CONFIGURAZIONE_DA_DISTRUGGERE}}} ::
+
+ Cancella la configurazione identificata da ID  e distrugge il file xml associato.
+
  {{{msg=Edit id=ID}}} ::
 
   Ritorna la coppia fileName e tempName da impiegare per le successive operazioni di editing dell configurazione identificata da ID.
