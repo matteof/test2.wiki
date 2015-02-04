@@ -95,6 +95,8 @@ ritorna un xml del tipo:
 
  {{{msg=DestroyRaster url=RASTER_DA_DISTRUGGERE}}} ::
 
+ Distrugge il raster identificato dal parametro ''url''.
+
  {{{msg=AddDataStore  id=ID_HINT url=URL_DEL_RASTER_DA_AGGIUNGERE name=NOME_UMANO format=FORMATO }}} ::
 
 Esempio:
