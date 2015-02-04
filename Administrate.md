@@ -51,6 +51,10 @@ urlB64=cG9zdGdyZXMvcGFzc3dvcmRAUEc6MTkyLjE2OC4yMTEuMTAxOjU0MzIvUmFzdGVyX0Zvcm1hd
  {{{msg=GetParameters PARAM1 PARAM2 ...}}} ::
 
    Ritorna il valore dei parametri desiderati
+
+ {{{msg=ReloadWorkspace}}} ::
+
+ Consente di ricaricare il workspace da file, in tal modo le modifiche fatte verrano perse.
 	
  {{{msg=Save  <PARAM1=VAL1> <PARAM2=VAL2> ...}}} ::
 
@@ -144,6 +148,7 @@ RawDataOutput=XMLOutput
   Rimozione di una configurazione procedurale.
   Il parametro opzionale CAN_REVERT indica se la rimozione debba provocare la distruzione del file xml di configurazione associato:
   se specificato E vale uno dei seguenti valori: '''0''', '''false''', '''no'''  la rimozione implica la distruzione del file xml.
+  In caso contrario effettuando '''msg=ReloadWorkspace''' (vedi sopra), sara' possibile recuperare la configurazione rimossa.
 
 {{{
 http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
