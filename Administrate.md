@@ -99,7 +99,7 @@ ritorna un xml del tipo:
 
 Esempio:
 {{{
- http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
+http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
 Identifier=Administrate&
 DataInputs=msg=AddDataStore url=postgres/password__ESCAPE_AT__PG:192.168.211.38:5432/Raster_Format?pkId=1 name=New_layer id=new_layer&
 RawDataOutput=XMLOutput
