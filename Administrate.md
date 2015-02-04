@@ -170,7 +170,31 @@ http://192.168.211.163:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=
 
 che restituisce la lista dei datasources configurati nel layer !ProceduralTxtLayerConfig.xml
 
+{{{msg=DownloadSupportSoftwareConf}}} ::
 
+  Ritorna l'XML della configurazione del software di supporto.
+
+ {{{msg=UploadSupportSoftwareConf}}}  ::
+
+  Sostituisce la configurazione del software di supporto (GRASS GIS 7.1) con l'XML definito dal parametro WPS ''inputFile'' (concatenato con semi-colon al parametro msg=...). Questo e' indispensabile solo se viene effettuata una richiesta GET, in tal caso inputFile deve essere un file sul filesystem del ComputingServer.
+Invece in caso di richiesta POST si puo' utilizzare il meccanismo di upload dei files dl ComputingSever.
+Effettuando una chiamata POST multipart, dove la prima parte e' l'XML di richiesta WPS e la seconda parte e' il payload XML da uploadare, 
+non risulta necessario specificare il parametro WPS ''inputFile'', il quale sara' internamente calcolato dal ComputingSever. Questo e' possibile con la richiesta XML seguente:
+
+{{{
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+        <wps:Execute service="WPS" version="1.0.0" xmlns:wps="http://www.opengis.net/wps/1.0.0" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0 http://schemas.opengis.net/wps/1.0.0/wpsExecute_request.xsd">
+            <ows:Identifier>Administrate</ows:Identifier>
+            <wps:DataInputs>
+            <wps:Input>
+                <ows:Identifier>msg</ows:Identifier>
+                <wps:Data>
+                    <wps:LiteralData>UploadSupportSoftwareConf</wps:LiteralData>
+                </wps:Data>
+            </wps:Input>
+        </wps:DataInputs>
+    </wps:Execute>
+}}}
 
 == identifier=!ConfigProcView ==
 
