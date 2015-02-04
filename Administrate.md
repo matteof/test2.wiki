@@ -229,7 +229,7 @@ non risulta necessario specificare il parametro WPS ''inputFile'', il quale sara
 
  {{{msg=Cleanup}}}:  ::
 
-  Cancella i files di editing non modificati da piu' di un'ora.
+  Cancella i files di editing non modificati da piu' di un'ora. Inoltre distrugge eventuali files di configurazione che non appartengono ad alcuna configurazione presente nel workspace.
 
  {{{msg=DownloadVectorConf id=ID_DELLA_CONFIGURAZIONE DA DOWNLOADARE}}} ::
 
