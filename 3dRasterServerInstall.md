@@ -56,6 +56,7 @@ Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.i
 
 versione 1.3.5
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.3.5.rar 3D Raster Servlet ] : migliore supporto upload : e' possibile uploadare files direttamente nelle richieste WPS di tipo POST multipart, senza necessita' di appoggiarsi a servizi esterni.
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.3.5.rar Applicativo client web 1.3.5] : fixes
 
 versione 1.3.0
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.3.0.rar 3D Raster Servlet ] : applicazione Web per l'amministrazione del Computing Server e del sottosistema procedurale. 
