@@ -2,7 +2,7 @@
 [[TOC(heading="Table of Contents")]]
 [[BR]]
 
-=== Librerie  ===
+=== Librerie .dll/.so ===
  * DLL 3D Raster Server (1.3.5) Versioni Linux 64, Win 64/32:
    * riorganizzazione e razionalizzione dell'albero di deployment del ComputingServer (Win32, Win64, Linux64), conformemente al nuovo assetto delle librerie richiesto per la configurabilita' ; sono stati migliorati il sistema di script per la compilazione e deployment; e' stato migliorato l'insieme di dipendenze delle librerie dinamiche in particolare per linux 64;
    * sviluppo pool di connessioni per raster 3drf su postgres e oracle;
@@ -44,7 +44,7 @@
  * [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_0.9.0.rar DLL 3D Raster Server (0.9.0)]
 
 
-=== Servlet ===
+=== Servlet e applicazione client web di test ===
 
 versione 1.3.5
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.3.5.rar 3D Raster Servlet ] : migliore supporto upload : e' possibile uploadare files direttamente nelle richieste WPS di tipo POST multipart, senza necessita' di appoggiarsi a servizi esterni.
