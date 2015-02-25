@@ -8,7 +8,7 @@ Any unauthorized use of the contents of this site is prohibited.''[[BR]][[BR]]
 
 Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
-[wiki:3dRasterServerChangeLog "]> ChangeLog.
+[wiki:3dRasterServerChangeLog " >ChangeLog"]
 
 [wiki:3dRasterServerSpec "> Specifiche generali e documenti"] di planning del progetto 3D Raster Server.
 
