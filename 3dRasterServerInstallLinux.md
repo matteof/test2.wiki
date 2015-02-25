@@ -15,7 +15,7 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
    * sviluppo pool di connessioni per raster 3drf su postgres e oracle;
    * sviluppo pool di connessioni per il sottosistema procedurale su postgres e oracle;
    * sviluppo dei RasterSource di tipo shared: cache delle tile condivisa tra differenti richieste e accessibile in modo concorrente;
-   * migliore supporto delle ferrovie nel sottosistema di visualizzazione procedurale.
+   * migliore supporto delle ferrovie nel sottosistema di visualizzazione procedurale. Per una lista completa della features si veda [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerChangeLog ChangeLog]
 
 
   [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.5_linux64.rar DLL 3D Raster Server (1.3.5) Linux 64 bit] 
