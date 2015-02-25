@@ -104,7 +104,8 @@ versione 0.9.0
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_0.9.0.rar 3D Raster Servlet]
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_0.9.0.rar Applicativo web di test]
 === Database ===
- * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format.backup "Dal repository SVN"]
+ * versione Db postgis 1.5
+   * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format-postgis-1.5.backup "Dal repository SVN"]
  * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/ "Documentazione formato"]
 
 === Dati di esempio ===
