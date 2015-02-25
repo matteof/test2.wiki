@@ -10,9 +10,17 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
 == Pacchetti da Scaricare ==
 
 === Librerie ===
- * 3D Raster Server (1.X.0) Versione Linux 64:
+ * 3D Raster Server (1.3.5) Versione Linux 64
+   * riorganizzazione e razionalizzione dell'albero di deployment del ComputingServer  conformemente al nuovo assetto delle librerie richiesto per la configurabilita' ; sono stati migliorati il sistema di script per la compilazione e deployment; e' stato migliorato l'insieme di dipendenze delle librerie dinamiche;
+   * sviluppo pool di connessioni per raster 3drf su postgres e oracle;
+   * sviluppo pool di connessioni per il sottosistema procedurale su postgres e oracle;
+   * sviluppo dei RasterSource di tipo shared: cache delle tile condivisa tra differenti richieste e accessibile in modo concorrente;
+   * migliore supporto delle ferrovie nel sottosistema di visualizzazione procedurale.
 
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.X.0_linux64.rar DLL 3D Raster Server (1.X.0) Linux 64 bit] 
+
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.5_linux64.rar DLL 3D Raster Server (1.3.5) Linux 64 bit] 
+
+ 
 
  * IPP (ATTENZIONE! E' necessaria una licenza per l'uso della libreria IPP)
 
