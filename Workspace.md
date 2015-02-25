@@ -21,7 +21,7 @@ Attributi:
  * '''url''' : url della risorsa da aprire da passare al driver (vedi '''format''');
  * '''name''' : nome umanamente leggibile della risorsa;
  * '''format''' : driver da impiegare ("geogbr", "3drf", "geotiff", "gdal", "tin");
- * '''shared''' : il raster puo' essere aperto in modalita' '''shared''', ossia condivisa tra varie richieste (default: "0" ). 
+ * '''shared''' (parametro opzionale, per default: "0" ): il raster puo' essere aperto in modalita' '''shared''', ossia condivisa tra varie richieste . 
 
    Vantaggi:
    * il raster resta vivo per tutta la durata di funzionamento del computing server e cosi' la sua cache delle tile caricate che puo' essere usata da piu' richieste con ovvio miglioramento delle performances;
