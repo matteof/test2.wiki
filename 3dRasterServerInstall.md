@@ -17,7 +17,6 @@ Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.i
    * sviluppo pool di connessioni per il sottosistema procedurale su postgres e oracle;
    * sviluppo dei RasterSource di tipo shared: cache delle tile condivisa tra differenti richieste e accessibile in modo concorrente;
    * migliore supporto delle ferrovie nel sottosistema di visualizzazione procedurale.
-   * migliore supporto upload : e' possibile uploadare files direttamente nelle richieste WPS di tipo POST multipart, senza necessita' di appoggiarsi a servizi esterni.
 
  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.5_win64.rar DLL 3D Raster Server (1.3.5) Windows 64 bit].
 
@@ -54,6 +53,9 @@ Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.i
 
 
 === Servlet ===
+
+versione 1.3.5
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.3.5.rar 3D Raster Servlet ] : migliore supporto upload : e' possibile uploadare files direttamente nelle richieste WPS di tipo POST multipart, senza necessita' di appoggiarsi a servizi esterni.
 
 versione 1.3.0
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.3.0.rar 3D Raster Servlet ] : applicazione Web per l'amministrazione del Computing Server e del sottosistema procedurale. 
