@@ -7,8 +7,8 @@ Questa sezione contiene i file che descrivono i bechmark sul prodotto.
 == Benchmark 1.0 ==
 Documenti:
  * [attachment:"ComputingServerBenchmark_24.02.15.docx"] (e trac: [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/benchmark/ComputingServerBenchmark_24.02.15.docx ComputingServerBenchmark_24.02.15.docx]) Quarta versione del documento (v.1.0.4): stress test per Procedurale Oracle con pool di connessioni : NON SSD e SSD, shared e non shared
- * [attachment:"ComputingServerBenchmark_27.11.14.docx"] (e trac: [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/benchmark/ComputingServerBenchmark_27.11.14.docx ComputingServerBenchmark_27.11.14.docx]) Terza versione del documento (v.1.0.2): stress test per Procedurale Oracle e Postgres (NON SSD e SSD)
- * [attachment:"ComputingServerBenchmark_20.11.14.docx"] (e trac: [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/benchmark/ComputingServerBenchmark_20.11.14.docx ComputingServerBenchmark_20.11.14.docx]) Seconda versione del documento (v.1.0.1): stress test per Oracle e Postgres (NON SSD)
+ * [attachment:"ComputingServerBenchmark_27.11.14.docx"] (e trac: [http://www.geoflyer.it/svn_repos/ComputingServer/!svn/bc/3007branches/ComputingServer_18.06.12/benchmark/ComputingServerBenchmark_27.11.14.docx@3007 ComputingServerBenchmark_27.11.14.docx]) Terza versione del documento (v.1.0.2): stress test per Procedurale Oracle e Postgres (NON SSD e SSD)
+ * [attachment:"ComputingServerBenchmark_20.11.14.docx"] (e trac: [http://www.geoflyer.it/svn_repos/ComputingServer/!svn/bc/3007/branches/ComputingServer_18.06.12/benchmark/ComputingServerBenchmark_20.11.14.docx ComputingServerBenchmark_20.11.14.docx]) Seconda versione del documento (v.1.0.1): stress test per Oracle e Postgres (NON SSD)
  * [attachment:"ComputingServerBenchmark_10.10.14.docx"] Prima versione del documento (v.1.0)
  * [attachment:"logs_10.10.14.txt.txt"] Log relativi al benchmark v1.0
  
