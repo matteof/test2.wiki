@@ -12,7 +12,7 @@ Il nodo '''Datastore''' definisce una risorsa, erogabile dai drivers e quindi ti
 
 es:
 {{{
-<DataStore id="mesh_err_21" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=mesh_toscana_err;pkId=21" name="mesh_err_21" format="3drf" />
+<DataStore id="mesh_err_21" url="postgres/password@PG:192.168.211.101:5432/Raster_Format?name=mesh_toscana_err;pkId=21" name="mesh_err_21" format="3drf" shared="1" />
 }}}
 
 Attributi:
@@ -21,7 +21,11 @@ Attributi:
  * '''url''' : url della risorsa da aprire da passare al driver (vedi '''format''');
  * '''name''' : nome umanamente leggibile della risorsa;
  * '''format''' : driver da impiegare ("geogbr", "3drf", "geotiff", "gdal", "tin");
-
+ * '''shared''' : il raster puo' essere aperto in modalita' share, ossi condivisa tra varie richieste. 
+   Vantaggi:
+   * il raster resta vivo per tutta la durata di funzionamento del computing server e cosi' la sua cache delle tile caricate che puo' essere usata da piu' richieste con ovvio miglioramento delle performances;
+   Svantaggi:
+   * il raster e' aperto in sola lettura.
 === Nodo Resource ===
 
 Il nodo '''Resource''' definisce una risorsa generica impiegabile nell'esecuzione degli algoritmi.
