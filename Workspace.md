@@ -24,8 +24,7 @@ Attributi:
  * '''shared''' (parametro opzionale, per default: "0" ): il raster puo' essere aperto in modalita' '''shared''', ossia condivisa tra varie richieste . 
 
    Vantaggi:
-   * il raster resta vivo per tutta la durata di funzionamento del computing server e cosi' la sua cache delle tile caricate, che puo' essere usata da piu' richieste con ovvio miglioramento delle performances; per una discussione sugli effetti dell'apertura shared, si veda il documento di benchmark 
-[http://www.geoflyer.it/svn_repos/ComputingServer/!svn/bc/3007/branches/ComputingServer_18.06.12/benchmark/ComputingServerBenchmark_24.02.15.docx ComputingServerBenchmark_24.02.15.docx]:
+   * il raster resta vivo per tutta la durata di funzionamento del computing server e cosi' la sua cache delle tile caricate, che puo' essere usata da piu' richieste con ovvio miglioramento delle performances; per una discussione sugli effetti dell'apertura shared, si veda il documento di benchmark [http://www.geoflyer.it/svn_repos/ComputingServer/!svn/bc/3007/branches/ComputingServer_18.06.12/benchmark/ComputingServerBenchmark_24.02.15.docx ComputingServerBenchmark_24.02.15.docx]:
 
    Svantaggi:
    * il raster e' aperto in sola lettura.
