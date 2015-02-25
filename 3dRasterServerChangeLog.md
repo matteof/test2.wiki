@@ -95,13 +95,4 @@ versione 1.0.0
 versione 0.9.0
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_0.9.0.rar 3D Raster Servlet]
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_0.9.0.rar Applicativo web di test]
-=== Database ===
- * versione Db postgis 1.5
-   * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/db/Raster_Format-postgis-1.5.backup "Dal repository SVN"]
- * [source:/branches/ComputingServer_18.06.12/formats/DbMAPRaster/doc/ "Documentazione formato"]
-
-=== Dati di esempio ===
- * [http://www.geoflyer.it/abaco/3drasterserver/Dem_Toscana_32m.rar "DEM Toscana 32m"] (dati riservati)
- * [http://www.geoflyer.it/abaco/3drasterserver/procedural_txt_sample.rar "Visualizzazione procedurale: dati vettoriali classificati del territorio del comune di Empoli"] Per l'importazione si veda [wiki:ProcTxt generazione procedurale delle textures]
- 
 [[BR]][[BR]]
