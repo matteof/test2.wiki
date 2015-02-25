@@ -11,6 +11,14 @@ Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.i
  I pacchetti non sono ancora nel nostro sistema di rilasci con versionamento (apprelease), perché la versione è preliminare. In futuro saranno spostati.
 
 === Librerie ===
+ * DLL 3D Raster Server (1.3.5) Versioni Linux 64, Win 64/32:
+   * riorganizzazione e razionalizzione dell'albero di deployment del ComputingServer (Win32, Win64, Linux64), conformemente al nuovo assetto delle librerie richiesto per la configurabilita' ; sono stati migliorati il sistema di script per la compilazione e deployment; e' stato migliorato l'insieme di dipendenze delle librerie dinamiche in particolare per linux 64;
+   * sviluppo pool di connessioni per raster 3drf su postgres e oracle;
+   * sviluppo pool di connessioni per il sottosistema procedurale su postgres e oracle;
+   * sviluppo dei RasterSource di tipo shared: cache delle tile condivisa tra differenti richieste e accessibile in modo concorrente;
+   * migliore supporto delle ferrovie nel sottosistema di visualizzazione procedurale.
+   * migliore supporto upload : e' possibile uploadare files direttamente nelle richieste WPS di tipo POST multipart, senza necessita' di appoggiarsi a servizi esterni.
+
  * DLL 3D Raster Server (1.3.0) Versioni Linux 64, Win 64/32. Nuove funzioni: curve di livello; calcolo area compresa in un range di altezze; calcolo area con pendenza compresa in un range di pendenze; disegno dello shading della DEM nella visualizzazione procedurale; API per l'amministrazione del Computing Server e del sottosistema procedurale.
 
   [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.0_win32.rar DLL 3D Raster Server (1.3.0) Windows 32 bit].
