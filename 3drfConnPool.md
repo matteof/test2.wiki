@@ -27,7 +27,7 @@ Se il test di connessione fallisce la connessione risulat non piu' valida, viene
 
 === Comandi per il controllo del pool ===
 
-Sono stati aggiunti i segueti comandi di amministrazione (Identifier=Administrate) per il controllo del pool:
+Sono stati aggiunti i seguenti comandi di amministrazione (Identifier=Administrate) per il controllo del pool:
 
  * msg=SendCommandTodrv cmd=describe drv=3drf : ritorna lo stato del pool.
 Vengono ritornate le  descrizioni delle connesioni libere ed impegnate nel pool e il loro stato ( "connected", "nonConnected", "lostConnection" ), e il tempo passato in secondi, dell'ultima connesione.
