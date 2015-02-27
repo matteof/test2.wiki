@@ -35,7 +35,7 @@ Il [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3drfConnPool Pool di co
 
 == Parametri specifici di Grass ==
 
-Nel file grasscalculations_config.xml contenuta in algos sono impostabili:
+Nel file grasscalculations_config.xml contenuto in conf/grass/ sono impostabili:
 
  * ConcurrentTasks : determina il numero massimo di processi GRASS concorrenti ammessi;
  * BaseOutputDir : consente di cambiare la directory dei files temporanei dei processi GRASS;
