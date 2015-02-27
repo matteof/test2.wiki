@@ -33,6 +33,9 @@ Sono stati aggiunti i seguenti comandi di amministrazione (Identifier=Administra
 Vengono ritornate le  descrizioni delle connesioni libere ed impegnate nel pool e il loro stato ( "connected", "nonConnected", "lostConnection" ), e il tempo passato in secondi, dell'ultima connesione.
 
 Esempio:
+
+http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=Administrate&DataInputs=msg=SendCmdToDriver%20cmd=Describe%20drv=3drf&rawdataoutput=XMLOutput
+
 {{{
 <Response>
   <Connections cumulateConnectionCount="6" currentConnectionCount="6"/>
