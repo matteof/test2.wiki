@@ -25,7 +25,7 @@ Nel file config.xml possono essere impostati i parametri pertinenti a ProcViewAl
  * PROCEDURAL_NUM_THREAD : e' il numero di thread di ciascun disegnatore procedurale;
  * PROCEDURAL_MAX_ACTIVE : e' il numero massimo di disegnatori procedurali contemporaneamente attivi;
 
-== Parametri specifici del Pool di connessioni 3drf] ==
+== Parametri specifici del Pool di connessioni 3drf ==
 
 Il [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3drfConnPool Pool di connessioni 3drf] e' governato dalle seguenti variabili di ambiente (pertanto la configurazione avviene tramite il file config.xml):
 
