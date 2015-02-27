@@ -14,7 +14,7 @@ Si noti che il vecchio modo di funzionamento, in cui tutte le connessioni nascen
 
 ossia il pool non dispone di alcuna connessione pool-abile, ma tutte le connessioni sono di tipo "usa-e-getta".
 
-=== Comportamento in caso di perdita di connessione ==
+=== Comportamento in caso di perdita di connessione ===
 Puo' accadere che avvenga la perdita di connessione al database, per riavvio del database, caduta della rete o altro.
 In tal caso caso gli oggetti connessione nel pool non risultano piu' utilizzabili.
 La validita' della connessione viene testata nei segunti casi:
