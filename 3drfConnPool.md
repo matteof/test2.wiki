@@ -12,5 +12,5 @@ Si noti che il vecchio modo di funzionamento, in cui tutte le connessioni nascen
  * CS_DBMAPCONN_POOL_SIZE=0
  * CS_DBMAPCONN_AVOID_STARVATION=1
 
-ossi il pool non dispone di alcuna connessione pool-abile, ma tutte le connessioni sono di tipo "usa-e-getta".
+ossia il pool non dispone di alcuna connessione pool-abile, ma tutte le connessioni sono di tipo "usa-e-getta".
 
