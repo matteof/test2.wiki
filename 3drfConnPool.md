@@ -24,3 +24,38 @@ La validita' della connessione viene testata nei segunti casi:
  * e' stato superato il ReconnectTimeout (per default 30 minuti), ossia la connessioni non e' stata impiegata da un tempo piu' grande di ReconnectTimeout.
 
 Se il test di connessione fallisce la connessione risulat non piu' valida, viene marcata come riciclabile e diviene libera, in attesa di essere re-inizializzata, possibilmente verso altri Databases.
+
+=== Comandi per il controllo del pool ===
+
+Sono stati aggiunti i segueti comandi di amministrazione (Identifier=Administrate) per il controllo del pool:
+
+ * msg=SendCommandTodrv cmd=describe drv=3drf :  ritorna lo stato del pool
+{{{
+<Response>
+  <Connections cumulateConnectionCount="6" currentConnectionCount="6"/>
+  <Pool>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="" name="" port="0" username="" password="" type="postgres" status="notConnected" lastConnectionTimeSec="0"/>
+    <Connection host="192.168.211.38" name="ORCL" port="1521" username="DEVEL" password="password" type="oracle" status="connected" lastConnectionTimeSec="3276"/>
+    <Connection host="192.168.211.38" name="ORCL" port="1521" username="DEVEL" password="password" type="oracle" status="connected" lastConnectionTimeSec="3278"/>
+    <Connection host="192.168.211.38" name="ORCL" port="1521" username="DEVEL" password="password" type="oracle" status="connected" lastConnectionTimeSec="3278"/>
+    <Connection host="192.168.211.38" name="ORCL" port="1521" username="DEVEL" password="password" type="oracle" status="connected" lastConnectionTimeSec="3278"/>
+    <Connection host="192.168.211.38" name="Raster_Format" port="5432" username="postgres" password="password" type="postgres" status="connected" lastConnectionTimeSec="435" inUse="1"/>
+    <Connection host="192.168.211.38" name="Raster_Format_Slow" port="5432" username="postgres" password="password" type="postgres" status="connected" lastConnectionTimeSec="436" inUse="1"/>
+  </Pool>
+</Response>
+}}}
+ * msg=SendCommandTodrv cmd=reset drv=3drf :
+ * msg=SendCommandTodrv cmd=describe drv=3drf :
