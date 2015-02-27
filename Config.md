@@ -25,9 +25,9 @@ Nel file config.xml possono essere impostati i parametri pertinenti a ProcViewAl
  * PROCEDURAL_NUM_THREAD : e' il numero di thread di ciascun disegnatore procedurale;
  * PROCEDURAL_MAX_ACTIVE : e' il numero massimo di disegnatori procedurali contemporaneamente attivi;
 
-== Parametri specifici del [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3drfConnPool Pool di connessioni 3drf] ==
+== Parametri specifici del Pool di connessioni 3drf] ==
 
-Il comporatmento del pool e' governato dalle seguenti variabili di ambiente (pertanto la configurazione avviene tramite il file config.xml):
+Il [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3drfConnPool Pool di connessioni 3drf] e' governato dalle seguenti variabili di ambiente (pertanto la configurazione avviene tramite il file config.xml):
 
  * CS_DBMAPCONN_POOL_SIZE : dimensione totale del pool di connessioni
  * CS_DBMAPCONN_AVOID_STARVATION :  se disabilitato, la richiesta di nuove connessioni e' bloccante, ossia finche' non sono disponibili connessioni del pool, il richiedente resta in attesa. Se abilitato (!=0) quando le connessioni nel pool sono tutte impegnate, le nuova connessioni richieste non fanno parte del pool (ossia sono "usa-e-getta"), e quindi al momento della restituzione, vengono distrutte. In tutti i casi, il numero di connessioni facenti parte del pool e' costante.
