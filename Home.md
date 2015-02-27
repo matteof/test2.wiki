@@ -51,19 +51,22 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Hydrology#CalcFlowFill " > Calcolo dei bacini generati da uno sversamento a volume fissato. "] 
 
-[wiki:DemAnalysis#LineOfSightTest " > Visibilita' tra due posizioni. "] ''new! ''
+[wiki:DemAnalysis#LineOfSightTest " > Visibilita' tra due posizioni. "]
 
-[wiki:DemAnalysis#CalcContours " > Calcolo delle curve di livello su DEM"] ''new! ''
+[wiki:DemAnalysis#CalcContours " > Calcolo delle curve di livello su DEM"]
 
-[wiki:DemAnalysis#CalcHeightArea " > Calcolo della parte di DEM di altezza compresa in un intervallo. "] ''new! ''
+[wiki:DemAnalysis#CalcHeightArea " > Calcolo della parte di DEM di altezza compresa in un intervallo. "]
 
-[wiki:DemAnalysis#CalcSlopeArea " > Calcolo della parte di DEM di pendenza compresa in un intervallo. "] ''new! ''
+[wiki:DemAnalysis#CalcSlopeArea " > Calcolo della parte di DEM di pendenza compresa in un intervallo. "]
 
-[wiki:DemAnalysis#CalcStats " > Calcolo di statistiche sulla DEM. "] ''new! ''
+[wiki:DemAnalysis#CalcStats " > Calcolo di statistiche sulla DEM. "]
 
-[wiki:Administrate " > Amministrazione "] ''new! ''
+[wiki:Administrate " > Amministrazione "]
 
-[wiki:Administrate#identifierConfigProcView " > Amministrazione del sottosistema Visualizzazione Procedurale"] ''new! ''
+[wiki:Administrate#identifierConfigProcView " > Amministrazione del sottosistema Visualizzazione Procedurale"]
+
+[wiki:Administrate#3drfConnPool" > Pool di connessioni 3drf"] ''new! ''
+
 [[BR]]
 [[BR]]
 
