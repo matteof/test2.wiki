@@ -63,4 +63,4 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE
   </Pool>
 </Response>
 }}}
- * msg=SendCommandTodrv cmd=reset drv=3drf : distrugge tutte le connessioni esistenti e rende libere per nuove connessioni;
+ * msg=SendCommandTodrv cmd=reset drv=3drf : distrugge tutte le connessioni esistenti e rende libere per nuove connessioni. Il comando attende finche' tutte le connessioni del pool sono state restituite , a quel punto le distrugge tutte. Durante il ciclo di attesa il comando e' interrompibile.
