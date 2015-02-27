@@ -1,4 +1,5 @@
 == Pool di connessioni per il 3d Raster Format ==
+[[TOC]]
 
 Il pool di connessioni consente di aumentare le performance nell'accesso ai dati 3drf, poiche' evita le inefficienze date dalle continue disconnessioni/riconnessioni.
 
