@@ -21,7 +21,7 @@ In tal caso caso gli oggetti connessione nel pool non risultano piu' utilizzabil
 La validita' della connessione viene testata nei segunti casi:
 
  * si genera un errore durante una query al Db (l'errore puo' essere di varia natura, ad esempio query SQL non corrette etc...);
- * e' stato superato il ReconnectTimeout (per default 30 minuti), ossia la connessioni non e' stata impiegata da un tempo piu' grande di ReconnectTimeout.
+ * e' stato superato il ReconnectTimeout (per default 30 minuti), ossia la connessione non e' stata impiegata da un tempo maggiore di ReconnectTimeout (in secondi).
 
 Se il test di connessione fallisce la connessione risulat non piu' valida, viene marcata come riciclabile e diviene libera, in attesa di essere re-inizializzata, possibilmente verso altri Databases.
 
