@@ -65,7 +65,7 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Administrate#identifierConfigProcView " > Amministrazione del sottosistema Visualizzazione Procedurale"]
 
-[wiki:Administrate#3drfConnPool" > Pool di connessioni 3drf"] ''new! ''
+[wiki:3drfConnPool" > Pool di connessioni 3drf"] ''new! ''
 
 [[BR]]
 [[BR]]
