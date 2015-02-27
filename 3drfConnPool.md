@@ -14,3 +14,12 @@ Si noti che il vecchio modo di funzionamento, in cui tutte le connessioni nascen
 
 ossia il pool non dispone di alcuna connessione pool-abile, ma tutte le connessioni sono di tipo "usa-e-getta".
 
+=== Comportamento in caso di perdita di connessione ==
+Puo' accadere che avvenga la perdita di connessione al database, per riavvio del database, caduta della rete o altro.
+In tal caso caso gli oggetti connessione nel pool non risultano piu' utilizzabili.
+La validita' della connessione viene testata nei segunti casi:
+
+ * si genera un errore durante una query al Db (l'errore puo' essere di varia natura, ad esempio query SQL non corrette etc...);
+ * e' stato superato il ReconnectTimeout (per default 30 minuti), ossia la connessioni non e' stata impiegata da un tempo piu' grande di ReconnectTimeout.
+
+Se il test di connessione fallisce la connessione risulat non piu' valida, viene marcata come riciclabile e diviene libera, in attesa di essere re-inizializzata, possibilmente verso altri Databases.
