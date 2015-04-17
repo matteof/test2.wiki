@@ -244,7 +244,7 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps//services?VERSION=1.0.0&SERVIC
 Calcola la pendenza media della porzione di DEM coinvolta dal poligono di input. Il poligono e' composto da una curva semplice contenente zero o piu' buchi.
 
 La funzione ritorna:
-* azimuth verso nord dell'esposizione media, ossia l'angolo verso nord ORARIO della direzione da cui provengono raggi solari che illuminano massimamente la superficie; si calcola secondo la statistica direzionale: ossia il calcolo della media viene fatta sul vettore normale e da questo si ricava l'angolo, in modo da risolvere i problemi concernenti la periodicita' si veda : http://en.wikipedia.org/wiki/Mean_of_circular_quantities;
+* azimuth verso nord dell'esposizione media, ossia l'angolo verso nord ORARIO della direzione da cui provengono raggi solari che illuminano massimamente la superficie; si calcola secondo la statistica direzionale: ossia il calcolo della media viene fatta sul vettore normale e da questo si ricava l'angolo, in modo da risolvere i problemi concernenti la periodicita' si veda : http://en.wikipedia.org/wiki/Directional_statistics e http://en.wikipedia.org/wiki/Mean_of_circular_quantities;
 * scarto quadratico medio in gradi;
 * percentuale della superficie di calcolo del poligono effettivamente contenuta nella parte valida della DEM; se il poligono giace completamente su parti valide della DEM la percentuale e 100%;
 * risoluzione a cui e' stato effettivamente fatto il calcolo;
