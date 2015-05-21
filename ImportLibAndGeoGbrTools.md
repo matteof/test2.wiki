@@ -58,10 +58,13 @@ GeoGbrToools usage:
      - jpegQuality=[xx%] :indicat la qualita' in caso di tiles di tipo jpeg;
  * res e' la risoluzione da usare nella creazione di un'immagine
  * bbox e' il bounding box da usare nella creazione di un'immagine.
- * filterExt (opzionale) consente di specificare l'estensione dei files da considerare nel caso il parametro source indichi una directory: se specificato solo i files con tale estensione verrano impiegati.
+ * filterExt (opzionale) consente di specificare l'estensione dei files da considerare nel caso il parametro source indichi una directory: se specificato solo i files con tale estensione verrano impiegati nei casi :
+   * cmd=info
+   * cmd=copy
+   * cmd=import
 
 ** Nota **
- I path relativi vengono resi assoluti rispetto alla posizion dell'eseguibile GeoGbrtools.
+ I path relativi vengono resi assoluti rispetto alla posizione dell'eseguibile GeoGbrtools.
 
 === Esempi === 
  * Creazione di un Gbr di caratteristiche specificate:
