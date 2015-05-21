@@ -14,3 +14,6 @@ Il formato GBR è basato su file, e come tale non supporta caratteristiche di st
 
 === API di accesso al formato Gbr ===
 
+La documentazione in formato Doxygen e' disponibile a:
+
+[http://www.geoflyer.it/abaco/3drasterserver/doc/GeoImageLib/html/index.html GeoImageLib]
