@@ -13,9 +13,10 @@ Dissolvere i bounding box ha l'effetto benifico di fare in modo che il server DB
 === ImportLib API ===
 
 La documentazione delle API esposte da ImportLib e' reperibile a:
+
 [http://www.geoflyer.it/abaco/3drasterserver/doc/ImportLib/html/_import_lib__c_8h.html ImportLib C API]
 
-[http://www.geoflyer.it/abaco/3drasterserver/doc/ImportLib/html/_import_lib__c_8h.html ImportLib C++ API]
+[http://www.geoflyer.it/abaco/3drasterserver/doc/ImportLib/html/class_u_import_lib.html ImportLib C++ API]
 
 
 
