@@ -69,9 +69,9 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:VistaLib " >Calcolo Footprint immagini con DEM "]
 
-[wiki:GeoImageLib" >API per accesso a formato GBR "]
+[wiki:GeoImageLib " >API per accesso a formato GBR "]
 
-[wiki:GeoGbrTools" >API e tool per caricamento coverage "]
+[wiki:GeoGbrTools " >API e tool per caricamento coverage "]
 
 
 
