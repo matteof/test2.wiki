@@ -44,19 +44,30 @@ GeoGbrToools usage:
     * cmd=import
     * cmd=copy
  * srid e' lo srid durante la creazion del destinazione;
- * interpolation (opzionale, biolinear per default) rappresenta il modo di interpolazione da usare nella copia, valido per:
+ * interpolation (opzionale, "bilinear" per default) rappresenta il modo di interpolazione da usare nella copia, valido per:
      * cmd=import 
      * cmd=copy;
    possibili valori sono:
      * nearestneighbour
      * bilinear
      * bicubic
- * options sono le opzioni di importazione, sono separate ";" (punto-e-virgola).
-   Sono specifiche del driver impiegato in scrittura.
-   Per un Gbr possibili opzioni sono:
+ * options sono le opzioni di importazione, sono separate da ";" (punto-e-virgola).
+   Sono specifiche del driver impiegato in scrittura e per un Gbr possibili opzioni sono:
      - GeoreferencedTiles : indica se le tiles in formato tiff sono tiff o geotiff;
-     - tileFormat=[Tiff,Jpeg] :indicat se le tiles sono in formato Tiff o Jpeg
-     - jpegQuality=[xx%] :indicates the quality if tileFormat
-* res ie' la risoluzione da usare nella creaziobn di un'immagine
-* bbox e' il bounding box da usare nella creaziobn di un'immagine.
+     - tileFormat=[Tiff,Jpeg] :indica se le tiles sono in formato Tiff o Jpeg;
+     - jpegQuality=[xx%] :indicat la qualita' in caso di tiles di tipo jpeg;
+ * res e' la risoluzione da usare nella creazione di un'immagine
+ * bbox e' il bounding box da usare nella creazione di un'immagine.
+ * filterExt (opzionale) consente di specificare l'estensione dei files da considerare nel caso il parametro source indichi una directory: se specificato solo i files con tale estensione verrano impiegati.
+=== Esempi === 
+ * Importazione di un ecw in un gbr con tiles di tipo jpeg e quality=95%:
 
+{{{
+GeoGbrTools-cmd=import -source=.\testdata\ecw1\026100w.ecw -dest=.\testdata\test1_95.gbr -srid=3003 -options=tileFormat=jpeg;jpegQuality=95
+}}}
+
+ * Importazione di un folder contenente ecw multipli in un solo gbr con tiles di tipo jpeg e quality=95%:
+
+{{{
+GeoGbrTools-cmd=import -source=.\testdata\ecw3\ -dest=.\testdata\test1_95.gbr -srid=3003 -options=tileFormat=jpeg;jpegQuality=95
+}}}
