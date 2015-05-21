@@ -31,51 +31,32 @@ GeoGbrTools e' un programma a linea di comando per chiamare le API definite sopr
 GeoGbrToools usage:
  * cmd e' un parametro obbligatorio e puo' valere:
     * info : fornnisce inbformazioni su un sorgente o su un intero folder;
-    * create : fornisce 
-    * import
-    * copy
-    * delete
+    * create : crea un raster con le caratteristiche desiderate;
+    * import : crea un raster con le caratteristiche adeguato a contenere il raster sorgente o il folder sorgente indicato; l'estensione del raster e' automaticamente calcolata come unione delle estensioni dei sorgenti;
+    * copy : crea un raster con le caratteristiche desiderate e vi copia il raster sorgente o il folder sorgente indicato; l'estensione del raster e' definita dall' utente;
+    * delete : distrugge i files pertinenti del gbr indicato;
  * source e' il path del raster sorgente o del folder contenente i rasters , nei casi :
-    * cmd=info,
-    * cmd=import,
+    * cmd=info
+    * cmd=import
     * cmd=copy
- * dest 
- * options
- * srid 
- * interpolation=[nearestneighbour,bilinear,bicubic]
-
-
-Parameters:
-* cmd is mandatory and can be:
-    info: to obtain the info on a GBR
-    create: to create a new GBR
-    import: to import a file or a folder into a newly created GBR
-    copy: to copy a file or a folder into an existing GBR
-    delete: to delete an existing GBR
-* source is the path of the source file for info, or the source folder file in c
-ase of -cmd=import
-       (parameter ignored by create command)
-* dest is the path of the destination file for import, create and delete command
-s
-       (parameter ignored by info command)
-* srid is an optional parameter and it represents the destination EPSG code
-       (parameter ignored by info and create command)
-* interpolation is an optional parameter and it represents the interpolation mod
-e to employ during copies
-    possible values are nearest, bilinear, bicubic
-       (parameter ignored by info and create command)
-* options are the importing options for the ImportLibrary separated by semi-colo
-ns (;)
-       (parameter ignored by info)
-                        for Gbr driver suitable options:
-                        - GeoreferencedTiles : indicates if the tiles msut have
-georeferences
-                        - tileFormat=[Tiff,Jpeg] :indicates if the tiles are in
-Tiff format or Jpeg format
-                        - jpegQuality=[xx%] :indicates the quality if tileFormat
- is Jpeg
-* res is the resolution in case of -cmd=create
-       (parameter ignored by info and import)
-* bbox is the bounding box of the newly create image
-       (parameter ignored by info and import)
+ * dest e' il path del raster destinazione, nei casi:
+    * cmd=delete
+    * cmd=import
+    * cmd=copy
+ * srid e' lo srid durante la creazion del destinazione;
+ * interpolation (opzionale, biolinear per default) rappresenta il modo di interpolazione da usare nella copia, valido per:
+     * cmd=import 
+     * cmd=copy;
+   possibili valori sono:
+     * nearestneighbour
+     * bilinear
+     * bicubic
+ * options sono le opzioni di importazione, sono separate ";" (punto-e-virgola).
+   Sono specifiche del driver impiegato in scrittura.
+   Per un Gbr possibili opzioni sono:
+     - GeoreferencedTiles : indica se le tiles in formato tiff sono tiff o geotiff;
+     - tileFormat=[Tiff,Jpeg] :indicat se le tiles sono in formato Tiff o Jpeg
+     - jpegQuality=[xx%] :indicates the quality if tileFormat
+* res ie' la risoluzione da usare nella creaziobn di un'immagine
+* bbox e' il bounding box da usare nella creaziobn di un'immagine.
 
