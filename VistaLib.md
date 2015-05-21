@@ -7,7 +7,7 @@ Dati:
  * una insieme di punti in coordinate di immagine;
  * un file xml definente i parametri ''pose'' & ''intrinseci'' di camera (tale file deve essere uploadato tramite POST multipart);
 
-la funzione ImageToTerrain effettua la trasformazione da coordinate di immagine a coordinate cartografiche nel sistema della DEM di una serie di punti utilizzando la DEM per attribuire la corretta altezza ai punti e posizione x,y.
+la funzione ImageToTerrain effettua la trasformazione da coordinate di immagine a coordinate cartografiche (nel sistema della DEM o altro SRS desiderato) di una serie di punti utilizzando la DEM per attribuire la corretta altezza ai punti e posizione x,y tramite calcolo delle intersezioni sul terreno dei raggi visuali uscenti dal punto di vista e passanti per i vari punti dell'immagine.
 
 === Parametri ===
 
@@ -61,13 +61,13 @@ http://www.geoflyer.it/stoc3/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE
 
 == Pt3dToImage ==
 
-
 Dati:
  * una DEM ;
  * una insieme di punti in coordinate cartografiche;
  * un file xml definente i parametri ''pose'' & ''intrinseci'' di camera (tale file deve essere uploadato tramite POST multipart ).
 
 la funzione Pt3dToImage effettua la trasformazione in coordinate di immagine di una serie di punti in coordinate cartografiche nel sistema della DEM .
+Il calcolo si basa sull' algoritmo sopra accennato basato sulle intersezioni sul terreno dei raggi visuali uscenti dal punto di vista e passanti per i vari punti dell'immagine.
 
 === Parametri ===
 
