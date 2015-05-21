@@ -59,15 +59,24 @@ GeoGbrToools usage:
  * res e' la risoluzione da usare nella creazione di un'immagine
  * bbox e' il bounding box da usare nella creazione di un'immagine.
  * filterExt (opzionale) consente di specificare l'estensione dei files da considerare nel caso il parametro source indichi una directory: se specificato solo i files con tale estensione verrano impiegati.
+
+** Nota **
+ I path relativi vengono resi assoluti rispetto alla posizion dell'eseguibile GeoGbrtools.
+
 === Esempi === 
+ * Creazione di un Gbr di caratteristiche specificate:
+{{{
+GeoGbrTools -cmd=create -dest=test.gbr -dest=.\testdata\test1_95.gbr -srid=3003 -options=tileFormat=tiff -bbox=1500000,4500000,1550000,4550000 -res=8
+}}}
+
  * Importazione di un ecw in un gbr con tiles di tipo jpeg e quality=95%:
 
 {{{
-GeoGbrTools-cmd=import -source=.\testdata\ecw1\026100w.ecw -dest=.\testdata\test1_95.gbr -srid=3003 -options=tileFormat=jpeg;jpegQuality=95
+GeoGbrTools -cmd=import -source=.\testdata\ecw1\026100w.ecw -dest=.\testdata\test1_95.gbr -srid=3003 -options=tileFormat=jpeg;jpegQuality=95
 }}}
 
  * Importazione di un folder contenente ecw multipli in un solo gbr con tiles di tipo jpeg e quality=95%:
 
 {{{
-GeoGbrTools-cmd=import -source=.\testdata\ecw3\ -dest=.\testdata\test1_95.gbr -srid=3003 -options=tileFormat=jpeg;jpegQuality=95
+GeoGbrTools -cmd=import -source=.\testdata\ecw3\ -dest=.\testdata\test1_95.gbr -srid=3003 -options=tileFormat=jpeg;jpegQuality=95
 }}}
