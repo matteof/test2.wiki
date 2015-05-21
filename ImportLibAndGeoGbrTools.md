@@ -9,6 +9,16 @@ Le seguenti API sono esposte come funzioni DLL, richiamabili direttamente da C++
 Quindi, nel tipico caso d'uso, l'importazione di più coverage puo' avvenire indicando la cartella dove sono presenti i coverage, che dovranno essere coerenti in proiezione e scala, senza la necessità di ciclare sui file di coverage. E' quindi compito del chiamante salvare le informazioni relative ai bounding box delle immagini caricate nella propria base dati, poiché il formato raster GBR non prevede il salvataggio di informazioni vettoriali; il chiamante puo' unire, dissolvendo, tali geometrie in un unico poligono che indica il quadro di unione coperto dall'unico GBR.
 Dissolvere i bounding box ha l'effetto benifico di fare in modo che il server DBMap_WMS non richiami più volte il caricamento della stessa immagine per ingombri separati in fase di importazione, ma in realtà uniti nella stessa GBR.
 
+
+=== ImportLib API ===
+
+La documentazione delle API esposte da ImportLib e' reperibile a:
+[http://www.geoflyer.it/abaco/3drasterserver/doc/ImportLib/html/_import_lib__c_8h.html ImportLib C API]
+
+[http://www.geoflyer.it/abaco/3drasterserver/doc/ImportLib/html/_import_lib__c_8h.html ImportLib C++ API]
+
+
+
 == Caricamento delle coverage (GeoGbrTool) ==
 
 GeoGbrTools e' un programma a linea di comando per chiamare le API precedentemente definite, e un documento di riferimento per le API.
