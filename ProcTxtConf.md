@@ -118,7 +118,7 @@ Sono stati aggiunti i parametri: '''priority''' per determinare l'ordine di dise
 Ad esempio il nodo:
 
 {{{
-<Ways		class="ProceduralWayTexture"  id="cycleway_asphalt" 											vectorLayerId="OSM_NETHERLAND"
+<Ways class="ProceduralWayTexture"  id="cycleway_asphalt" vectorLayerId="OSM_NETHERLAND"
 overrideFilterString="(highway='cycleway') AND (surface IS NULL OR surface='asphalt') AND (layer IS NULL OR layer !='-1')"
 procTxtId="CYCLEWAY" seedMode="local" roadwayWidth="5.25" priority="210"/>
 }}}
