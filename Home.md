@@ -65,7 +65,15 @@ Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
 
 [wiki:Administrate#identifierConfigProcView " > Amministrazione del sottosistema Visualizzazione Procedurale"]
 
-[wiki:3drfConnPool " > Pool di connessioni 3drf "] ''new! ''
+[wiki:3drfConnPool " > Pool di connessioni 3drf "]
+
+[wiki:VistaLib " >Calcolo Footprint immagini con DEM "]
+
+[wiki:GeoImageLib" >API per accesso a formato GBR "]
+
+[wiki:GeoGbrTools" >API e tool per caricamento coverage "]
+
+
 
 [[BR]]
 [[BR]]
