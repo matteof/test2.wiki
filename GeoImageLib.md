@@ -16,4 +16,6 @@ Il formato GBR è basato su file e non supporta caratteristiche di storicizzazio
 
 La documentazione in formato Doxygen e' disponibile a:
 
-[http://www.geoflyer.it/abaco/3drasterserver/doc/GeoImageLib/html/index.html GeoImageLib]
+[http://www.geoflyer.it/abaco/3drasterserver/doc/GeoImageLib/html/index.html GeoImageLib home]
+
+[http://www.geoflyer.it/abaco/3drasterserver/doc/GeoImageLib/html/_geo_image_lib_8h.html GeoImageLib API]
