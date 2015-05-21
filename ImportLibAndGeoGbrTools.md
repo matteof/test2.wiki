@@ -1,7 +1,7 @@
 == Caricamento delle coverage (API) ==
 La libreria ImportLib fornisce le API per creare un GBR e caricare le coverage all'interno di un unico file GBR.
 
-Le seguenti API sono esposte come funzioni DLL, richiamabili direttamente da C++:
+Le seguenti API sono esposte come funzioni DLL, richiamabili direttamente da C / C++:
  * '''creazione GBR''', funzione che prende in input: la dimensione in pixel dell'immagine, il sistema di riferimento, le coordinate del punto in alto a sinistra e la risoluzione (m/pixel);
  * '''importazione di un coverage in un GBR''': funzione che prende in input il path di un coverage locale (raggiungibile tramite SMB) al GBR e alla DLL e copia il coverage in una GBR esistente; restituisce il bounding box, in proiezione del GBR, del coverage appena caricato;
  * '''caricamento di una cartella''': questa funzione prende in input un path locale di una cartella, esamina i coverage contenuti in questa cartella, crea un GBR con proiezione, risoluzione e dimensione automaticamente adattate ad importare tutti i file nella cartella; restituisce in output l'identificativo del GBR creato e i bounding box delle coverage caricate;
