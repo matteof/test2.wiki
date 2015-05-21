@@ -23,5 +23,59 @@ La documentazione delle API esposte da ImportLib e' reperibile a:
 
 == Caricamento delle coverage (GeoGbrTool) ==
 
-GeoGbrTools e' un programma a linea di comando per chiamare le API precedentemente definite, e un documento di riferimento per le API.
+GeoGbrTools e' un programma a linea di comando per chiamare le API definite sopra.
+
+
+=== Parametri === 
+
+GeoGbrToools usage:
+ * cmd e' un parametro obbligatorio e puo' valere:
+    * info : fornnisce inbformazioni su un sorgente o su un intero folder;
+    * create : fornisce 
+    * import
+    * copy
+    * delete
+ * source e' il path del raster sorgente o del folder contenente i rasters , nei casi :
+    * cmd=info,
+    * cmd=import,
+    * cmd=copy
+ * dest 
+ * options
+ * srid 
+ * interpolation=[nearestneighbour,bilinear,bicubic]
+
+
+Parameters:
+* cmd is mandatory and can be:
+    info: to obtain the info on a GBR
+    create: to create a new GBR
+    import: to import a file or a folder into a newly created GBR
+    copy: to copy a file or a folder into an existing GBR
+    delete: to delete an existing GBR
+* source is the path of the source file for info, or the source folder file in c
+ase of -cmd=import
+       (parameter ignored by create command)
+* dest is the path of the destination file for import, create and delete command
+s
+       (parameter ignored by info command)
+* srid is an optional parameter and it represents the destination EPSG code
+       (parameter ignored by info and create command)
+* interpolation is an optional parameter and it represents the interpolation mod
+e to employ during copies
+    possible values are nearest, bilinear, bicubic
+       (parameter ignored by info and create command)
+* options are the importing options for the ImportLibrary separated by semi-colo
+ns (;)
+       (parameter ignored by info)
+                        for Gbr driver suitable options:
+                        - GeoreferencedTiles : indicates if the tiles msut have
+georeferences
+                        - tileFormat=[Tiff,Jpeg] :indicates if the tiles are in
+Tiff format or Jpeg format
+                        - jpegQuality=[xx%] :indicates the quality if tileFormat
+ is Jpeg
+* res is the resolution in case of -cmd=create
+       (parameter ignored by info and import)
+* bbox is the bounding box of the newly create image
+       (parameter ignored by info and import)
 
