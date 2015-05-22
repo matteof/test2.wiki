@@ -19,11 +19,15 @@ La documentazione delle API esposte da ImportLib e' reperibile a:
 
 [http://www.geoflyer.it/abaco/3drasterserver/doc/ImportLib/html/class_u_import_lib.html ImportLib C++ API]
 
+
+** Note **
+ImportLibSdk viene fornito con plugin gdal_ECW_JP2ECW per Win32/Win64/Linux64 al fine di suppportare le immagini ECW.
+Il plugin gdal_ECW_JP2ECW, linkato verso ECW SDK ecw_sdk_5.2.1 (Desktop Read Only), va posto nella cartella ''gdal_plugins'' che deve essere contenuto nella stessa directory che contiene la libreria dinamica ImportLib.
+
 == Caricamento delle coverage (GeoGbrTool) ==
 
-'''GeoGbrTools''' e' un programma  per chiamare da linea di comando le API definite sopra .
-Viene fornito con apposito plugin gdal_ECW_JP2ECW che consente l'apertura di immagini ECW.
-Il plugin gdal_ECW_JP2ECW, linkato verso ECW SDK ecw_sdk_5.2.1 (Desktop Read Only), va posto nella cartella ''gdal_plugins'' che deve essere contenuto nella stessa directory che contiene ImportLib.dll/so.
+'''GeoGbrTools''' e' un programma  per chiamare da linea di comando le API definite sopra.
+Viene fornito con il suddetto plugin gdal_ECW_JP2ECW che consente l'apertura di immagini ECW.
 
 === Parametri === 
 
