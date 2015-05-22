@@ -77,7 +77,7 @@ GeoGbrToools usage:
 GbrTools.exe -cmd=create -bbox=1609315.25,5050642.75,1731743.25,5159134.75 -srid=3003 -res=8 -dest=f:/prova.gbr
 }}}
 
-Log:
+Output:
 
 {{{
 GeoGbrTools v1.0.0
@@ -99,4 +99,196 @@ GeoGbrTools -cmd=import -source=.\testdata\ecw1\026100w.ecw -dest=.\testdata\tes
 
 {{{
 GeoGbrTools -cmd=import -source=.\testdata\ecw3\ -dest=.\testdata\test1_95.gbr -srid=3003 -options=tileFormat=jpeg;jpegQuality=95
+}}}
+
+ * Copia del contenuto di un folder in un gbr preesistente:
+
+
+{{{
+GeoGbrTools.exe -cmd=copy -source=f:\mezzocorona\tmp\ -dest=f:\prova.gbr  -srid=3003
+}}}
+
+Output:
+{{{
+GeoGbrTools v1.0.0
+Using for CSV : D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008//csv
+Using for PROJ4 : D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008//csv
+ * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008/drivers/3drfDriver.dll
+Setting GDAL_DRIVER_PATH=D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008/gdal_plugins/
+ * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008/drivers/GdalDriver.dll
+ * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008/drivers/GeoGbrDriver.dll
+ * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008/drivers/GeoTiffDriver.dll
+Scanning: f:\mezzocorona\tmp\027120w.ecw
+Scanning: f:\mezzocorona\tmp\027080w.ecw
+Scanning: f:\mezzocorona\tmp\026150w.ecw
+Scanning: f:\mezzocorona\tmp\026140w.ecw
+Scanning: f:\mezzocorona\tmp\026130w.ecw
+Scanning: f:\mezzocorona\tmp\026110w.ecw
+Scanning: f:\mezzocorona\tmp\026100w.ecw
+Scanning: f:\mezzocorona\tmp\026090w.ecw
+Scanning: f:\mezzocorona\tmp\026070w.ecw
+Scanning: f:\mezzocorona\tmp\026060w.ecw
+Importing f:\mezzocorona\tmp\026060w.ecw
+
+Copying f:\mezzocorona\tmp\026060w.ecw
+(1659535 5151525 1666335 5157515)
+
+Importing f:\mezzocorona\tmp\026070w.ecw
+
+Copying f:\mezzocorona\tmp\026070w.ecw
+(1665915 5151695 1672725 5157695)
+
+Importing f:\mezzocorona\tmp\026090w.ecw
+
+Copying f:\mezzocorona\tmp\026090w.ecw
+(1653285 5145795 1660085 5151785)
+
+Importing f:\mezzocorona\tmp\026100w.ecw
+
+Copying f:\mezzocorona\tmp\026100w.ecw
+(1659675 5145965 1666485 5151955)
+
+Importing f:\mezzocorona\tmp\026110w.ecw
+
+Copying f:\mezzocorona\tmp\026110w.ecw
+(1666075 5146145 1672885 5152135)
+
+Importing f:\mezzocorona\tmp\026130w.ecw
+
+Copying f:\mezzocorona\tmp\026130w.ecw
+(1653425 5140235 1660235 5146225)
+
+Importing f:\mezzocorona\tmp\026140w.ecw
+
+Copying f:\mezzocorona\tmp\026140w.ecw
+(1659825 5140415 1666635 5146405)
+
+Importing f:\mezzocorona\tmp\026150w.ecw
+
+Copying f:\mezzocorona\tmp\026150w.ecw
+(1666225 5140585 1673045 5146575)
+
+Importing f:\mezzocorona\tmp\027080w.ecw
+
+Copying f:\mezzocorona\tmp\027080w.ecw
+(1697865 5152655 1704695 5158675)
+
+Importing f:\mezzocorona\tmp\027120w.ecw
+
+Copying f:\mezzocorona\tmp\027120w.ecw
+(1698045 5147105 1704885 5153125)
+
+Info on   f:\mezzocorona\tmp\027120w.ecw
+  valid  1
+  SRID   32767
+  NESW   1698045.2500000000, 5141084.7500000000, 1704885.2500000000, 5153124.750
+0000000
+  scale  0.5000000000m/px
+  PAO    1
+  width  13680.0000000000
+  height 24080.0000000000
+  type   RGB
+
+Info on   f:\mezzocorona\tmp\027080w.ecw
+  valid  1
+  SRID   32767
+  NESW   1697865.2500000000, 5146634.7500000000, 1704695.2500000000, 5158674.750
+0000000
+  scale  0.5000000000m/px
+  PAO    1
+  width  13660.0000000000
+  height 24080.0000000000
+  type   RGB
+
+Info on   f:\mezzocorona\tmp\026150w.ecw
+  valid  1
+  SRID   32767
+  NESW   1666225.2500000000, 5134594.7500000000, 1673045.2500000000, 5146574.750
+0000000
+  scale  0.5000000000m/px
+  PAO    1
+  width  13640.0000000000
+  height 23960.0000000000
+  type   RGB
+
+Info on   f:\mezzocorona\tmp\026140w.ecw
+  valid  1
+  SRID   32767
+  NESW   1659825.2500000000, 5134424.7500000000, 1666635.2500000000, 5146404.750
+0000000
+  scale  0.5000000000m/px
+  PAO    1
+  width  13620.0000000000
+  height 23960.0000000000
+  type   RGB
+
+Info on   f:\mezzocorona\tmp\026130w.ecw
+  valid  1
+  SRID   32767
+  NESW   1653425.2500000000, 5134244.7500000000, 1660235.2500000000, 5146224.750
+0000000
+  scale  0.5000000000m/px
+  PAO    1
+  width  13620.0000000000
+  height 23960.0000000000
+  type   RGB
+
+Info on   f:\mezzocorona\tmp\026110w.ecw
+  valid  1
+  SRID   32767
+  NESW   1666075.2500000000, 5140154.7500000000, 1672885.2500000000, 5152134.750
+0000000
+  scale  0.5000000000m/px
+  PAO    1
+  width  13620.0000000000
+  height 23960.0000000000
+  type   RGB
+
+Info on   f:\mezzocorona\tmp\026100w.ecw
+  valid  1
+  SRID   32767
+  NESW   1659675.2500000000, 5139974.7500000000, 1666485.2500000000, 5151954.750
+0000000
+  scale  0.5000000000m/px
+  PAO    1
+  width  13620.0000000000
+  height 23960.0000000000
+  type   RGB
+
+Info on   f:\mezzocorona\tmp\026090w.ecw
+  valid  1
+  SRID   32767
+  NESW   1653285.2500000000, 5139804.7500000000, 1660085.2500000000, 5151784.750
+0000000
+  scale  0.5000000000m/px
+  PAO    1
+  width  13600.0000000000
+  height 23960.0000000000
+  type   RGB
+
+Info on   f:\mezzocorona\tmp\026070w.ecw
+  valid  1
+  SRID   32767
+  NESW   1665915.2500000000, 5145694.7500000000, 1672725.2500000000, 5157694.750
+0000000
+  scale  0.5000000000m/px
+  PAO    1
+  width  13620.0000000000
+  height 24000.0000000000
+  type   RGB
+
+Info on   f:\mezzocorona\tmp\026060w.ecw
+  valid  1
+  SRID   32767
+  NESW   1659535.2500000000, 5145534.7500000000, 1666335.2500000000, 5157514.750
+0000000
+  scale  0.5000000000m/px
+  PAO    1
+  width  13600.0000000000
+  height 23960.0000000000
+  type   RGB
+
+ Dissolved bounds:
+  NESW   1653285.2500000000, 5134244.7500000000, 1704885.2500000000, 5158674.750
+0000000
 }}}
