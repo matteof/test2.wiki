@@ -74,27 +74,20 @@ GeoGbrToools usage:
  * Creazione di un Gbr di caratteristiche specificate:
 
 {{{
-GbrTools.exe -cmd=create -bbox=1609315.25,5050642.75,1731743.25,5159134.75 -srid
-=3003 -res=8 -dest=f:/prova.gbr
+GbrTools.exe -cmd=create -bbox=1609315.25,5050642.75,1731743.25,5159134.75 -srid=3003 -res=8 -dest=f:/prova.gbr
 }}}
 
-Log
+Log:
+
 {{{
 GeoGbrTools v1.0.0
-Using for CSV : D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/wi
-n32-msvc2008//csv
-Using for PROJ4 : D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/
-win32-msvc2008//csv
- * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrToo
-ls/exe/win32-msvc2008/drivers/3drfDriver.dll
-Setting GDAL_DRIVER_PATH=D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrToo
-ls/exe/win32-msvc2008/gdal_plugins/
- * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrToo
-ls/exe/win32-msvc2008/drivers/GdalDriver.dll
- * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrToo
-ls/exe/win32-msvc2008/drivers/GeoGbrDriver.dll
- * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrToo
-ls/exe/win32-msvc2008/drivers/GeoTiffDriver.dll
+Using for CSV : D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008//csv
+Using for PROJ4 : D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008//csv
+ * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008/drivers/3drfDriver.dll
+Setting GDAL_DRIVER_PATH=D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008/gdal_plugins/
+ * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008/drivers/GdalDriver.dll
+ * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008/drivers/GeoGbrDriver.dll
+ * GeoRasterLib loading :D:/DEVEL/BUILDER/ComputingServer_18.06.12/app/GeoGbrTools/exe/win32-msvc2008/drivers/GeoTiffDriver.dll
 }}}
 
  * Importazione di un ecw in un gbr con tiles di tipo jpeg e quality=95%:
