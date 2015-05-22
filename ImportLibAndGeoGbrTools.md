@@ -102,10 +102,9 @@ GeoGbrTools -cmd=import -source=.\testdata\ecw3\ -dest=.\testdata\test1_95.gbr -
 }}}
 
  * Copia del contenuto di un folder in un gbr preesistente:
-
-
+ 
 {{{
-GeoGbrTools.exe -cmd=copy -source=f:\mezzocorona\tmp\ -dest=f:\prova.gbr  -srid=3003
+GeoGbrTools.exe -cmd=copy -source=f:\mezzocorona\tmp\ -dest=f:\prova.gbr -srid=3003
 }}}
 
 Output:
