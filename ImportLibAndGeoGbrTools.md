@@ -107,6 +107,23 @@ GeoGbrTools -cmd=import -source=.\testdata\ecw3\ -dest=.\testdata\test1_95.gbr -
 GeoGbrTools.exe -cmd=copy -source=f:\mezzocorona\tmp\ -dest=f:\prova.gbr -srid=3003
 }}}
 
+In tale caso il contenuto della directory '''f:\mezzocorona\tmp\''', ossia:
+{{{
+027120w.ecw 
+027080w.ecw
+026150w.ecw
+026140w.ecw
+026130w.ecw
+026110w.ecw
+026100w.ecw
+026090w.ecw
+026070w.ecw
+026060w.ecw
+}}}
+
+viene esaminato e se trovato compatibile a livello di modello colore viene copiato 
+sul destinazione '''f:\prova.gbr'''.
+
 Output:
 {{{
 GeoGbrTools v1.0.0
