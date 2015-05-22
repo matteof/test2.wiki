@@ -55,10 +55,10 @@ GeoGbrToools usage:
    Sono specifiche del driver impiegato in scrittura e per un Gbr possibili opzioni sono:
      - GeoreferencedTiles : indica se le tiles in formato tiff sono tiff o geotiff;
      - tileFormat=[Tiff,Jpeg] :indica se le tiles sono in formato Tiff o Jpeg;
-     - jpegQuality=[xx%] :indicat la qualita' in caso di tiles di tipo jpeg;
+     - jpegQuality=[xx%] :indica la qualita' in caso di tiles di tipo jpeg;
  * res e' la risoluzione da usare nella creazione di un'immagine
  * bbox e' il bounding box da usare nella creazione di un'immagine.
- * filterExt (opzionale) consente di specificare l'estensione dei files da considerare nel caso il parametro source indichi una directory: se specificato solo i files con tale estensione verrano impiegati nei casi :
+ * filterExt (opzionale) consente di specificare l'estensione dei files da considerare nel caso il parametro source indichi una directory: se specificato, solo i files con tale estensione verrano impiegati nei casi :
    * cmd=info
    * cmd=copy
    * cmd=import
