@@ -4,7 +4,7 @@
 
 === Librerie .dll/.so ===
  * DLL 3D Raster Server (1.3.6) Versioni Linux 64, Win 64/32:
-   * supporto per immagini gbr RGB nel ComputingServer;
+   * supporto per immagini gbr RGB e grayscale 8 bit nel ComputingServer;
    * nuove funzioni per il calcolo del footprint di immagini aeree a partire dalla DEM;
    * GeoGbrTools applicativo da riga di comando per la creazione di gbr l'importazione da singolo file o da folder
    * ImportLibSdk libreria per la creazione e l'importazione programmatica di immagini gbr
