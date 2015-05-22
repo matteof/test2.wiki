@@ -6,9 +6,9 @@
  * DLL 3D Raster Server (1.3.6) Versioni Linux 64, Win 64/32:
    * supporto per immagini gbr RGB e grayscale 8 bit nel ComputingServer;
    * nuove funzioni per il calcolo del footprint di immagini aeree a partire dalla DEM;
-   * GeoGbrTools applicativo da riga di comando per la creazione di gbr l'importazione da singolo file o da folder
-   * ImportLibSdk libreria per la creazione e l'importazione programmatica di immagini gbr
-   * GeoImageLibSdk libreria per l' accesso in lettura di immagini gbr
+   * [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/ImportLibAndGeoGbrTools GeoGbrTools] applicativo da riga di comando per la creazione di gbr l'importazione da singolo file o da folder
+   * [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/ImportLibAndGeoGbrTools ImportLibSdk] libreria per la creazione e l'importazione programmatica di immagini gbr
+   * [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GeoImageLib GeoImageLibSdk] libreria per l' accesso in lettura di immagini gbr
 
   [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.6_win64.rar DLL 3D Raster Server (1.3.6) Windows 64 bit].
 
