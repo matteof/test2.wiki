@@ -65,8 +65,10 @@ GeoGbrToools usage:
 ** Nota **
  I path relativi vengono resi assoluti rispetto alla posizione dell'eseguibile GeoGbrtools.
 
-=== Esempi === 
+=== Esempi ===
+
  * Creazione di un Gbr di caratteristiche specificate:
+
 {{{
 GeoGbrTools -cmd=create -dest=test.gbr -dest=.\testdata\test1_95.gbr -srid=3003 -options=tileFormat=tiff -bbox=1500000,4500000,1550000,4550000 -res=8
 }}}
