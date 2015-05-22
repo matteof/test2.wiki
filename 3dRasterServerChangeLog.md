@@ -16,6 +16,11 @@
 
   [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.6_linux64.rar DLL 3D Raster Server (1.3.6) Linux 64 bit].
 
+  [http://www.geoflyer.it/abaco/3drasterserver/GeoGbrTools_1.3.6_win64.rar GeoGbrTools applicativo da riga di comando 64 bit (Windows) per l'importazione e la creazione di gbr]
+  [http://www.geoflyer.it/abaco/3drasterserver/ImportLibSdk_1.3.6.rar ImportLib libreria per Windows 32 bit/64bit e Linux 64 bit per  l'importazione e la manipolazione di gbr]
+
+  [http://www.geoflyer.it/abaco/3drasterserver/GeoImageLibSdk_1.3.6.rar GeoImageLib libreria per Windows 32 bit/64bit e Linux 64 bit per la lettura di di gbr]
+
  * DLL 3D Raster Server (1.3.5) Versioni Linux 64, Win 64/32:
    * riorganizzazione e razionalizzione dell'albero di deployment del ComputingServer (Win32, Win64, Linux64), conformemente al nuovo assetto delle librerie richiesto per la configurabilita' ; sono stati migliorati il sistema di script per la compilazione e deployment; e' stato migliorato l'insieme di dipendenze delle librerie dinamiche in particolare per linux 64;
    * sviluppo pool di connessioni per raster 3drf su postgres e oracle;
@@ -28,12 +33,6 @@
   [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.5_win32.rar DLL 3D Raster Server (1.3.5) Windows 32 bit].
 
   [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.5_linux64.rar DLL 3D Raster Server (1.3.5) Linux 64 bit].
-
-  [http://www.geoflyer.it/abaco/3drasterserver/GeoGbrTools_1.3.6_win64.rar GeoGbrTools applicativo da riga di comando 64 bit (Windows) per l'importazione e la creazione di gbr]
-  [http://www.geoflyer.it/abaco/3drasterserver/ImportLibSdk_1.3.6.rar ImportLib libreria per Windows 32 bit/64bit e Linux 64 bit per  l'importazione e la manipolazione di gbr]
-
-  [http://www.geoflyer.it/abaco/3drasterserver/GeoImageLibSdk_1.3.6.rar GeoImageLib libreria per Windows 32 bit/64bit e Linux 64 bit per la lettura di di gbr]
-
 
  * DLL 3D Raster Server (1.3.0) Versioni Linux 64, Win 64/32. Nuove funzioni: curve di livello; calcolo area compresa in un range di altezze; calcolo area con pendenza compresa in un range di pendenze; disegno dello shading della DEM nella visualizzazione procedurale; API per l'amministrazione del Computing Server e del sottosistema procedurale.
 
