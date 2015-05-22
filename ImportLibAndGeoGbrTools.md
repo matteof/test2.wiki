@@ -21,8 +21,8 @@ La documentazione delle API esposte da ImportLib e' reperibile a:
 
 
 ** Note **
-ImportLibSdk viene fornito con plugin gdal_ECW_JP2ECW per Win32/Win64/Linux64 al fine di suppportare le immagini ECW.
-Il plugin gdal_ECW_JP2ECW, linkato verso ECW SDK ecw_sdk_5.2.1 (Desktop Read Only), va posto nella cartella ''gdal_plugins'' che deve essere contenuto nella stessa directory che contiene la libreria dinamica ImportLib.
+ImportLibSdk viene fornito con plugin gdal_ECW_JP2ECW per Win32/Win64/Linux64 al fine di supportare le immagini ECW.
+Il plugin gdal_ECW_JP2ECW, linkato verso ECW SDK ecw_sdk_5.2.1 (licenza Desktop Read Only), va posto nella cartella ''gdal_plugins'' che deve essere contenuto nella stessa directory che contiene la libreria dinamica ImportLib.
 
 == Caricamento delle coverage (GeoGbrTool) ==
 
