@@ -61,7 +61,7 @@ GeoGbrToools usage:
      - jpegQuality=[xx%] :indica la qualita' in caso di tiles di tipo jpeg;
  * res e' la risoluzione da usare nella creazione di un'immagine
  * bbox e' il bounding box da usare nella creazione di un'immagine.
- * filterExt (opzionale) consente di specificare l'estensione dei files da considerare nel caso il parametro source indichi una directory: se specificato, solo i files con tale estensione verrano impiegati nei casi :
+ * filterExt (opzionale) consente di specificare l'estensione dei files da considerare nel caso il parametro source indichi una directory; tale parametro e' significativo nei casi :
    * cmd=info
    * cmd=copy
    * cmd=import
