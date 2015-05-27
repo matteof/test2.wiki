@@ -11,26 +11,31 @@ Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.i
  I pacchetti non sono ancora nel nostro sistema di rilasci con versionamento (apprelease), perché la versione è preliminare. In futuro saranno spostati.
 
 === Librerie ===
- * DLL 3D Raster Server (1.3.5) Versioni Linux 64, Win 64/32:
-   * riorganizzazione e razionalizzione dell'albero di deployment del ComputingServer (Win32, Win64, Linux64), conformemente al nuovo assetto delle librerie richiesto per la configurabilita' ; sono stati migliorati il sistema di script per la compilazione e deployment; e' stato migliorato l'insieme di dipendenze delle librerie dinamiche in particolare per linux 64;
-   * sviluppo pool di connessioni per raster 3drf su postgres e oracle;
-   * sviluppo pool di connessioni per il sottosistema procedurale su postgres e oracle;
-   * sviluppo dei RasterSource di tipo shared: cache delle tile condivisa tra differenti richieste e accessibile in modo concorrente;
-   * migliore supporto delle ferrovie nel sottosistema di visualizzazione procedurale.
+
+ * DLL 3D Raster Server (1.3.6) Versioni Linux 64, Win 64/32:
+   * supporto per immagini gbr RGB e grayscale 8 bit nel ComputingServer;
+   * nuove funzioni per il calcolo del footprint di immagini aeree a partire dalla DEM;
+   * [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/ImportLibAndGeoGbrTools GeoGbrTools] applicativo da riga di comando per la creazione di gbr l'importazione da singolo file o da folder
+   * [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/ImportLibAndGeoGbrTools ImportLibSdk] libreria per la creazione e l'importazione programmatica di immagini gbr
+   * [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GeoImageLib GeoImageLibSdk] libreria per l' accesso in lettura di immagini gbr
+
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.6_win64.rar DLL 3D Raster Server (1.3.6) Windows 64 bit].
+
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.6_win32.rar DLL 3D Raster Server (1.3.6) Windows 32 bit].
+
+  [http://www.geoflyer.it/abaco/3drasterserver/GeoGbrTools_1.3.6_win64.rar GeoGbrTools applicativo da riga di comando 64 bit (Windows) per l'importazione e la creazione di gbr]
+
+  [http://www.geoflyer.it/abaco/3drasterserver/ImportLibSdk_1.3.6.rar ImportLib libreria per Windows 32 bit/64bit e Linux 64 bit per  l'importazione e la manipolazione di gbr]
+
+  [http://www.geoflyer.it/abaco/3drasterserver/GeoImageLibSdk_1.3.6.rar GeoImageLib libreria per Windows 32 bit/64bit e Linux 64 bit per la lettura di di gbr]
 
 Per una lista completa della features si veda [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerChangeLog ChangeLog]
  
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.5_win64.rar DLL 3D Raster Server (1.3.5) Windows 64 bit].
-
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.5_win32.rar DLL 3D Raster Server (1.3.5) Windows 32 bit].
-
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.5_linux64.rar DLL 3D Raster Server (1.3.5) Linux 64 bit].
-
 === Servlet ===
 
-versione 1.3.5
- * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.3.5.rar 3D Raster Servlet ] : migliore supporto upload : e' possibile uploadare files direttamente nelle richieste WPS di tipo POST multipart, senza necessita' di appoggiarsi a servizi esterni.
- * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.3.5.rar Applicativo client web 1.3.5] : fixes
+versione 1.3.6
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.3.6.rar 3D Raster Servlet ] : supporto GBR
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.3.6.rar Applicativo client web 1.3.6] : supporto GBR, fixes
 
 === Database ===
  * versione Db postgis 1.5
