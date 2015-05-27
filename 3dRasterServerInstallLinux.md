@@ -10,17 +10,15 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
 == Pacchetti da Scaricare ==
 
 === Librerie ===
- * 3D Raster Server (1.3.5) Versione Linux 64
-   * riorganizzazione e razionalizzione dell'albero di deployment del ComputingServer  conformemente al nuovo assetto delle librerie richiesto per la configurabilita' ; sono stati migliorati il sistema di script per la compilazione e deployment; e' stato migliorato l'insieme di dipendenze delle librerie dinamiche;
-   * sviluppo pool di connessioni per raster 3drf su postgres e oracle;
-   * sviluppo pool di connessioni per il sottosistema procedurale su postgres e oracle;
-   * sviluppo dei RasterSource di tipo shared: cache delle tile condivisa tra differenti richieste e accessibile in modo concorrente;
-   * migliore supporto delle ferrovie nel sottosistema di visualizzazione procedurale. 
-
+ * DLL 3D Raster Server (1.3.6) Versioni Linux 64, Win 64/32:
+   * supporto per immagini gbr RGB e grayscale 8 bit nel ComputingServer;
+   * nuove funzioni per il calcolo del footprint di immagini aeree a partire dalla DEM;
+   * [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/ImportLibAndGeoGbrTools GeoGbrTools] applicativo da riga di comando per la creazione di gbr l'importazione da singolo file o da folder
+   * [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/ImportLibAndGeoGbrTools ImportLibSdk] libreria per la creazione e l'importazione programmatica di immagini gbr
+   * [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/GeoImageLib GeoImageLibSdk] libreria per l' accesso in lettura di immagini gbr
    Per una lista completa della features si veda [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerChangeLog ChangeLog]
 
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.5_linux64.rar DLL 3D Raster Server (1.3.5) Linux 64 bit] 
-
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.6_linux64.rar DLL 3D Raster Server (1.3.6) Linux 64 bit] 
  
 
  * IPP (ATTENZIONE! E' necessaria una licenza per l'uso della libreria IPP)
@@ -31,9 +29,9 @@ Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3
   
 === Servlet ===
 
-versione 1.2.1 ( e' la minima versione da impiegare su linux ):
- * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.X.1.rar 3D Raster Servlet ] : aggiunto supporto piattaforma per linux.
- * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.X.1.rar Applicativo client web 1.X.1] : per le feature presenti [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall#Servlet si veda qui.]
+versione 1.3.6 ( la 1.2.1 e' la minima versione da impiegare su linux ):
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.3.6.rar 3D Raster Servlet ] : aggiunto supporto piattaforma per linux.
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.3.6.rar Applicativo client web 1.3.6] : per le feature presenti [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall#Servlet si veda qui.]
 
 === Dati di esempio ===
 
