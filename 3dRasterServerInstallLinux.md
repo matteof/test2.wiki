@@ -77,7 +77,7 @@ Se necessario impostare manualmentte la variabile LD_LIBRARY_PATH (come descrito
 
 * Installare le librerie Cairo (per la visualizzazione procedurale) :yum install libcairo
 
-Si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' i .so del !ComputingServer.
+Si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' le shared libraries .so del !ComputingServer.
 
 === Installazione Tomcat ===
 Prerequisiti
