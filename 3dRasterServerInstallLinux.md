@@ -125,6 +125,36 @@ Si noti che il computing server correntemente ha necessita' di almeno 256 MB per
  
 [[BR]][[BR]]
 
+Un template di script di avvio del computing server e' il seguente:
+
+{{{
+#!/bin/sh
+#for core dumps
+ulimit -c unlimited
+
+export KMP_AFFINITY=none
+export CS_BASE_DIR=/opt/ComputingServer
+
+export CS_DLL_DIR=$CS_BASE_DIR/lib/
+
+#logging
+export CS_REQUEST_LOG_FILE=/home/devel/cs.log
+
+export LD_LIBRARY_PATH=$CS_DLL_DIR:/opt/intel/lib/intel64/:/opt/intel/ipp/lib/intel64/:"$CS_DLL_DIR"algos:/usr/lib64
+
+#start di tomcat
+cd /home/devel/Tomcat_7.0.11_x64/bin/
+
+export LD_PRELOAD=$CS_DLL_DIR/algos/libVistaAlgos.so:/opt/ComputingServer/lib/libopencv_core.so:/opt/ComputingServer/lib/libopencv_imgproc.so:$CS_DLL_DIR/libRasterEdit.so
+
+echo $PATH
+echo $LD_LIBRARY_PATH
+
+./catalina.sh run
+
+
+}}}
+
 == Deploy su Tomcat ==
 
 === Deploy della 3D Raster Servlet ===
