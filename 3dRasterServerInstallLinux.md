@@ -114,7 +114,7 @@ KMP_AFFINITY=none
 }}}
 
 [[BR]]
- 
+In definitiva e' opportuno effettuare l'impostazioni di tali variabili d'ambiente in un opportuno script di avvio , come si vedra' nella sezione seguente.
 
 == Avviare Tomcat ==
 === Script di esempio per far partire Tomcat + !ComputingServer ===
