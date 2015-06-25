@@ -90,7 +90,7 @@ set PATH=D:\ComputingServer\lib;D:\ComputingServer\lib\IPP\;%PATH%;
 }}}
 === DLL distribuite da terze parti ===
 
-* Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft"] 
+* Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft 2008"]  per la versione win32; analogamente : installare i runtime vs 2010 per la versione win64.
 * Installare [http://www.postgresql.org/download/ "Postgres 9.x 32bit"] con estensione PostGIS [http://postgis.refractions.net/download/windows/pg91/postgis-pg91-setup-1.5.4-2.exe "PostGIS 32bit"]
 NOTA: Nel caso si installi Postgres  9.2 occorre l'estensione PostGIS 2, e occorre eseguire lo script legacy.sql che si trova nella directory
 C:\Program Files\PostgresPlus\9.xxx\share\contrib\postgis-2.1
