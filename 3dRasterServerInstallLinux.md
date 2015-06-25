@@ -86,6 +86,25 @@ Se necessario impostare manualmentte la variabile LD_LIBRARY_PATH (come descrito
 
 Si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' le shared libraries .so del !ComputingServer.
 
+=== Nota circa dipendenze dei programmi GRASS GIS 7.1===
+Se si utilizza la versione GRASS GIS 7.1 fornita insieme al ComputingServer, per il corretto funzionamento dei programmi sottosistema GRASS GIS sono necessarie le seguenti librerie shared:
+
+{{{
+libgeos-3.2.0.so
+libgdal1.6.0.so.1
+libtiff.so.4
+}}}
+Queste NON sono state fornite con la suddetta versione GRASS 7.1.
+Pertanto ci sono le seguenti possibilita':
+ * vengono ottenute a parte e installate nella cartella $CS_DLL_DIR/GRASS_7.1/lib/
+ * si utilizza una altra versione di GRASS 7.xxx
+ * si effettua un relink che si e' visto efficace:
+{{{
+ln -sf $CS_DLL_DIR/GRASS_GIS_7.1/lib/libgeos-3.2.2.so libgeos-3.2.0.so
+ln -sf $CS_DLL_DIR/libgdal.so   libgdal1.6.0.so.1
+ln -sf $CS_DLL_DIR/GRASS_GIS_7.1/lib/libtiff.so.3   libtiff.so.4
+}}}
+
 === Installazione Tomcat ===
 Prerequisiti
  * '''Java jdk1.6.0_26'''
@@ -94,6 +113,7 @@ Prerequisiti
 Se necessario, impostare la variabile d'ambiente JAVA_HOME (oppure JRE_HOME).
 
 [[BR]]
+
 
 == Variabili d'ambiente ==
 
@@ -130,25 +150,6 @@ export LD_LIBRARY_PATH=$CS_DLL_DIR:/Servers/ComputingServer/lib/ipp/:"$CS_DLL_DI
 export LD_PRELOAD=$CS_DLL_DIR/algos/libVistaAlgos.so:/Servers/ComputingServer/lib/libopencv_core.so:/Servers/ComputingServer/lib/libopencv_imgproc.so:$CS_DLL_DIR/libRasterEdit.so
 export CATALINA_HOME=/Servers/ComputingServer/apache-tomcat-6.0.44
 export LANG=en_US.UTF-8
-}}}
-
-=== Nota circa programmi GRASS GIS 7.1===
-Se si utilizza la versione GRASS GIS 7.1 fornita insieme al ComputingServer, per il corretto funzionamento dei programmi sottosistema GRASS GIS sono necessarie le seguenti librerie shared:
-
-{{{
-libgeos-3.2.0.so
-libgdal1.6.0.so.1
-libtiff.so.4
-}}}
-Queste NON sono state fornite con la suddetta versione GRASS 7.1.
-Pertanto ci sono le seguenti possibilita':
- * vengono ottenute a parte e installate nella cartella $CS_DLL_DIR/GRASS_7.1/lib/
- * si utilizza una altra versione di GRASS 7.xxx
- * si effettua un relink che si e' visto efficace:
-{{{
-ln -sf $CS_DLL_DIR/GRASS_GIS_7.1/lib/libgeos-3.2.2.so libgeos-3.2.0.so
-ln -sf $CS_DLL_DIR/libgdal.so   libgdal1.6.0.so.1
-ln -sf $CS_DLL_DIR/GRASS_GIS_7.1/lib/libtiff.so.3   libtiff.so.4
 }}}
 
 == Avviare Tomcat ==
