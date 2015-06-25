@@ -87,7 +87,7 @@ Se necessario impostare manualmentte la variabile LD_LIBRARY_PATH (come descrito
 Si dovra' garantire che tali dll siano nel LD_LIBRARY_PATH o nella stessa directory dell'eseguibile che carichera' le shared libraries .so del !ComputingServer.
 
 === Nota circa dipendenze dei programmi GRASS GIS 7.1===
-Se si utilizza la versione GRASS GIS 7.1 fornita insieme al ComputingServer, per il corretto funzionamento dei programmi sottosistema GRASS GIS sono necessarie le seguenti librerie shared:
+Se si utilizza la versione GRASS GIS 7.1 fornita insieme al ComputingServer, per il corretto funzionamento dei programmi sottosistema GRASS GIS sono necessarie le seguenti librerie shared :
 
 {{{
 libgeos-3.2.0.so
@@ -96,7 +96,7 @@ libtiff.so.4
 }}}
 Queste NON sono state fornite con la suddetta versione GRASS 7.1.
 Pertanto ci sono le seguenti possibilita':
- * vengono ottenute a parte e installate nella cartella $CS_DLL_DIR/GRASS_7.1/lib/
+ * vengono ottenute a parte e installate nella cartella $CS_DLL_DIR/GRASS_7.1/lib/, dove si suppone (vedi sezione successiva) che la variabile di ambiente CS_DLL_DIR contenga la  cartella che contiene le librerie dinamiche .so del Computing Server (es: /Servers/ComputingServer/lib ): 
  * si utilizza una altra versione di GRASS 7.xxx
  * si effettua un relink che si e' visto efficace:
 {{{
