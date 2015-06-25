@@ -67,7 +67,7 @@ Ad esempio l'avvio del server puo' essere effettuato come segue:
 
 {{{
 
-set CS_DLL_DIR=C:\ComputingServer\
+set CS_DLL_DIR=D:\ComputingServer\lib
 
 set PATH=%CS_DLL_DIR%;%PATH%;
 	 
@@ -77,14 +77,17 @@ catalina start
 
 }}}
 
-Nelle prossime releases ( > 1.0.0) del ComputingServer (Processor.dll > 1.0.0.2) questo requisito verra' rimosso.
-
 Inoltre le DLL ausiliarie potranno trovarsi indifferentemente oltre che nelle directory del PATH anche in:
 
 * ComputingServer
 * ComputingServer\algos
 * ComputingServer\drivers
 
+Oltre la cartella di home %CS_DLL_DIR%, PATH deve contenere anche la directory contenente la libreria IPP (vedi dopo). Ad esempio, supponendo che IPP sia installata in D:\ComputingServer\lib\IPP allora avremo :
+{{{
+set CS_DLL_DIR=%D:\ComputingServer\lib%
+set PATH=D:\ComputingServer\lib;D:\ComputingServer\lib\IPP\;%PATH%;
+}}}
 === DLL distribuite da terze parti ===
 
 * Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft"] 
