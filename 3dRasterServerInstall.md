@@ -91,6 +91,7 @@ Inoltre le DLL ausiliarie potranno trovarsi indifferentemente oltre che nelle di
 * Installare [http://www.postgresql.org/download/ "Postgres 9.x 32bit"] con estensione PostGIS [http://postgis.refractions.net/download/windows/pg91/postgis-pg91-setup-1.5.4-2.exe "PostGIS 32bit"]
 NOTA: Nel caso si installi Postgres  9.2 occorre l'estensione PostGIS 2, e occorre eseguire lo script legacy.sql che si trova nella directory
 C:\Program Files\PostgresPlus\9.xxx\share\contrib\postgis-2.1
+* E' possibile che sul server non siano presenti dll dei runtime di visual studio 2010 (msvcr100.dll,msvcrp100.dll) necessarie ai programmi di GRASS GIS, che implementano alcune delle funzionalita' del ComputingServer (calcolo dell outlet Basin, calcolo della mappa di visibilita'). Tali dll sono disponibili [http://www.geoflyer.it/abaco/3drasterserver/msvc100_redist.rar qui].
 * Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP] oppure da remoto [http://www.geoflyer.it/navionics/3dus/source/w_ipp_7.0.2.154_ia32.exe IPP].
 
 Ci si aspetta che dopo l'installazione di IPP la variabile PATH contenga anche le directory delle dll di IPP, del tipo : 
