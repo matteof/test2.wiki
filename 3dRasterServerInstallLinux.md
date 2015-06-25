@@ -132,6 +132,24 @@ export CATALINA_HOME=/Servers/ComputingServer/apache-tomcat-6.0.44
 export LANG=en_US.UTF-8
 }}}
 
+=== Nota circa programmi GRASS GIS 7.1===
+Se si utilizza la versione GRASS GIS 7.1 fornita insieme al ComputingServer, per il corretto funzionamento dei programmi sottosistema GRASS GIS sono necessarie le seguenti librerie shared:
+
+{{{
+libgeos-3.2.0.so
+libgdal1.6.0.so.1
+libtiff.so.4
+}}}
+Queste NON sono state fornite con la suddetta versione GRASS 7.1.
+Pertanto ci sono le seguenti possibilita':
+ * vengono ottenute a parte e installate nella cartella $CS_DLL_DIR/GRASS_7.1/lib/
+ * si utilizza una altra versione di GRASS 7.xxx
+ * si effettua un relink che si e' visto efficace:
+{{{
+ln -sf $CS_DLL_DIR/GRASS_GIS_7.1/lib/libgeos-3.2.2.so libgeos-3.2.0.so
+ln -sf $CS_DLL_DIR/libgdal.so   libgdal1.6.0.so.1
+ln -sf $CS_DLL_DIR/GRASS_GIS_7.1/lib/libtiff.so.3   libtiff.so.4
+}}}
 
 == Avviare Tomcat ==
 === Script di esempio per far partire Tomcat + !ComputingServer ===
