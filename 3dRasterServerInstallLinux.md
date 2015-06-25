@@ -5,6 +5,13 @@ In questa pagina e' illustrata l'installazione per la versione Linux Centos 6.5 
 
 Per la versione windows, [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerInstall si veda qui]
 
+**ATTENZIONE** e' richiesto che il ''locale'' sia tale per cui i separatori decimali sono i punti (locale en/us), non le virgole (locale it).
+Per far cio' e' sufficiente settare la variabile  di ambiente
+{{{
+export LANG=en_US.UTF-8
+}}}
+all'atto dell'avvio di Tomcat.
+
 [[BR]]
 
 == Pacchetti da Scaricare ==
@@ -115,6 +122,16 @@ KMP_AFFINITY=none
 
 [[BR]]
 In definitiva e' opportuno effettuare l'impostazioni di tali variabili d'ambiente in un opportuno script di avvio , come si vedra' nella sezione seguente.
+Tale script d iavvio puo' benissimo essere setenv.sh situatio in $CATALINA_HOM/bin, accanto a catalina.sh. Un esempio funzionante e':
+{{{
+export JAVA_HOME=/usr/lib/jvm/jre-1.7.0-openjdk.x86_64
+export CS_DLL_DIR=/Servers/ComputingServer/lib/
+export LD_LIBRARY_PATH=$CS_DLL_DIR:/Servers/ComputingServer/lib/ipp/:"$CS_DLL_DIR"algos:/usr/lib64
+export LD_PRELOAD=$CS_DLL_DIR/algos/libVistaAlgos.so:/Servers/ComputingServer/lib/libopencv_core.so:/Servers/ComputingServer/lib/libopencv_imgproc.so:$CS_DLL_DIR/libRasterEdit.so
+export CATALINA_HOME=/Servers/ComputingServer/apache-tomcat-6.0.44
+export LANG=en_US.UTF-8
+}}}
+
 
 == Avviare Tomcat ==
 === Script di esempio per far partire Tomcat + !ComputingServer ===
