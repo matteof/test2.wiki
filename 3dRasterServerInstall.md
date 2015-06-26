@@ -50,6 +50,26 @@ versione 1.3.6
 
 == Prerequisiti di sistema == 
 
+=== DLL distribuite da terze parti ===
+
+* Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft 2008"]  per la versione win32; analogamente : installare i runtime vs 2010 per la versione win64.
+* Installare [http://www.postgresql.org/download/ "Postgres 9.x 32bit"] con estensione PostGIS [http://postgis.refractions.net/download/windows/pg91/postgis-pg91-setup-1.5.4-2.exe "PostGIS 32bit"]
+NOTA: Nel caso si installi Postgres  9.2 occorre l'estensione PostGIS 2, e occorre eseguire lo script legacy.sql che si trova nella directory
+C:\Program Files\PostgresPlus\9.xxx\share\contrib\postgis-2.1
+* E' possibile che sul server non siano presenti dll dei runtime di visual studio 2010 (msvcr100.dll,msvcrp100.dll) necessarie ai programmi di GRASS GIS, che implementano alcune delle funzionalita' del ComputingServer (calcolo dell outlet Basin, calcolo della mappa di visibilita'). Tali dll sono disponibili [http://www.geoflyer.it/abaco/3drasterserver/msvc100_redist.rar qui].
+* Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP] oppure da remoto [http://www.geoflyer.it/navionics/3dus/source/w_ipp_7.0.2.154_ia32.exe IPP].
+
+Ci si aspetta che dopo l'installazione di IPP la variabile PATH contenga anche le directory delle dll di IPP, del tipo : 
+
+ * C:\Program Files (x86)\Intel\ComposerXE-2011\redist\ia32\ipp
+ * C:\Program Files (x86)\Intel\ComposerXE-2011\redist\ia32\ipp\1033
+
+Alternativamente, se si vuole evitare di installare IPP, un pacchetto rar contenente soltanto le dll di IPP a 32 bit puo' essere scaricato [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist.rar qui.]
+
+Di nuovo, si dovra' garantire che tali dll siano nel PATH o nella stessa directory dell'eseguibile che carichera' le dll del ComputingServer.
+Puo' essere comodo mettere la cartella dei redistrebutable di IPP in %CS_DLL_DIR%/lib/IPP e nel seguito si supporra' tale disposizione.
+
+[[BR]][[BR]]
 
 === Folder del Computing Server e variabile Evironment CS_DLL_DIR ===
  * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
@@ -108,25 +128,8 @@ set CS_DLL_DIR=%D:\ComputingServer\lib%
 set PATH=D:\ComputingServer\lib;D:\ComputingServer\lib\IPP\;%PATH%;
 }}}
 
-=== DLL distribuite da terze parti ===
 
-* Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft 2008"]  per la versione win32; analogamente : installare i runtime vs 2010 per la versione win64.
-* Installare [http://www.postgresql.org/download/ "Postgres 9.x 32bit"] con estensione PostGIS [http://postgis.refractions.net/download/windows/pg91/postgis-pg91-setup-1.5.4-2.exe "PostGIS 32bit"]
-NOTA: Nel caso si installi Postgres  9.2 occorre l'estensione PostGIS 2, e occorre eseguire lo script legacy.sql che si trova nella directory
-C:\Program Files\PostgresPlus\9.xxx\share\contrib\postgis-2.1
-* E' possibile che sul server non siano presenti dll dei runtime di visual studio 2010 (msvcr100.dll,msvcrp100.dll) necessarie ai programmi di GRASS GIS, che implementano alcune delle funzionalita' del ComputingServer (calcolo dell outlet Basin, calcolo della mappa di visibilita'). Tali dll sono disponibili [http://www.geoflyer.it/abaco/3drasterserver/msvc100_redist.rar qui].
-* Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP] oppure da remoto [http://www.geoflyer.it/navionics/3dus/source/w_ipp_7.0.2.154_ia32.exe IPP].
 
-Ci si aspetta che dopo l'installazione di IPP la variabile PATH contenga anche le directory delle dll di IPP, del tipo : 
-
- * C:\Program Files (x86)\Intel\ComposerXE-2011\redist\ia32\ipp
- * C:\Program Files (x86)\Intel\ComposerXE-2011\redist\ia32\ipp\1033
-
-Alternativamente, se si vuole evitare di installare IPP, un pacchetto rar contenente soltanto le dll di IPP a 32 bit puo' essere scaricato [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist.rar qui.]
-
-Di nuovo, si dovra' garantire che tali dll siano nel PATH o nella stessa directory dell'eseguibile che carichera' le dll del ComputingServer.
-
-[[BR]][[BR]]
 
 == Installazione Tomcat ==
 Prerequisiti
