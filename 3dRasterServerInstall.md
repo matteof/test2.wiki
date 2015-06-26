@@ -134,7 +134,7 @@ Prerequisiti per una installazione delle dll del ComputingServer 32 bit.
  * '''Java jdk1.6.0_26''', '''32-bit'''
  * '''Tomcat''' >= 7.0.11 a '''32 bit'''
 
-Analogamente per una installazione delle dll ComputingServer a 64 bit si dovra ' fare uso di una Java virtual machine/ Tomcat a 64 bit. '''Attenzione:, in caso di mismatch 32bit/64bit ( ad esempio: ComputingServer 32 bit / Java JVM 64 bit ) il Computing Server non potra' essere caricato e non entrera' in funzione! '''
+Analogamente per una installazione delle dll ComputingServer a 64 bit si dovra ' fare uso di una Java virtual machine/ Tomcat a 64 bit. '''Attenzione:, in caso di mismatch 32bit/64bit ( ossia ComputingServer 32 bit / Java JVM 64 bit o viceversa ) il Computing Server non potra' essere caricato e non entrera' in funzione! '''
 
 Si noti che il computing server correntemente ha necessita' di almeno 256 MB per cache in memoria, e circa 200 MB per il procedurale, per cui si dovra' limitare la max memoria disponibile alla java virtual machine per lo heap java, poiche' la memoria complessiva non puo' superare i 2GB.
 
