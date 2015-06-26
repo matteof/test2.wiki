@@ -58,12 +58,12 @@ versione 1.3.6
 In particolare il ComputingServer avra' la seguente alberatura:
 
 {{{
-   D:\ComputingServer\      <--home del Computing Server
-                     \lib   <--- CS_DLL_DIR
-                     \conf
-                     \import
-                     \csv   <--- folder contenente i files .csv, e epsg di Gdal/Geotiff/Proj4
-                     \cache <--- folder contenente files temporanei prodotti a runtime dal Computing Server
+   D:\ComputingServer\         <--- home del Computing Server
+                     \lib      <--- CS_DLL_DIR
+                     \conf     <--- folder dove risiedono i files di configurazioni generali e specifici degli algos.
+                     \import   <--- folder dove vengono posti i files uploadati sul ComputingServer
+                     \csv      <--- folder contenente i files .csv, e epsg di Gdal/Geotiff/Proj4
+                     \cache    <--- folder contenente files temporanei prodotti a runtime dal Computing Server
 }}}
 
 
