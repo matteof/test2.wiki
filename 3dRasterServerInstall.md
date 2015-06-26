@@ -55,7 +55,7 @@ versione 1.3.6
  * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
  Supponiamo sia {{{C:\ComputingServer\}}}
 
- * Aggiungere una variabile di ambiente che punti a tale cartella.
+ * Aggiungere una variabile di ambiente che punti a tale cartella. Una possibilita' puo' essere quella di aggiungere tale variabile all'environment comune del sistema (questo approccio puo' essere sconsiglibile ad esempio qualora ci siano piu' installazioni del computing server sulla stessa macchina, o in genere se si vanno a modificare variabili d'ambiente utilizzate da altri processi/programmi; in tal caso e' preferibile modificare l'environment a runtime ad esempio da un batch ).
 [[Image(Cattura2.PNG)]]
 
  * Scompattare in tale cartella il pacchetto " DLL 3D Raster Server"
