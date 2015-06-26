@@ -129,8 +129,6 @@ set PATH=D:\ComputingServer\lib;D:\ComputingServer\lib\IPP\;%PATH%;
 }}}
 
 
-
-
 == Installazione Tomcat ==
 Prerequisiti per una installazione delle dll del ComputingServer 32 bit.
  * '''Java jdk1.6.0_26''', '''32-bit'''
@@ -142,8 +140,9 @@ Si noti che il computing server correntemente ha necessita' di almeno 256 MB per
 
 === Configurazione Tomcat ===
 Modifiche effettuate su Tomcat per il deploy:
- * Cartella "bin": aggiunto uno start.bat con indicazione delle cartelle JAVA_HOME (oppure JRE_HOME) e CS_DLL_DIR: [attachment:start.bat]
- * Modificati gli attributi delle cartelle "work" e "webapps": tolto solo lettura, e acconsentito accesso/controllo a tutti gli utenti.
+
+ * Aggiunto un file bin/setenv.bat con indicazione delle cartelle JAVA_HOME (oppure JRE_HOME) e CS_DLL_DIR, come discusso sopra.
+ * Modificato il file conf/server.xml per aggiustare le porte impiegate (8080, 8009, 8005), in modo da evitare conflitti con eventuali altri server web presenti sulla stessa macchina.
 
 Con %CATALINA_HOME% indichiamo la directory di installazione di Tomcat
 
