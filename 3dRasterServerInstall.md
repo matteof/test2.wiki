@@ -51,16 +51,28 @@ versione 1.3.6
 == Prerequisiti di sistema == 
 
 
-=== Cartella CS_DLL_DIR ===
+=== Folder del Computing Server e variabile Evironment CS_DLL_DIR ===
  * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
- Supponiamo sia {{{C:\ComputingServer\}}}
+
+ Supponiamo sia ad esempio {{{D:\ComputingServer}}} la home del ComputingServer; allora il folder contenente le dll sara' {{{D:\ComputingServer\lib}}}.
+In particolare il ComputingServer avra' la seguente alberatura:
+
+{{{
+   D:\ComputingServer\      <--home del Computing Server
+                     \lib   <--- CS_DLL_DIR
+                     \conf
+                     \import
+                     \csv   <--- folder contenente i files .csv, e epsg di Gdal/Geotiff/Proj4
+                     \cache <--- folder contenente files temporanei prodotti a runtime dal Computing Server
+}}}
+
 
  * Aggiungere una variabile di ambiente che punti a tale cartella. Una possibilita' puo' essere quella di aggiungere tale variabile all'environment comune del sistema (questo approccio puo' essere sconsiglibile ad esempio qualora ci siano piu' installazioni del computing server sulla stessa macchina, o in genere se si vanno a modificare variabili d'ambiente utilizzate da altri processi/programmi; in tal caso e' preferibile modificare l'environment a runtime ad esempio da un batch ).
 [[Image(Cattura2.PNG)]]
 
  * Scompattare in tale cartella il pacchetto " DLL 3D Raster Server"
 
-=== Variabile PATH ===
+=== Variabile Evironment PATH ===
 
 La variabile d'ambiente PATH deve contenere il percorso della cartella home.
 Ad esempio l'avvio del server puo' essere effettuato con il seguente batch:
@@ -84,7 +96,6 @@ set JAVA_HOME=C:\apache_software_foundation\jdk1.6.0_26\
 exit /b 0
 }}}
 
-
 Inoltre le DLL ausiliarie potranno trovarsi indifferentemente oltre che nelle directory del PATH anche in:
 
 * ComputingServer
@@ -96,6 +107,7 @@ Oltre la cartella di home %CS_DLL_DIR%, PATH deve contenere anche la directory c
 set CS_DLL_DIR=%D:\ComputingServer\lib%
 set PATH=D:\ComputingServer\lib;D:\ComputingServer\lib\IPP\;%PATH%;
 }}}
+
 === DLL distribuite da terze parti ===
 
 * Installare i [http://www.geoflyer.it/navionics/3dus/runtime/vcredist_x86.exe "Runtime Microsoft 2008"]  per la versione win32; analogamente : installare i runtime vs 2010 per la versione win64.
