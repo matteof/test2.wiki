@@ -67,7 +67,7 @@ In particolare il ComputingServer avra' la seguente alberatura:
 }}}
 
 
- * Aggiungere una variabile di ambiente che punti a tale cartella. Una possibilita' puo' essere quella di aggiungere tale variabile all'environment comune del sistema (questo approccio puo' essere sconsiglibile ad esempio qualora ci siano piu' installazioni del computing server sulla stessa macchina, o in genere se si vanno a modificare variabili d'ambiente utilizzate da altri processi/programmi; in tal caso e' preferibile modificare l'environment a runtime ad esempio da un batch ).
+ * Aggiungere una variabile di ambiente che punti a tale cartella. Una possibilita' puo' essere quella di aggiungere tale variabile all'environment comune del sistema (questo approccio puo' essere sconsiglibile ad esempio qualora ci siano piu' installazioni del computing server sulla stessa macchina, o in genere se si vanno a modificare variabili d'ambiente utilizzate da altri processi/programmi; in tal caso e' preferibile modificare l'environment a runtime ad esempio tramite un batch ).
 [[Image(Cattura2.PNG)]]
 
  * Scompattare in tale cartella il pacchetto " DLL 3D Raster Server"
