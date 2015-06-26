@@ -63,19 +63,27 @@ versione 1.3.6
 === Variabile PATH ===
 
 La variabile d'ambiente PATH deve contenere il percorso della cartella home.
-Ad esempio l'avvio del server puo' essere effettuato come segue:
+Ad esempio l'avvio del server puo' essere effettuato con il seguente batch:
 
 {{{
-
 set CS_DLL_DIR=D:\ComputingServer\lib
-
-set PATH=%CS_DLL_DIR%;%PATH%;
-	 
+set PATH=%CS_DLL_DIR%;%CS_DLL_DIR%\IPP\%PATH%;
 set JAVA_HOME=C:\apache_software_foundation\jdk1.6.0_26
-
 catalina start
-
 }}}
+
+Alternativamente e' possibile aggiungere alla cartella %CATALINA_HOME%/bin il file (opzionale) setenv.bat, che se presente viene eseguito da catalina.bat (si veda in proposito: https://tomcat.apache.org/tomcat-7.0-doc/RUNNING.txt):
+
+***FILE setenv.bat***
+
+{{{
+set CS_DLL_DIR=D:\ComputingServer\lib
+set PATH=%CS_DLL_DIR%;%CS_DLL_DIR%\IPP\;%PATH%;
+set JAVA_HOME=C:\apache_software_foundation\jdk1.6.0_26\
+
+exit /b 0
+}}}
+
 
 Inoltre le DLL ausiliarie potranno trovarsi indifferentemente oltre che nelle directory del PATH anche in:
 
