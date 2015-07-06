@@ -327,9 +327,9 @@ Esempio :
 }}}
 
 
- {{{msg=AddDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis,OCI,PG}  }}} ::
+ {{{msg=AddDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis,OCI,PG,AbacoDbGis}  }}} ::
 
- {{{msg=EditDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis} }}} ::
+ {{{msg=EditDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis,AbacoDbGis} }}} ::
 
  {{{msg=RemoveDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING ID=ID_DEL_DATABASE }}} ::
 
