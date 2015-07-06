@@ -293,9 +293,39 @@ non risulta necessario specificare il parametro WPS ''inputFile'', il quale sara
 
  {{{msg=GetDbs fileName=NOME_EFFETTIVO_DEL_FILE <tempName=NOME_DI_EDITING>}}} ::
 
- {{{msg=TestDb username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis,OCI,PG} }}} ::
+ {{{msg=TestDb username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis,OCI,PG,AbacoDbGis} }}} ::
 
   Effettua una tentivo di connessione al db indicato.
+
+
+ {{{msg=GetAvailableDataSrcs username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis,OCI,PG,AbacoDbGis} }}} ::
+
+  Ottiene i possibili datasources impiegabili forniti dal database scelto. Per ciascun datasource sono riportati:
+ * nodo WhereFields: l'insieme degli attributi impiegabili nelle condizioni WHERE (filtri);
+ * nodo SelectFields: l'insieme degli attributi impiegabili nella SELECT.
+I due insiemi possono non corrispondere, come e' nel caso AbabcoDbGis.
+Per ciascun attributo e' riportato un tipo sintetico:
+ * numeric : int , double
+ * string : stringa  UTF-8
+ * date : data
+ * other : altri tipi non supportati.
+Esempio :
+{{{
+<Response>
+  <VectorDataSource name="service01" geometryField="geom_ext">
+    <WhereFields>
+      <Field type="numeric">cod_variet</Field>
+    </WhereFields>
+    <SelectFields>
+      <Field type="numeric">cod_variet</Field>
+      <Field type="date">data_inizio_val</Field>
+      <Field type="numeric">grid_id</Field>
+      <Field type="numeric">ogr_fid</Field>
+    </SelectFields>
+   </VectorDataSource>
+</Response>
+}}}
+
 
  {{{msg=AddDb fileName=NOME_EFFETTIVO_DEL_FILE tempName=NOME_DI_EDITING username=USERNAME password=PASSWORD db=DB_NAME port=PORTA host=HOST format={oracle,postgis,OCI,PG}  }}} ::
 
