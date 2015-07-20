@@ -39,7 +39,7 @@ Elencando le possibili combinazioni i servizi !DbGis renderizzabili dal procedur
 
 <statement>
 <name>olivi_storici</name>
-<stmt>SELECT SDO_TOOLS.SET_2D(ORA_GEOMETRY),OGR_FID,GRID_ID,To_Date(DATA_LAV_R,'YYYYMMDDHH24MISS'),COD_VARIET FROM REF_COMU_D403 SPATIAL_TAB where :1 AND COD_VARIET = 402 AND (NLV(:2, SYSDATE ) >= To_Date(DATA_LAV_R,'YYYYMMDDHH24MISS') )</stmt>
+<stmt>SELECT SDO_TOOLS.SET_2D(ORA_GEOMETRY),OGR_FID,GRID_ID,To_Date(DATA_LAV_R,'YYYYMMDDHH24MISS'),COD_VARIET FROM REF_COMU_D403 SPATIAL_TAB where :1 AND COD_VARIET = 402 AND (NVL(:2, SYSDATE ) >= To_Date(DATA_LAV_R,'YYYYMMDDHH24MISS') )</stmt>
 <params>spatial_box,date.the_date</params>
 <spatial>oracle_table_ref_comu_d403.direct</spatial>
 <select>geometry,int.ogr_fid,int.grid_id,date.data_inizio_val,int.cod_variet</select>
@@ -48,7 +48,7 @@ Elencando le possibili combinazioni i servizi !DbGis renderizzabili dal procedur
 
 <statement>
 <name>empoli_storici</name>
-<stmt>SELECT SDO_TOOLS.SET_2D(ORA_GEOMETRY),OGR_FID,GRID_ID,To_Date(DATA_LAV_R,'YYYYMMDDHH24MISS'),COD_VARIET FROM REF_COMU_D403 SPATIAL_TAB where :1 AND COD_VARIET = :2 AND (NLV(:3, SYSDATE ) >= To_Date(DATA_LAV_R,'YYYYMMDDHH24MISS') )</stmt>
+<stmt>SELECT SDO_TOOLS.SET_2D(ORA_GEOMETRY),OGR_FID,GRID_ID,To_Date(DATA_LAV_R,'YYYYMMDDHH24MISS'),COD_VARIET FROM REF_COMU_D403 SPATIAL_TAB where :1 AND COD_VARIET = :2 AND (NVL(:3, SYSDATE ) >= To_Date(DATA_LAV_R,'YYYYMMDDHH24MISS') )</stmt>
 <params>spatial_box,int.cod_variet,date.the_date</params>
 <spatial>oracle_table_ref_comu_d403.direct</spatial>
 <select>geometry,int.ogr_fid,int.grid_id,date.data_inizio_val,int.cod_variet</select>
