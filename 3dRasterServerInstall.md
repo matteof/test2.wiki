@@ -15,6 +15,12 @@ Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.i
  * DLL 3D Raster Server (1.4.1) Versioni Win 64/32:
    * supporto visualizzazione procedurale verso sorgenti di dati vettoriali Abaco DbGis;
 
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.6_win64.rar DLL 3D Raster Server (1.3.6) Windows 64 bit].
+
+  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.3.6_win32.rar DLL 3D Raster Server (1.3.6) Windows 32 bit].
+
+Per una lista completa della features si veda [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerChangeLog ChangeLog]
+
  * DLL 3D Raster Server (1.3.6) Versioni Linux 64, Win 64/32:
    * supporto per immagini gbr RGB e grayscale 8 bit nel ComputingServer;
    * nuove funzioni per il calcolo del footprint di immagini aeree a partire dalla DEM;
@@ -31,8 +37,6 @@ Per l'installazione della versione Linux Centos a 64 bit, [http://www.geoflyer.i
   [http://www.geoflyer.it/abaco/3drasterserver/ImportLibSdk_1.3.6.rar ImportLib libreria per Windows 32 bit/64bit e Linux 64 bit per  l'importazione e la manipolazione di gbr]
 
   [http://www.geoflyer.it/abaco/3drasterserver/GeoImageLibSdk_1.3.6.rar GeoImageLib libreria per Windows 32 bit/64bit e Linux 64 bit per la lettura di di gbr]
-
-Per una lista completa della features si veda [http://www.geoflyer.it/trac/gmd/ComputingServer/wiki/3dRasterServerChangeLog ChangeLog]
  
 === Servlet ===
 
