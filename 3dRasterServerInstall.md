@@ -40,6 +40,11 @@ Per una lista completa della features si veda [http://www.geoflyer.it/trac/gmd/C
  
 === Servlet ===
 
+
+versione 1.4.1
+ * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.4.1.rar 3D Raster Servlet ] : supporto Abaco DbGis
+ * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.4.1.rar Applicativo client web 1.4.1]
+
 versione 1.3.6
  * [http://www.geoflyer.it/abaco/3drasterserver/3draster_deegree-wps_1.3.6.rar 3D Raster Servlet ] : supporto GBR
  * [http://www.geoflyer.it/abaco/3drasterserver/DbMAP_CsWps_1.3.6.rar Applicativo client web 1.3.6] : supporto GBR, fixes
