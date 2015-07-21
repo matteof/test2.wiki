@@ -62,5 +62,18 @@ Elencando le possibili combinazioni i servizi !DbGis renderizzabili dal procedur
 <params>string.utente</params>
 <select>int.sorgente,date.data_fine_val</select>
 </statement>
-
 }}}
+
+== Esempio di richiesta DbGis storicizzata ==
+Qualora il servizio sia configurato opportunamente ossia abbia nella condizione where la seguente condizione:
+{{{
+AND (NVL(:3, SYSDATE ) >= To_Date(DATA_LAV_R,'YYYYMMDDHH24MISS'))
+}}}
+e' possibile richiedere una particolare data aggiungendo il parametro WPS ''ref_date=<DATA>'' dove la data puo' essere espressa nei seguenti formati:
+* sestupla di di interi CSV : anno,mese,giorno,ora,minuto,secondo;
+* stringa di cifre in formato YYYYMMDDHH24MISS come nella query seguente:
+
+{{{http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetProcViewMap&DataInputs=bbox=1655952,4840000,1656208,4840256;w=512;h=512;source=workspace:empoli;ref_date=30000101000000&RawDataOutput=png}}}
+
+
+
