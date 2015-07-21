@@ -5,9 +5,10 @@
 === Librerie .dll/.so ===
  * DLL 3D Raster Server (1.4.1) Versioni Win 64/32:
    * supporto per sorgenti di dati vettoriali Abaco DbGis per la visualizzazione procedurale
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.4.1_win64.rar DLL 3D Raster Server (1.3.6) Windows 64 bit].
 
-  [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.4.1_win32.rar DLL 3D Raster Server (1.3.6) Windows 32 bit].
+   [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.4.1_win64.rar DLL 3D Raster Server (1.3.6) Windows 64 bit].
+
+   [http://www.geoflyer.it/abaco/3drasterserver/CsDllDir_1.4.1_win32.rar DLL 3D Raster Server (1.3.6) Windows 32 bit].
 
  * DLL 3D Raster Server (1.3.6) Versioni Linux 64, Win 64/32:
    * supporto per immagini gbr RGB e grayscale 8 bit nel ComputingServer;
