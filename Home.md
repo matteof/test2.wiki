@@ -90,7 +90,7 @@ Questa sezione contiene documentazione di design del progetto '''Computing Serve
 
 - [wiki:Processor "> Processor and Algos DLLs"].
 
-- [wiki:ParallelElaboration "> Raster parallel elaboration"].
+- [wiki:ParallelEditing "> Raster parallel editing"].
 [[BR]]
 
 == RasterizerLib ==
