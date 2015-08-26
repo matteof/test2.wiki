@@ -1,4 +1,5 @@
 == Rendering procedurale di geometrie provenieneti da servizi !DbGis ==
+[[TOC]]
 Da Luglio 2015 sarà possibile utilizzare geometrie fornite da servizi !DbGis come fonte per il rendering procedurale; le versioni precedenti del server supportano l'accesso diretto a geometrie Postgis e Oracle. 
 
 Non tutti i servizi !DbGis sono adatti al rendering procedurale, data la genericità di tali servizi; ad esempio è possibile definire servizi !DbGis che non restituiscono geometrie, ma l'anagrafica di un cliente. Per questo motivo in questa pagina definiamo le caratteristiche dei servizi !DbGis pubblicabili tramite il Rendering Procedurale
