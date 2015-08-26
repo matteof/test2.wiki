@@ -137,6 +137,11 @@ svn://192.168.20.18/AGRI/dbgis_linux
 svn://192.168.20.18/AGRI/dbgis_plugins
 svn://192.168.20.18/AGRI/dbgis_std_config
 svn://192.168.20.18/AGRI/SITIClientV2
+}}}
+
+{{{
+Entrare nella cartella dbgis_dev/dbgis_linux
+
 
 INIZO FASE DI COMPILAZIONE
 
