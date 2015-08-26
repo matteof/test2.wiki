@@ -143,7 +143,7 @@ svn://192.168.20.18/AGRI/SITIClientV2
 Entrare nella cartella dbgis_dev/dbgis_linux
 
 
-INIZO FASE DI COMPILAZIONE
+INIZO FASE DI COMPILAZIONE (DEBUG, istruzioni di Bignotti)
 
 cd abaco_cpp_srv/abaco_cpp_srv
 make -e -f  abaco_cpp_srv_dbg.mk all
