@@ -76,7 +76,7 @@ e' possibile richiedere una particolare data aggiungendo il parametro WPS ''ref_
 
 {{{http://localhost:8084/3draster_deegree-wps//services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetProcViewMap&DataInputs=bbox=1655952,4840000,1656208,4840256;w=512;h=512;source=workspace:empoli;ref_date=30000101000000&RawDataOutput=png}}}
 
-= Appendice: compilazione sotto linux dei codici abaco dbgis =
+== Appendice: compilazione sotto linux dei codici abaco dbgis ==
 
 {{{
 La cartella che contiene i files e le sottocartelle di sviluppo deve essere raggiungibile come
