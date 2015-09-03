@@ -108,7 +108,8 @@ Gli editing vanno quindi a modificare la version corrente (la più recente), del
 {{{
 dateTime=1990,01,01,0,0,0
 }}}
- indica la data storica immediatamente precedente alla dateTime indicata, necessariamente published;
+
+ indica la versione ''published'' piu recente immediatamente precedente alla dateTime version associata alla data storica indicata;
 
 {{{
 dateTime=1990,01,01,0,0,0(administrate)
