@@ -158,7 +158,7 @@ http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&RE
 
 La funzione termina una sessione di editing aperta sul raster indicato da '''source'''.
 L'esito puo' essere :
- * '''commit''' : le modifiche sul raste temporaneo vengono copiate sul raster originario sotto editing; il raster temporaneo viene distrutto;
+ * '''commit''' : le modifiche sul raster temporaneo vengono copiate sul raster originario sotto editing; se necessario vengono effettuate promozioni RVR locali sul raster destinazione in modo da replicare la struttura RVR (ossia promozioni di risoluzione locali effettuate durante l'editing) del raster temporaneo sul destinazione nella regione del dominio; effettuate queste azioni, il raster temporaneo viene distrutto;
  * '''cancel''' : le modifiche vengono scartate; il raster temporaneo viene distrutto;
 La funzione fallisce se la sessione risulta essere stata chiusa.
 
@@ -170,7 +170,7 @@ La funzione fallisce se la sessione risulta essere stata chiusa.
  * '''sessionId''' : id della sessione di edit;
  * '''log''' : messaggio umanamente leggibile descrittivo della terminazione sessione;
 
-La funzione rimuove le modifiche di una sessione di editing chiusa, copiando la regione di edit dalla versione precedente del raster ed eventualmente ripristinando il corrett livello più risolto RVR sul raster e sul dominio (eliminando cioè le tiles promosse che erano state aggiunte).
+La funzione rimuove le modifiche di una sessione di editing chiusa, copiando la regione di edit dalla versione precedente del raster ed eventualmente ripristinando il corretto livello RVR  più risolto sul raster (ripristinando il valore hires_level sulla tabella RASTER_TABLE) e sul dominio (eliminando cioè le tiles promosse che erano state aggiunte).
 La funzione fallisce se :
  * Se non esiste una versione precedente;
  * Se la sessione non era stata commtitata;
