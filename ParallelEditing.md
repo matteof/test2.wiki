@@ -116,7 +116,7 @@ dateTime=1990,01,01,0,0,0(administrate)
 }}}
  indica una data storica non necessiaramente published;
 
- * Per default la data e' di tipo '''published'''; ossia sono inaccessibili le date con status ''unpublished''. Per accedere alle versioni ''unpublished'' si deve appendere il tag "(administrate)";
+ * Per default la data è di tipo '''published'''; ossia sono inaccessibili le date con status ''unpublished''. Per accedere alle versioni ''unpublished'' si deve appendere il tag "(administrate)";
 
  {{{
 dateTime=2015,09,02,0,0,0(version)(administrate)
@@ -213,5 +213,5 @@ Mostra per il rastersource storicizzato selezionato la lista  delle date storich
 ==== parametri ====
 
  * '''source''' : identificativo/url del raster di cui si vogliono conoscere le date storiche e di versione esistenti;
- * '''groupBy''' : per default (''groupBy=historical'') viene ritornato un documento XML contenente la lista delle date storiche, con ciascuna data storica avente come sottonodi le date di versione; se ''groupBy=version'', viene ritornata la lista delle date di versione e per ogni versione e' indicata la data storica di appartenenza.
- * '''token''' :  per default vengono mostrate solo le date di versione pubblicate, mentre la lista completa delle date di versione (pubblicate e non) e' ottenibile con ''token=Administrate'';
+ * '''groupBy''' : per default (''groupBy=historical'') viene ritornato un documento XML contenente la lista delle date storiche, con ciascuna data storica avente come sottonodi le date di versione; se ''groupBy=version'', viene ritornata la lista delle date di versione e per ogni versione è indicata la data storica di appartenenza.
+ * '''token''' :  per default vengono mostrate solo le date di versione pubblicate, mentre la lista completa delle date di versione (pubblicate e non) è ottenibile con ''token=Administrate'';
