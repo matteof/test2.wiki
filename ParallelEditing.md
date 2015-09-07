@@ -133,8 +133,11 @@ dateTime=2015,09,02,0,0,0(version)(administrate)
 
 La funzione crea una nuova sessione di editing sul raster indicato da '''source''', associata all'utente '''userId''' coinvolgente la regione definita dal parametro 
 '''bbox'''.
-Se è in corso un editing coinvolgente anche parzialmente il bounding box richiesto, la funzione fallisce.
-Se la funzione ha successo viene ritornato l' identificativo della sessione di edit.
+Se è in corso un qualche editing il cui bounding box coinvolga anche parzialmente il bounding box richiesto, la creazione fallisce. In particolare si richiede che i bonding box, approssimati per eccesso alle tiles non si intersechino: questo garantisce che eventuali azioni RVR non interferiscano fra di loro.
+Se la funzione ha successo vengono ritornati :
+ * l' identificativo della sessione di edit;
+ * l' url del raster temporaneo di edit da utlizzare nelle successive operazioni di editing;
+ * il dominio effettivo di edit (che corrisponde al clamp per eccesso sulla griglia in pixel del bounding box geografico richiesto).
 
 Esempio:
 {{{
