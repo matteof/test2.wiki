@@ -160,7 +160,7 @@ La funzione termina una sessione di editing aperta sul raster indicato da '''sou
 L'esito puo' essere :
  * '''commit''' : le modifiche sul raster temporaneo vengono copiate sul raster originario sotto editing; se necessario vengono effettuate promozioni RVR locali sul raster destinazione in modo da replicare la struttura RVR (ossia promozioni di risoluzione locali effettuate durante l'editing) del raster temporaneo sul destinazione nella regione del dominio; effettuate queste azioni, il raster temporaneo viene distrutto;
  * '''cancel''' : le modifiche vengono scartate; il raster temporaneo viene distrutto;
-La funzione fallisce se la sessione risulta essere stata chiusa.
+La funzione fallisce se la sessione risulta essere già stata chiusa.
 
 === !MultiEditRevertSession ===
 
