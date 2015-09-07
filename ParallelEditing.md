@@ -215,3 +215,28 @@ Mostra per il rastersource storicizzato selezionato la lista  delle date storich
  * '''source''' : identificativo/url del raster di cui si vogliono conoscere le date storiche e di versione esistenti;
  * '''groupBy''' : per default (''groupBy=historical'') viene ritornato un documento XML contenente la lista delle date storiche, con ciascuna data storica avente come sottonodi le date di versione; se ''groupBy=version'', viene ritornata la lista delle date di versione e per ogni versione è indicata la data storica di appartenenza.
  * '''token''' :  per default vengono mostrate solo le date di versione pubblicate, mentre la lista completa delle date di versione (pubblicate e non) è ottenibile con ''token=Administrate'';
+
+==== Esempi ====
+{{{
+<DateTimes layer="nuovo">
+	<DateTime year="2012" month="8" day="7" hour="0" minute="0" second="0" historical="1" tilesExist="true" currentWriteDate="false">
+		<VersionDateTime year="2015" month="8" day="7" hour="13" minute="42" second="39" state="1" tilesExist="true" currentWriteDate="false"/>
+	</DateTime>
+	<DateTime year="2015" month="8" day="28" hour="0" minute="0" second="0" historical="1" tilesExist="true" currentWriteDate="false">
+		<VersionDateTime year="2015" month="8" day="28" hour="10" minute="50" second="43" state="0" tilesExist="true" currentWriteDate="false"/>
+	</DateTime>
+	<DateTime year="2015" month="9" day="24" hour="0" minute="0" second="0" historical="1" tilesExist="true" currentWriteDate="false">
+		<VersionDateTime year="2015" month="9" day="3" hour="8" minute="31" second="18" state="1" tilesExist="true" currentWriteDate="false"/>
+	</DateTime>
+	<DateTime year="2020" month="9" day="24" hour="0" minute="0" second="0" historical="1" tilesExist="true" currentWriteDate="false">
+		<VersionDateTime year="2015" month="9" day="3" hour="8" minute="45" second="23" state="0" tilesExist="true" currentWriteDate="false"/>
+	</DateTime>
+	<DateTime year="2025" month="9" day="24" hour="0" minute="0" second="0" historical="1" tilesExist="true" currentWriteDate="false">
+		<VersionDateTime year="2015" month="9" day="3" hour="8" minute="46" second="42" state="1" tilesExist="true" currentWriteDate="false"/>
+	</DateTime>
+	<DateTime year="2030" month="9" day="24" hour="0" minute="0" second="0" historical="1" tilesExist="true" currentWriteDate="true">
+		<VersionDateTime year="2015" month="9" day="3" hour="13" minute="27" second="16" state="0" tilesExist="true" currentWriteDate="true"/>
+	</DateTime>
+</DateTimes>
+
+}}}
