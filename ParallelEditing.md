@@ -207,6 +207,12 @@ La funzione fallisce se la  sessione è già  stata chiusa (committata o annulla
  * '''userId''' : (opzionale) identificativo dell' utente di cui si vogliono trovare le sessioni;
  * '''bbox''' : (opzionale) estensione geografica di cui si vogliono trovare le sessioni che la interessano;
 
+=== Aggiornamento: !GetDateTimes ===
+Mostra per il rastersource storicizzato selezionato la lista  delle date storiche disponibili.
 
+==== parametri ====
 
+ * '''source''' : identificativo/url del raster di cui si vogliono conoscere le date storiche e di versione esistenti;
+ * '''token''' :  per default vengono mostrate solo le date pubblicate, mentre la lista completa delle date e' ottenibile con ''token=Administrate'';
+ * '''groupBy''' : per default (''groupBy=historical'') viene ritornato un documento XML contenente la lista delle date storiche, con ciascuna data storica avente come sottonodi le date di versione; se ''groupBy=version'', viene ritornata la lista delle date di versione e per ogni versione e' indicata la data storica di appartenenza.
 
