@@ -278,6 +278,8 @@ Richiesta aggregata per versione e non per data storica:
 http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=Administrate;groupBy=version&RawDataOutput=XMLOutput
 }}}
 
+che ritorna:
+{{{
 <DateTimes layer="nuovo">
 	<DateTime year="2015" month="8" day="7" hour="13" minute="42" second="39" state="1" tilesExist="true" currentWriteDate="false">
 		<HistoricalDateTime year="2012" month="8" day="7" hour="0" minute="0" second="0" historical="1"/>
@@ -298,3 +300,4 @@ http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=
 		<HistoricalDateTime year="2030" month="9" day="24" hour="0" minute="0" second="0" historical="1"/>
 	</DateTime>
 </DateTimes>
+}}}
