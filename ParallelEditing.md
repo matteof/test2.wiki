@@ -217,6 +217,13 @@ Mostra per il rastersource storicizzato selezionato la lista  delle date storich
  * '''token''' :  per default vengono mostrate solo le date di versione pubblicate, mentre la lista completa delle date di versione (pubblicate e non) è ottenibile con ''token=Administrate'';
 
 ==== Esempi ====
+
+Richiesta di tipo amdinistrator, con raggruppamento per date storiche:
+
+{{{
+http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=Administrate&RawDataOutput=XMLOutput
+}}}
+
 {{{
 <DateTimes layer="nuovo">
 	<DateTime year="2012" month="8" day="7" hour="0" minute="0" second="0" historical="1" tilesExist="true" currentWriteDate="false">
@@ -236,6 +243,31 @@ Mostra per il rastersource storicizzato selezionato la lista  delle date storich
 	</DateTime>
 	<DateTime year="2030" month="9" day="24" hour="0" minute="0" second="0" historical="1" tilesExist="true" currentWriteDate="true">
 		<VersionDateTime year="2015" month="9" day="3" hour="13" minute="27" second="16" state="0" tilesExist="true" currentWriteDate="true"/>
+	</DateTime>
+</DateTimes>
+
+}}}
+
+
+mentre la richiesta non Administrate, avrebbe eliminato tutti i nodi di versione aventi {{{state="0"}}}, ossia non pubblicati:
+
+{{{
+http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=Administrate&RawDataOutput=XMLOutput
+}}}
+
+ avrebbe dato:
+{{{
+<DateTimes layer="nuovo">
+	<DateTime year="2012" month="8" day="7" hour="0" minute="0" second="0" historical="1" tilesExist="true" currentWriteDate="false">
+		<VersionDateTime year="2015" month="8" day="7" hour="13" minute="42" second="39" state="1" tilesExist="true" currentWriteDate="false"/>
+	</DateTime>
+	
+	<DateTime year="2015" month="9" day="24" hour="0" minute="0" second="0" historical="1" tilesExist="true" currentWriteDate="false">
+		<VersionDateTime year="2015" month="9" day="3" hour="8" minute="31" second="18" state="1" tilesExist="true" currentWriteDate="false"/>
+	</DateTime>
+	
+	<DateTime year="2025" month="9" day="24" hour="0" minute="0" second="0" historical="1" tilesExist="true" currentWriteDate="false">
+		<VersionDateTime year="2015" month="9" day="3" hour="8" minute="46" second="42" state="1" tilesExist="true" currentWriteDate="false"/>
 	</DateTime>
 </DateTimes>
 
