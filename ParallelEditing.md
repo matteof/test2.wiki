@@ -249,7 +249,7 @@ http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=
 }}}
 
 
-mentre la richiesta non Administrate, avrebbe eliminato tutti i nodi di versione aventi {{{state="0"}}}, ossia non pubblicati:
+mentre la richiesta fatta da un navigatore (ossia senza '''token=Administrate'''), avrebbe eliminato tutti i nodi di versione aventi {{{state="0"}}}, ossia non pubblicati:
 
 {{{
 http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=Administrate&RawDataOutput=XMLOutput
