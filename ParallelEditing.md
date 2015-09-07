@@ -109,7 +109,7 @@ Gli editing vanno quindi a modificare la version corrente (la più recente), del
 dateTime=1990,01,01,0,0,0
 }}}
 
- indica la versione ''published'' piu recente immediatamente precedente alla dateTime version associata alla data storica indicata;
+ indica la versione ''published'' più recente immediatamente precedente alla dateTime version associata alla data storica indicata;
 
 {{{
 dateTime=1990,01,01,0,0,0(administrate)
@@ -170,10 +170,10 @@ La funzione fallisce se la sessione risulta essere stata chiusa.
  * '''sessionId''' : id della sessione di edit;
  * '''log''' : messaggio umanamente leggibile descrittivo della terminazione sessione;
 
-La funzione rimuove le modifiche di una sessione di editing chiusa, copiando la regione di edit dalla versione precedente del raster.
+La funzione rimuove le modifiche di una sessione di editing chiusa, copiando la regione di edit dalla versione precedente del raster ed eventualmente ripristinando il corrett livello più risolto RVR sul raster e sul dominio (eliminando cioè le tiles promosse che erano state aggiunte).
 La funzione fallisce se :
  * Se non esiste una versione precedente;
- * Se la sessione non era stata commitatta;
+ * Se la sessione non era stata commtitata;
  * Se ci sono sessioni afferenti alla stessa versione, ancora aperte o già commitatte, coinvolte dalla regione di edit;
 
 === !MultiEditSetDateTime ===
