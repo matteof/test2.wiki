@@ -272,8 +272,8 @@ http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=
 </DateTimes>
 }}}
 
-Richiesta aggregata per versione e non per data storica:
-
+Richiesta aggregata per versione (''groupBy=version'') e non per data storica:
+ 
 {{{
 http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=Administrate;groupBy=version&RawDataOutput=XMLOutput
 }}}
