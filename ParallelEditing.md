@@ -270,5 +270,31 @@ http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=
 		<VersionDateTime year="2015" month="9" day="3" hour="8" minute="46" second="42" state="1" tilesExist="true" currentWriteDate="false"/>
 	</DateTime>
 </DateTimes>
-
 }}}
+
+Richiesta aggregata per versione e non per data storica:
+
+{{{
+http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=Administrate;groupBy=version&RawDataOutput=XMLOutput
+}}}
+
+<DateTimes layer="nuovo">
+	<DateTime year="2015" month="8" day="7" hour="13" minute="42" second="39" state="1" tilesExist="true" currentWriteDate="false">
+		<HistoricalDateTime year="2012" month="8" day="7" hour="0" minute="0" second="0" historical="1"/>
+	</DateTime>
+	<DateTime year="2015" month="8" day="28" hour="10" minute="50" second="43" state="0" tilesExist="true" currentWriteDate="false">
+		<HistoricalDateTime year="2015" month="8" day="28" hour="0" minute="0" second="0" historical="1"/>
+	</DateTime>
+	<DateTime year="2015" month="9" day="3" hour="8" minute="31" second="18" state="1" tilesExist="true" currentWriteDate="false">
+		<HistoricalDateTime year="2015" month="9" day="24" hour="0" minute="0" second="0" historical="1"/>
+	</DateTime>
+	<DateTime year="2015" month="9" day="3" hour="8" minute="45" second="23" state="0" tilesExist="true" currentWriteDate="false">
+		<HistoricalDateTime year="2020" month="9" day="24" hour="0" minute="0" second="0" historical="1"/>
+	</DateTime>
+	<DateTime year="2015" month="9" day="3" hour="8" minute="46" second="42" state="1" tilesExist="true" currentWriteDate="false">
+		<HistoricalDateTime year="2025" month="9" day="24" hour="0" minute="0" second="0" historical="1"/>
+	</DateTime>
+	<DateTime year="2015" month="9" day="3" hour="13" minute="27" second="16" state="0" tilesExist="true" currentWriteDate="true">
+		<HistoricalDateTime year="2030" month="9" day="24" hour="0" minute="0" second="0" historical="1"/>
+	</DateTime>
+</DateTimes>
