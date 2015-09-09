@@ -185,12 +185,31 @@ La funzione fallisce se :
 
  * '''source''' : identificativo/url del raster sotto edit;
  * '''dateTime''' : data storica da aggiungere come nuova data di scrittura;
+
+{{{
+#!comment
+Undocumented : 
  * '''command''' : sottocomando : 
     * '''add''' (default) una nuova data (storica o di versione) viene aggiunta; la nuova versione aggiunta ha lo stato ''unpublished''
     * '''publish''' rende pubblica una versione esistente; può essere indicata o come la più recente versione della data storica desiderata oppure esplicitamente come la versione più recente o contemporanea della versione indicata;
     * '''unpublish''' rende non pubblicata una versione esistente; può essere indicata o come la più recente versione della data storica desiderata oppure esplicitamente come la versione più recente o contemporanea della versione indicata;
+}}}
 
-La funzione aggiunge una nuova data storica '''dateTime''' al raster indicato da '''source''' e la relativa versione. La funzione fallisce se ci sono sessioni di editing ancora aperte.
+La funzione aggiunge una nuova data storica '''dateTime''' al raster indicato da '''source''' e la relativa versione risulta non pubblicata (per la pubblicazione vedi sotto la documentazione di !MultiEditAdministrateState).
+La funzione fallisce se ci sono sessioni di editing ancora aperte. 
+
+=== !MultiEditAdministrateState ===
+
+==== parametri ====
+
+ * '''source''' : identificativo/url del raster sotto edit;
+ * '''dateTime''' : data versione di cui si vuole cambiare lo stato:
+ * '''state''' : stato da assegnare alla versione : 
+    * '''publish''' rende pubblica una versione esistente; 
+    * '''unpublish''' rende non pubblicata una versione esistente;
+
+La pubblicazione di una versione che sia la piu' recente fallisce. Se si vuole che il contenuto della versione corrente (ossia la piu' recente) sia pubblico, e' necessario creare una versione successiva (eventualmente ad una nuova data storica).
+In tal modo non risulta mai possibile che una navigator possa accedere all'ultima versione, che e' quella sotto edit.
 
 === !MultiEditTouchSession ===
 
