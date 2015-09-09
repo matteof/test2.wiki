@@ -209,7 +209,7 @@ La funzione fallisce se ci sono sessioni di editing ancora aperte.
     * '''unpublish''' rende non pubblicata una versione esistente;
 
 La pubblicazione di una versione che sia la piu' recente fallisce. Se si vuole che il contenuto della versione corrente (ossia la piu' recente) sia pubblico, e' necessario creare una versione successiva (eventualmente ad una nuova data storica).
-In tal modo non risulta mai possibile che una navigator possa accedere all'ultima versione, che e' quella sotto edit.
+In tal modo non risulta mai possibile che una navigator possa accedere all'ultima versione, che e' quella sotto edit. E' anche vero che un raster che abbia una sola versione (quindi non pubblicata), sara' automaticamente inaccessibile al navigator.
 
 === !MultiEditTouchSession ===
 
