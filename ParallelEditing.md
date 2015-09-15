@@ -195,10 +195,10 @@ Undocumented :
     * '''unpublish''' rende non pubblicata una versione esistente; può essere indicata o come la più recente versione della data storica desiderata oppure esplicitamente come la versione più recente o contemporanea della versione indicata;
 }}}
 
-La funzione aggiunge una nuova data storica '''dateTime''' al raster indicato da '''source''' e la relativa versione risulta non pubblicata (per la pubblicazione vedi sotto la documentazione di !MultiEditAdministrateState).
+La funzione aggiunge una nuova data storica '''dateTime''' al raster indicato da '''source''' e la relativa versione risulta non pubblicata (per la pubblicazione vedi sotto la documentazione di !MultiEditSetState).
 La funzione fallisce se ci sono sessioni di editing ancora aperte. 
 
-=== !MultiEditAdministrateState ===
+=== !MultiEditSetState ===
 
 ==== parametri ====
 
