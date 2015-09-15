@@ -179,7 +179,9 @@ La funzione fallisce se :
  * Se la sessione non era stata commtitata;
  * Se ci sono sessioni afferenti alla stessa versione, ancora aperte o già commitatte, coinvolte dalla regione di edit;
 
-=== !MultiEditSetDateTime ===
+=== !MultiEditSetDateTime e funzione !SetDateTime ===
+
+Nota: La funzione SetDateTime assume il nuovo comportamento definito da MultiEditSetDateTime  se la dll MultiEditAlgos e' presente.
 
 ==== parametri ====
 
