@@ -329,3 +329,119 @@ che ritorna:
 	</DateTime>
 </DateTimes>
 }}}
+
+== Appendice : Script di migrazione da versioni precedenti del database 3drf Raster_Format ==
+=== Tabella RASTER_VERSION ===
+{{{
+-- Table: raster_versions
+
+-- DROP TABLE raster_versions;
+
+CREATE TABLE raster_versions
+(
+  version_date timestamp with time zone NOT NULL DEFAULT date_trunc('seconds'::text, now()),
+  historical_date timestamp with time zone,
+  state integer DEFAULT 0, -- state=0 :unpublished...
+  notes character varying,
+  raster_fk integer NOT NULL,
+  pk_id serial NOT NULL,
+  hires_level integer,
+  CONSTRAINT raster_versions_pkey PRIMARY KEY (pk_id),
+  CONSTRAINT raster_versions_raster_fk_fkey FOREIGN KEY (raster_fk)
+      REFERENCES raster_table (pk_id) MATCH SIMPLE
+      ON UPDATE CASCADE ON DELETE CASCADE,
+  CONSTRAINT raster_versions_version_raster_fk_key UNIQUE (version_date, raster_fk)
+)
+WITH (
+  OIDS=FALSE
+);
+ALTER TABLE raster_versions
+  OWNER TO postgres;
+COMMENT ON COLUMN raster_versions.state IS 'state=0 :unpublished
+state=1 :published';
+
+
+-- Index: raster_versions_historical_date_idx
+
+-- DROP INDEX raster_versions_historical_date_idx;
+
+CREATE INDEX raster_versions_historical_date_idx
+  ON raster_versions
+  USING btree
+  (historical_date);
+
+-- Index: raster_versions_version_raster_fk_idx
+
+-- DROP INDEX raster_versions_version_raster_fk_idx;
+
+CREATE INDEX raster_versions_version_raster_fk_idx
+  ON raster_versions
+  USING btree
+  (version_date, raster_fk);
+
+-- populate the raster_version table from pre-existing table
+
+insert into raster_versions  select
+  d.dd as  version ,
+  d.dd as  historical_date, 1 state, ''  notes, d.r raster_fk
+ from ( select distinct(start_time) dd, raster_fk r from raster_data order by start_time ) d;
+
+create temporary table temp_versions as 
+select distinct on( d.raster_fk, d.end_time ) q.level, d.raster_fk,
+COALESCE( (select max(end_time) from raster_data dd where (d.end_time > end_time and dd.raster_fk=d.raster_fk)),
+    (select min(start_time) from raster_data dd where dd.raster_fk=d.raster_fk) ) version_date,
+d.end_time from raster_data d, raster_quadtree q
+ where d.quad_tile_fk = q.pk_id  and d.raster_fk=q.raster_fk
+ order by d.raster_fk, d.end_time ASC, level ASC;
+
+update raster_versions t
+set hires_level  = v.level
+from temp_versions v 
+where t.version_date = v.version_date and t.raster_fk= v.raster_fk;
+
+}}}
+=== Tabella RASTER_EDITING ===
+{{{
+-- Table: raster_editing
+
+-- DROP TABLE raster_editing;
+
+CREATE TABLE raster_editing
+(
+  user_id character varying,
+  pk_id serial NOT NULL,
+  start_time timestamp with time zone NOT NULL DEFAULT now(),
+  mod_time timestamp with time zone NOT NULL DEFAULT now(),
+  end_time timestamp with time zone,
+  version_fk integer, -- pk_id in "raster_versions" table
+  ref_id integer,
+  status integer, -- -1: reverted...
+  log character varying,
+  extent geometry(Polygon),
+  img_left integer,
+  img_top integer,
+  img_right integer,
+  img_bottom integer,
+  raster_db character varying,	   -- raster_db is the database where "raster_versions" and "raster_table " are placed, if null the database is the same
+  raster_fk integer,  -- pk_id in "raster_table" table
+  work_raster_url character varying,
+  cs_addr inet DEFAULT inet_client_addr(),
+  cs_proc_id integer,
+  CONSTRAINT raster_editing_pkey PRIMARY KEY (pk_id),
+  CONSTRAINT raster_editing_version_fk_fkey FOREIGN KEY (version_fk)
+      REFERENCES raster_versions (pk_id) MATCH SIMPLE
+      ON UPDATE CASCADE ON DELETE CASCADE
+)
+WITH (
+  OIDS=FALSE
+);
+ALTER TABLE raster_editing
+  OWNER TO postgres;
+COMMENT ON COLUMN raster_editing.status IS '-1: reverted
+ 0: ongoing if END_TIME IS NULL (OPEN SESSION)
+ 1: cancel if END_TIME IS NOT NULL (CLOSE SESSION)
++1:committed';
+
+
+
+}}}
