@@ -133,7 +133,8 @@ dateTime=2015,09,02,0,0,0(version)(administrate)
 
 La funzione crea una nuova sessione di editing sul raster indicato da '''source''', associata all'utente '''userId''' coinvolgente la regione definita dal parametro 
 '''bbox'''.
-Se è in corso un qualche editing il cui bounding box coinvolga anche parzialmente il bounding box richiesto, la creazione fallisce. In particolare si richiede che i bonding box, approssimati per eccesso alle tiles non si intersechino: questo garantisce che eventuali azioni RVR non interferiscano fra di loro.
+Se è in corso qualche editing il cui bounding box coinvolga anche parzialmente il bounding box richiesto, la creazione fallisce. In particolare si richiede che i bounding box, approssimati per eccesso alle tiles non si intersechino: questo garantisce che eventuali azioni RVR non interferiscano fra di loro.
+Inoltre si richiede che un utente editor non può avere piu' di una sessione di editing per un certo raster.
 Se la funzione ha successo vengono ritornati :
  * l' identificativo della sessione di edit;
  * l' url del raster temporaneo di edit da utlizzare nelle successive operazioni di editing;
@@ -160,7 +161,7 @@ http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&RE
  * '''sessionId''' : identificativo della sessione di edit.
 
 La funzione termina una sessione di editing aperta sul raster indicato da '''source'''.
-L'esito puo' essere :
+L'esito può essere :
  * '''commit''' : le modifiche sul raster temporaneo vengono copiate sul raster originario sotto editing; se necessario vengono effettuate promozioni RVR locali sul raster destinazione in modo da replicare la struttura RVR (ossia promozioni di risoluzione locali effettuate durante l'editing) del raster temporaneo sul destinazione nella regione del dominio; effettuate queste azioni, il raster temporaneo viene distrutto;
  * '''cancel''' : le modifiche vengono scartate; il raster temporaneo viene distrutto;
 La funzione fallisce se la sessione risulta essere già stata chiusa.
