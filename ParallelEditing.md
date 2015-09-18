@@ -231,6 +231,9 @@ La funzione fallisce se la  sessione è già  stata chiusa (committata o annulla
  * '''source''' : identificativo/url del raster sotto edit;
  * '''userId''' : (opzionale) identificativo dell' utente di cui si vogliono trovare le sessioni;
  * '''bbox''' : (opzionale) estensione geografica di cui si vogliono trovare le sessioni che la interessano;
+ * '''options''': (opzionale) possibili valori:
+    * ''openSessions'' : mostra solo le sessioni aperte;
+    * ''currentVersion'' : mostra solo le sessioni afferenti ala versione corrente.
 
 === Aggiornamento: !GetDateTimes ===
 Mostra per il rastersource storicizzato selezionato la lista  delle date storiche disponibili.
