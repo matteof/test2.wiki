@@ -38,16 +38,21 @@ rawdataoutput=rawvalue
 }}}
 dove i parametri WPS sono:
 
- * source=aster_turchia_tm42  : la dem da usare e' aster_turchia_tm42
- * options=notonlyFootPrints : calcolo completo 
+ * source=aster_turchia_tm42  : la dem da usare e' aster_turchia_tm42;
+ * options=notonlyFootPrints : viene effettuato il calcolo completo ossia footprints + verifiche sovrapposizioni;
  * flightPlanId=FP_UCXp_Block_K1,FP_UCXp_Block_K2,FP_UCXp_Block_K3 : devono essere processati i blocchi : 
    * FP_UCXp_Block_K1
    * FP_UCXp_Block_K2
    * FP_UCXp_Block_K3
- * inputFile=D:/servers/computing_server/conf/vista/vista_config_tm42.xml : indica il file /vista_config_tm42.xml da impiegare 
+ * inputFile=D:/servers/computing_server/conf/vista/vista_config_tm42.xml : indica il file vista_config_tm42.xml da impiegare 
  
 == File di configurazione : vista_config.xml ==
+Il calcolo necessita di un file di configurazione  ( tipicamente chiamato vista_config.xml) contenente i parametri necessari per il calcolo.
+nel seguito verranno enumerati e descritti
+
+=== Formato dati di input ===
  * '''!PhotoIdFormat'''  specifica il formato dei dati nella tabella delle photos '''(NON MODIFICARE!)''';
+
 === Camera ===
  * '''!UseCamerasXml''' path del file dove sono specificate le informazioni delle camere;
  * '''!TableCameraParams''' tabella da impiegare per il reperimento delle informazioni delle camera; e' usato solo se non specificato ''UseCamerasXml'';
