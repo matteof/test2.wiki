@@ -65,7 +65,7 @@ dove i parametri WPS sono:
 Gli attributi  riconosciuti sono:
  * ''omega, phi, kappa'' orientazionde della camera;
  * ''cameralon'', ''cameralat'' longitudine e latitudine della camera;
- * ''alt altezza della camera (ellissoidica o , ortometetrica, dipendentemente dalla DEM usata )
+ * ''alt'' altezza della camera (ellissoidica o , ortometrica, dipendentemente dalla DEM usata )
  * ''gid'' identificativo della foto;
  * ''camerax'', ''cameray'' : x e y della camera in coordinate cartografiche
 
