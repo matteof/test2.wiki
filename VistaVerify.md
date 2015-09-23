@@ -13,16 +13,29 @@ L'operazione di verifica produrrà in output:
 
 == Parametri ==
  * '''source''' : identificativo della DEM da utilizzare nel calcolo; deve essere definito nel workspace;
- * '''options''' : se vale ''onlyfootprints'', il processo si limita a calcolare i footprints; altrimenti viene effettuato il calcolo completo di verifica longitudinale e trasversale;
- * '''flightPlanId''' : valore dell'attributo utilizzato per filtrare un sottoinsieme della tabella delle foto da processare;
+ * '''options''' (opzionale): se vale ''onlyfootprints'', il processo si limita a calcolare i footprints; altrimenti viene effettuato il calcolo completo di verifica longitudinale e trasversale;
+ * '''flightPlanId''' : valore dell'attributo utilizzato per filtrare un sottoinsieme della tabella delle foto da processare; possono essere processati piu' blocchi (con gli identificativi separati da virgola), ogni blocco viene processato separatamente;
  * '''inputFile''' : path del file vista_config.xml da utilizzare per il calcolo; nel file vista_config.xml devono essere specificati gli input del calcolo e l'ubicazione degli output;
 
 
 == Esempio ==
 {{{
-http://5.249.135.43:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=VistaVerify&DataInputs=source=aster_turchia_tm42;options=notonlyFootPrints;flightPlanId=FP_UCXp_Block_K1,FP_UCXp_Block_K2,FP_UCXp_Block_K3;inputFile=D:/servers/computing_server/conf/vista/vista_config_tm42.xml&rawdataoutput=rawvalue
+http://5.249.135.43:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&
+REQUEST=Execute&
+Identifier=VistaVerify&
+DataInputs=source=aster_turchia_tm42;options=notonlyFootPrints;flightPlanId=FP_UCXp_Block_K1,FP_UCXp_Block_K2,FP_UCXp_Block_K3;inputFile=D:/servers/computing_server/conf/vista/vista_config_tm42.xml&
+rawdataoutput=rawvalue
 }}}
+dove i parametri WPS sono:
 
+ * source=aster_turchia_tm42  : la dem da usare e' aster_turchia_tm42
+ * options=notonlyFootPrints : calcolo completo 
+ * flightPlanId=FP_UCXp_Block_K1,FP_UCXp_Block_K2,FP_UCXp_Block_K3 : devono essere processati i blocchi : 
+   * FP_UCXp_Block_K1
+   * FP_UCXp_Block_K2
+   * FP_UCXp_Block_K3
+ * inputFile=D:/servers/computing_server/conf/vista/vista_config_tm42.xml : indica il file /vista_config_tm42.xml da impiegare 
+ 
 == File di configurazione : vista_config.xml ==
  * '''PhotoIdFormat'''  specifica il formato dei dati nella tabella delle photos (NON MODIFICARE);
 === Camera ===
