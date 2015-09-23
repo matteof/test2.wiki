@@ -1,4 +1,5 @@
 = Algoritmo VistaVerify per la Turchia =
+[[TOC]]
 
 L'operazione di verifica sarà effettuata in modo batch, ossia viene invocata l'operazione di verifica su insieme specificato di foto (ad esempio le foto provenienti da un  determinato volo), le quali saranno descritte da record di una specificata tabella di input; l'operazione produrrà in output:
 •	tabella dei footprint: contiene per ciascuna foto il footprint  cartografico calcolato e l'id della foto; durante la verifica trasversale,  per ciascuna foto di una strisciata si cercano in tale tabella le foto limitrofe della strisciata adiacente;
