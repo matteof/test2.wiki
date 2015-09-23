@@ -51,7 +51,7 @@ dove i parametri WPS sono:
 === Tabelle input e output ===
  * '''!DbConnectionInfo ''' specifica la connessione al Database dove sono presenti le tabelle di input e output;
  * '''!TablePhotos''' : tabella di input contente le foto da processare;
- * '''!TableFootprints''' : tabella di output dei footprints prodotti e delle relative Ground sample Distances calcolate;
+ * '''!TableFootprints''' : tabella di output dei footprints prodotti e delle relative '''Ground Sample Distances''' calcolate;
  * '''!TableStrips''' : tabella di output delle strips ottenute per unione geometrica dei footprints con identico strip id;
  * '''!TableFlightPlans''' : tabella di output del flghtplan ottenuto per unione geometrica delle strip;
  * '''!TableIntersections''' : tabella di output contenente le intersezioni tra i footprint;
@@ -64,15 +64,15 @@ dove i parametri WPS sono:
  * '''!GsdPointCount''' : numero di punti per lato per il calcolo del GSD;
  * '''!GsdSideFraction''' : frazione del lato utilizzata dal calcolo del GSD;
  * '''!BorderPointCount''' : numero di punti sul bordo per il calcolo della verifica;
- * '''1BorderSideFraction''' :  : frazione del bordo punti sul bordo per il calcolo della verifica;
+ * '''!BorderSideFraction''' :  : frazione del bordo punti sul bordo per il calcolo della verifica;
  * '''!StripBearingTolerance''' : angolo in gradi che definisce la soglia oltre la quale non viene effettuata la verifica trasversale tra due strips perche' aventi angolazione muta  eccessiva.
 
 === Parametri per il parsing della tabella ===
  * '''Field''' :  gli attributi ''name'' e ''remap'' consentono di rimappare un certo attributo, definito da ''remap'' nella tabella Photos di input in quello riconsociuto dal calcolo, di nome ''name''.
 Gli attributi  riconosciuti sono:
- * ''omega, phi, kappa'' orientazionde della camera;
+ * ''omega, phi, kappa'' orientazione della camera;
  * ''cameralon'', ''cameralat'' longitudine e latitudine della camera;
- * ''alt'' altezza della camera (ellissoidica o , ortometrica, dipendentemente dalla DEM usata )
+ * ''alt'' altezza della camera (ellissoidica oppure ortometrica, dipendentemente dalla DEM usata )
  * ''gid'' identificativo della foto;
  * ''camerax'', ''cameray'' : x e y della camera in coordinate cartografiche
 
