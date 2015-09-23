@@ -108,7 +108,7 @@ esempio di remap :
 	<TableUncheckeds>AERIAL_UNCHECKEDS_TM42</TableUncheckeds>
 		
 	<UseCamerasXml>./Cameras.xml</UseCamerasXml>
-	<DbConnectionInfo id="fugro_aero" format="Oracle" name="" host="5.249.135.43" port="1521" databaseName="sitistd" user="siti" password="siti_pwd"/>
+	<DbConnectionInfo id="fugro_aero" format="Oracle" name="" host="5.249.135.43" port="1521" databaseName="ZZZZZZZ" user="YYYYY" password="XXXXXXXXX"/>
 	<LongitudinalThreshold>0.55</LongitudinalThreshold>
 	<TransversalThreshold>0.20</TransversalThreshold>	
 
