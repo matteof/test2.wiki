@@ -50,11 +50,12 @@ http://5.249.135.43:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS
 === Parametri per il parsing della tabella ===
  * '''Field''' :  gli attributi ''name'' e ''remap'' consentono di rimappare un certo attributo, definito da ''remap'' nella tabella Photos di input in quello riconsociuto dal calcolo, di nome ''name''.
 Gli attributi  riconosciuti sono:
- * ''''omega, phi, kappa'''' orientazionde della camera;
- * ''''cameralon'''', ''''cameralat'''' longitudine e latitudine della camera;
- * ''''alt altezza della camera (ellissoidica o , ortometetrica, dipendentemente dalla DEM usata )
- * ''''gid'''' identificativo della foto;
- * ''''camerax'''', ''''cameray'''' : x e y della camera in coordinate cartografiche
+ * ''omega, phi, kappa'' orientazionde della camera;
+ * ''cameralon'', ''cameralat'' longitudine e latitudine della camera;
+ * ''alt altezza della camera (ellissoidica o , ortometetrica, dipendentemente dalla DEM usata )
+ * ''gid'' identificativo della foto;
+ * ''camerax'', ''cameray'' : x e y della camera in coordinate cartografiche
+
 
 esempio di remap :
 {{{
