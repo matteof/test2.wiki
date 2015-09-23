@@ -49,16 +49,16 @@ dove i parametri WPS sono:
  * '''TableFlightPlans''' : tabella di output del flghtplan ottenuto per unione geometrica delle strip;
  * '''TableIntersections''' : tabella di output contenente le intersezioni tra i footprint;
  * '''TableAnomalies''' : tabella di output contenente le anomalie trovate nelle operazioni di verifica longitudinale e trasversale;
- * '''TableUncheckeds''' : tabella delle intersezioni non effettuate a causa dell' angolo eccessivo (superiore alla soglia angolare di 5 gradi) tra le strips;
+ * '''TableUncheckeds''' : tabella delle intersezioni non effettuate a causa dell' angolo eccessivo (superiore alla soglia angolare definita da '''StripBearingTolerance''', vedi sotto) tra le strips;
 === Parametri per il calcolo ===
 
- * '''LongitudinalThreshold'''
- * '''TransversalThreshold'''
- * '''GsdPointCount :
- * '''GsdSideFraction :
- * '''BorderPointCount :
- * '''BorderSideFraction : 
- * '''StripBearingTolerance :
+ * '''LongitudinalThreshold''' : soglia longitudinale 
+ * '''TransversalThreshold''' : soglia trasversale;
+ * '''GsdPointCount''' : numero di punti per lato per il calcolo del GSD;
+ * '''GsdSideFraction''' : frazione del lato utilizzata dal calcolo del GSD;
+ * '''BorderPointCount''' : numero di punti sul bordo per il calcolo della verifica;
+ * '''BorderSideFraction''' :  : frazione del bordo punti sul bordo per il calcolo della verifica;
+ * '''StripBearingTolerance''' : angolo in gradi che definisce la soglia oltre la quale non viene effettuata la verifica trasversale tra due strips perche' aventi angolazione muta  eccessiva.
 
 === Parametri per il parsing della tabella ===
  * '''Field''' :  gli attributi ''name'' e ''remap'' consentono di rimappare un certo attributo, definito da ''remap'' nella tabella Photos di input in quello riconsociuto dal calcolo, di nome ''name''.
