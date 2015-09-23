@@ -2,7 +2,7 @@
 [[TOC]]
 
 L'algoritmo di calcolo verifica la sovrapposizione longitudinale e trasversale, al fine di valutare la bontà del piano di volo. Le foto che violano i requisiti di sovrapposizione devono venire notificate.
-[[Image(photo_overlap.jpg)]]
+[[Image(photo_overlaps.jpg)]]
 
 Le verifiche consistono in:
  * '''verifica longitudinale''', ossia tra foto contigue. Si verifica che un campione dei punti di bordo di una immagine A sia contenuto all'interno dell'immagine contigua  B e ad una distanza in pixel non inferiore alla percentuale stabilita (SL) della larghezza della foto dal bordo dell'immagine B. In particolare, tale verifica consiste nel trasformare il campione di pixel lungo il bordo della  foto A in coordinate cartografiche, ritrasformare tali punti cartografici in pixel di immagine B e verificare che tali pixel di A-in-B siano contenuti nella foto B in modo tale che la distanza  dal bordo di B contenuto in A non sia inferiore alla suddetta soglia SL;  analogamente per i pixel sul bordo di B;  le verifiche fallite vengono registrate nella tabella delle anomalie;
