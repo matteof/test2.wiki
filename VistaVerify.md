@@ -1,6 +1,13 @@
 = Algoritmo VistaVerify per la Turchia =
 [[TOC]]
 
+L'algoritmo di calcolo verifica la sovrapposizione longitudinale e trasversale, al fine di valutare la bontà del piano di volo. Le foto che violano i requisiti di sovrapposizione devono venire notificate.
+Le verifiche consistono in:
+ * '''verifica longitudinale''', ossia tra foto contigue. Si verifica che un campione dei punti di bordo di una immagine A sia contenuto all'interno dell'immagine contigua  B e ad una distanza in pixel non inferiore alla percentuale stabilita (SL) della larghezza della foto dal bordo dell'immagine B. In particolare, tale verifica consiste nel trasformare il campione di pixel lungo il bordo della  foto A in coordinate cartografiche, ritrasformare tali punti cartografici in pixel di immagine B e verificare che tali pixel di A-in-B siano contenuti nella foto B in modo tale che la distanza  dal bordo di B contenuto in A non sia inferiore alla suddetta soglia SL;  analogamente per i pixel sul bordo di B;  le verifiche fallite vengono registrate nella tabella delle anomalie;
+
+ * '''verifica trasversale''', ossia  tra strisciate adiacenti. Individuate le strisciate (a cui sarà assegnato un identificativo), siano quindi U e D due strisciate adiacenti, allora ciascuna foto A della strisciata U dovrà avere una sovrapposizione non inferiore alla soglia stabilita ST con le foto ad essa limitrofe della strisciata D; analogamente per le foto di D verso la strisciata U. Le foto che non soddisfano la mutua sovrapposizione vengono segnalate.
+
+
 L'operazione di verifica produrrà in output:
   * tabella dei footprint: contiene per ciascuna foto il footprint  cartografico calcolato e l'id della foto; durante la verifica trasversale,  per ciascuna foto di una strisciata si cercano in tale tabella le foto limitrofe della strisciata adiacente;
   * tabella delle intersezioni: contiene le intersezioni geometriche dei footprint delle foto contigue e delle foto di strip adiacenti;
