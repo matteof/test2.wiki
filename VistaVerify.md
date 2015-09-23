@@ -62,8 +62,8 @@ dove i parametri WPS sono:
  * '''!TableUncheckeds''' : tabella delle intersezioni non effettuate a causa dell' angolo eccessivo (superiore alla soglia angolare definita da '''StripBearingTolerance''', vedi sotto) tra le strips;
 === Parametri per il calcolo ===
 
- * '''!LongitudinalThreshold''' : soglia longitudinale 
- * '''!TransversalThreshold''' : soglia trasversale;
+ * '''!LongitudinalThreshold''' : soglia longitudinale (percentuale);
+ * '''!TransversalThreshold''' : soglia trasversale (percentuale);
  * '''!GsdPointCount''' : numero di punti per lato per il calcolo del GSD;
  * '''!GsdSideFraction''' : frazione del lato utilizzata dal calcolo del GSD;
  * '''!BorderPointCount''' : numero di punti sul bordo per il calcolo della verifica;
