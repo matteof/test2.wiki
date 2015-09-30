@@ -4,6 +4,10 @@
 
 Questa sezione contiene i file che descrivono i bechmark sul prodotto.
 
+== Dettagli algoritmi ==
+Documento ''' !ComputingServer Algorithms: Details '''
+* [attachment:"Algorithms_1.0.0.doc"] (e trac: [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/docs/Algorithms_1.0.0.doc] )
+
 == Benchmark 1.0 ==
 Documenti:
  * [attachment:"ComputingServerBenchmark_24.02.15.docx"] (e trac: [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/benchmark/ComputingServerBenchmark_24.02.15.docx ComputingServerBenchmark_24.02.15.docx]) Quinta versione del documento (v.1.0.4): stress test per Procedurale Oracle con pool di connessioni : NON SSD e SSD, shared e non shared
