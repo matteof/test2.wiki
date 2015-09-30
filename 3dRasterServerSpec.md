@@ -1,12 +1,14 @@
 [[TOC]]
 
+= Dettagli algoritmi =
+Documento ''' !ComputingServer Algorithms: Details '''
+* [attachment:"Algorithms_1.0.0.doc"] (e trac: [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/docs/Algorithms_1.0.0.doc] )
+
+
 = Benchmark =
 
 Questa sezione contiene i file che descrivono i bechmark sul prodotto.
 
-== Dettagli algoritmi ==
-Documento ''' !ComputingServer Algorithms: Details '''
-* [attachment:"Algorithms_1.0.0.doc"] (e trac: [http://www.geoflyer.it/svn_repos/ComputingServer/branches/ComputingServer_18.06.12/docs/Algorithms_1.0.0.doc] )
 
 == Benchmark 1.0 ==
 Documenti:
