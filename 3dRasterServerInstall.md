@@ -80,14 +80,14 @@ Ci si aspetta che dopo l'installazione di IPP la variabile PATH contenga anche l
 Alternativamente, se si vuole evitare di installare IPP, un pacchetto rar contenente soltanto le dll di IPP a 32 bit puo' essere scaricato [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist.rar qui.]
 
 Di nuovo, si dovra' garantire che tali dll siano nel PATH o nella stessa directory dell'eseguibile che carichera' le dll del ComputingServer.
-Puo' essere comodo mettere la cartella dei redistrebutable di IPP in %CS_DLL_DIR%/lib/IPP e nel seguito si supporra' tale disposizione.
+Puo' essere comodo mettere la cartella dei redistrebutable di IPP in ComputingServer/lib/IPP e nel seguito si supporra' tale disposizione.
 
 [[BR]][[BR]]
 
 === Folder del Computing Server e variabile Evironment CS_DLL_DIR ===
  * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
 
- Supponiamo sia ad esempio {{{D:\ComputingServer}}} la home del ComputingServer; allora il folder contenente le dll sara' {{{D:\ComputingServer\lib}}}.
+ Supponiamo sia ad esempio {{{D:\ComputingServer}}} la home del ComputingServer; allora il folder contenente le dll (ossia %CS_DLLDIR% ) sara' {{{D:\ComputingServer\lib}}}.
 In particolare il ComputingServer avra' la seguente alberatura:
 
 {{{
@@ -188,7 +188,7 @@ Aggiornare DB Raster_Format, solo in caso di nuove versioni
  * Update the database tables with the script: "updateTables_vX.X.X.sql"
 
 === Creare un workspace ===
- * Copiate un [attachment:workspace.xml] in '''CS_DLL_DIR'''.[[BR]]
+ * Copiate un [attachment:workspace.xml] in '''ComputingServer/conf''' ovvero '''%CS_DLL_DIR%/../conf/''' .[[BR]]
  * Configurare il workspace con i layer e i path corretti. Si noti che non necessariamente il Computing Server 
  * Per caricare lo workspace occorre riavviare Tomcat.
 
