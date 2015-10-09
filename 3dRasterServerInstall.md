@@ -71,7 +71,7 @@ C:\Program Files\PostgresPlus\9.xxx\share\contrib\postgis-2.1
 * Installare Instant clinet di Oracle per le librerir OCI.
 * E' possibile che sul server non siano presenti dll dei runtime di visual studio 2010 32 bit (msvcr100.dll,msvcrp100.dll) necessarie ai programmi di GRASS GIS forniti, che implementano alcune delle funzionalita' del ComputingServer (calcolo dell outlet Basin, calcolo della mappa di visibilita'). Tali dll sono disponibili [http://www.geoflyer.it/abaco/3drasterserver/msvcr100.rar qui] o alternativamente scaricabili dalla Microsoft.
 * Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP] oppure da remoto :
-  * [http://www.geoflyer.it/navionics/3dus/source/w_ipp_7.0.2.154_ia32.exe IPP] full install IPP.
+  * [http://www.geoflyer.it/navionics/3dus/source/w_ipp_7.0.2.154_ia32.exe IPP] full install IPP (<-necessario numero seriale).
   * [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist.rar redist 32bit]
   * [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist_win64.rar redist 64 bit]
   * [http://www.geoflyer.it/abaco/3drasterserver/ipp7_linux64_redist.rar redist linux 64 bit]
