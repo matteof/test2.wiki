@@ -70,7 +70,11 @@ NOTA: Nel caso si installi Postgres  9.2 occorre l'estensione PostGIS 2, e occor
 C:\Program Files\PostgresPlus\9.xxx\share\contrib\postgis-2.1
 * Installare Instant clinet di Oracle per le librerir OCI.
 * E' possibile che sul server non siano presenti dll dei runtime di visual studio 2010 32 bit (msvcr100.dll,msvcrp100.dll) necessarie ai programmi di GRASS GIS forniti, che implementano alcune delle funzionalita' del ComputingServer (calcolo dell outlet Basin, calcolo della mappa di visibilita'). Tali dll sono disponibili [http://www.geoflyer.it/abaco/3drasterserver/msvcr100.rar qui] o alternativamente scaricabili dalla Microsoft.
-* Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP] oppure da remoto [http://www.geoflyer.it/navionics/3dus/source/w_ipp_7.0.2.154_ia32.exe IPP].
+* Installare [file://dati/PcInstaller/DEVEL\IPP/w_ipp_7.0.2.154_ia32.exe IPP] oppure da remoto :
+  * [http://www.geoflyer.it/navionics/3dus/source/w_ipp_7.0.2.154_ia32.exe IPP] full install IPP.
+  * [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist.rar redist 32bit]
+  * [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist_win64.rar redist 64 bit]
+  * [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist_win64.rar redist linux 64 bit]
 
 Ci si aspetta che dopo l'installazione di IPP la variabile PATH contenga anche le directory delle dll di IPP, del tipo : 
 
