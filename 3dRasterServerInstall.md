@@ -74,7 +74,7 @@ C:\Program Files\PostgresPlus\9.xxx\share\contrib\postgis-2.1
   * [http://www.geoflyer.it/navionics/3dus/source/w_ipp_7.0.2.154_ia32.exe IPP] full install IPP.
   * [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist.rar redist 32bit]
   * [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist_win64.rar redist 64 bit]
-  * [http://www.geoflyer.it/abaco/3drasterserver/IPP_myRedist_win64.rar redist linux 64 bit]
+  * [http://www.geoflyer.it/abaco/3drasterserver/ipp7_linux64_redist.rar redist linux 64 bit]
 
 Ci si aspetta che dopo l'installazione di IPP la variabile PATH contenga anche le directory delle dll di IPP, del tipo : 
 
