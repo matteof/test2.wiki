@@ -91,7 +91,7 @@ Puo' essere comodo mettere la cartella dei redistrebutable di IPP in %CS_DLL_DIR
 === Folder del Computing Server e variabile Evironment CS_DLL_DIR ===
  * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
 
- Supponiamo sia ad esempio {{{!D:\ComputingServer}}} la home del !ComputingServer; allora il folder contenente le dll (ossia %CS_DLL_DIR% ) sara' {{{D:\ComputingServer\lib}}}.
+ Supponiamo sia ad esempio {{{!D:\!ComputingServer}}} la home del !ComputingServer; allora il folder contenente le dll (ossia %CS_DLL_DIR% ) sara' {{{D:\ComputingServer\lib}}}.
 In particolare il ComputingServer avra' la seguente alberatura:
 
 {{{
@@ -106,7 +106,7 @@ In particolare il ComputingServer avra' la seguente alberatura:
 
  * Aggiungere una variabile di ambiente che punti a tale cartella. Una possibilita' puo' essere quella di aggiungere tale variabile all'environment comune del sistema (questo approccio puo' essere sconsiglibile ad esempio qualora ci siano piu' installazioni del computing server sulla stessa macchina, o in genere se si vanno a modificare variabili d'ambiente utilizzate da altri processi/programmi; in tal caso e' preferibile modificare l'environment a runtime ad esempio tramite un batch ).
 
- * Scompattare nella cartella home (ossia in questo caso D:\ComputingServer) il pacchetto " CsDllDir_xxx.rar ". Nel pacchetto e' presente l'insieme di directory lib,conf, cache, csv.
+ * Scompattare nella cartella home (ossia in questo caso D:\!ComputingServer) il pacchetto " CsDllDir_xxx.rar ". Nel pacchetto e' presente l'insieme di directory lib,conf, cache, csv.
 
 === Variabile Evironment PATH ===
 
