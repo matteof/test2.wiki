@@ -115,7 +115,7 @@ Ad esempio l'avvio del server puo' essere effettuato con il seguente batch:
 
 {{{
 set CS_DLL_DIR=D:\ComputingServer\lib
-set PATH=%CS_DLL_DIR%;%CS_DLL_DIR%\IPP\%PATH%;
+set PATH=%CS_DLL_DIR%;%CS_DLL_DIR%\IPP\;%PATH%;
 set JAVA_HOME=C:\apache_software_foundation\jdk1.6.0_26
 catalina start
 }}}
