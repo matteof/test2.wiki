@@ -91,7 +91,7 @@ Puo' essere comodo mettere la cartella dei redistrebutable di IPP in %CS_DLL_DIR
 === Folder del Computing Server e variabile Evironment CS_DLL_DIR ===
  * Definire una cartella home che ospiti le DLL  e i file di configurazione del 3D Raster Server.[[BR]]
 
- Supponiamo sia ad esempio {{{D:\ComputingServer}}} la home del ComputingServer; allora il folder contenente le dll (ossia %CS_DLL_DIR% ) sara' {{{D:\ComputingServer\lib}}}.
+ Supponiamo sia ad esempio {{{!D:\ComputingServer}}} la home del !ComputingServer; allora il folder contenente le dll (ossia %CS_DLL_DIR% ) sara' {{{D:\ComputingServer\lib}}}.
 In particolare il ComputingServer avra' la seguente alberatura:
 
 {{{
