@@ -209,6 +209,22 @@ non risulta necessario specificare il parametro WPS ''inputFile'', il quale sara
     </wps:Execute>
 }}}
 
+ {{{msg=ImportDemRaster name=<nome descrittivo del raster> inputPath=<path del raster sorgente da importare> db=<id del database di importazione> dateTime=<data storica di creazione>}}}  ::
+
+Il comando ImportDemRaster:
+ * apre il file sorgente;
+ * crea un raster su db compatibile per dimensione e tipo di pixel col sorgente  e gli associa la data desiderata specificata dal parametro dateTime;
+ * copia il sorgente nel destinazione;
+ * aggiunge il destinazione al workspace e ritorna la descrizione el layer appena aggiunto.
+
+Esempio:
+{{{
+http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&
+Identifier=Administrate&
+DataInputs=msg=ImportDemRaster+db=nuovo+dateTime=2015,1,1,0,0,0+name=toscana_32m+inputPath=D:\GEODATA\REGIONE_TOSCANA\dem_toscana_32m.gbr
+&RawDataOutput=XMLOutput
+}}}
+
 == identifier=!ConfigProcView ==
 
 === Configurazioni ===
