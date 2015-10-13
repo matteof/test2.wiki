@@ -319,7 +319,7 @@ non risulta necessario specificare il parametro WPS ''inputFile'', il quale sara
   Ottiene i possibili datasources impiegabili forniti dal database scelto. Per ciascun datasource sono riportati:
  * nodo WhereFields: l'insieme degli attributi impiegabili nelle condizioni WHERE (filtri);
  * nodo SelectFields: l'insieme degli attributi impiegabili nella SELECT.
-I due insiemi possono non corrispondere, come e' nel caso AbabcoDbGis.
+I due insiemi possono non corrispondere, come e' nel caso AbacoDbGis.
 Per ciascun attributo e' riportato un tipo sintetico:
  * numeric : int , double
  * string : stringa  UTF-8
