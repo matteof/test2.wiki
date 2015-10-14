@@ -1,7 +1,7 @@
 = Algoritm specifici per la Turchia =
 [[TOC]]
 
-== VistaVerify ==
+== Servbzio di calcolo '''VistaVerify''' ==
 L'algoritmo di calcolo verifica la sovrapposizione longitudinale e trasversale, al fine di valutare la bontà del piano di volo. Le foto che violano i requisiti di sovrapposizione devono venire notificate.
 
 [[Image(photo_overlaps.jpg)]]
