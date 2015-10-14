@@ -133,3 +133,22 @@ esempio di remap :
 </VistaConfig>
 
 }}}
+
+
+= Servizio di Importazione '''ImportShapeToTable''' =
+
+Il servizio '''ImportShapeToTable''' carica files :
+* shapefiles
+* file textuali 
+nella tabella designata.
+
+Il formato dei file textuali e' il seguente:
+{{{IMAGEIDX	Y	ELLIHEIGHT	OMEGA	PHI	KAPPA}}}
+
+{{{
+http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ImportShapeToTable&DataInputs=flightPlanId=mio_block_id;source=F:\I4_EO.txt;destTable=AERIAL_PHOTOS&rawdataoutput=rawsuccess
+}}}
+
+{{{
+File: I4_EO imported : 4801
+}}}
