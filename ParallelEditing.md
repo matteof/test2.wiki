@@ -242,14 +242,14 @@ Mostra per il rastersource storicizzato selezionato la lista  delle date storich
 
  * '''source''' : identificativo/url del raster di cui si vogliono conoscere le date storiche e di versione esistenti;
  * '''groupBy''' : per default (''groupBy=historical'') viene ritornato un documento XML contenente la lista delle date storiche, con ciascuna data storica avente come sottonodi le date di versione; se ''groupBy=version'', viene ritornata la lista delle date di versione e per ogni versione è indicata la data storica di appartenenza.
- * '''token''' :  per default vengono mostrate solo le date di versione pubblicate, mentre la lista completa delle date di versione (pubblicate e non) è ottenibile con ''token=Administrate'';
+ * '''token''' :  per default vengono mostrate solo le date di versione pubblicate, mentre la lista completa delle date di versione (pubblicate e non) è ottenibile con ''token=(administrate)'';
 
 ==== Esempi ====
 
 Richiesta fatta da un '''Administrator''', con raggruppamento per date storiche:
 
 {{{
-http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=Administrate&RawDataOutput=XMLOutput
+http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=(administrate)&RawDataOutput=XMLOutput
 }}}
 
 {{{
@@ -277,10 +277,10 @@ http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=
 }}}
 
 
-mentre la richiesta fatta da un '''Navigator''' (ossia senza '''token=Administrate'''), avrebbe ritornato la lista '''senza''' i nodi di versione aventi {{{state="0"}}}, ossia non pubblicati:
+mentre la richiesta fatta da un '''Navigator''' (ossia senza '''token=(administrate)'''), avrebbe ritornato la lista '''senza''' i nodi di versione aventi {{{state="0"}}}, ossia non pubblicati:
 
 {{{
-http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=Administrate&RawDataOutput=XMLOutput
+http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=(administrate)&RawDataOutput=XMLOutput
 }}}
 
  avrebbe dato:
@@ -303,7 +303,7 @@ http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=
 Richiesta aggregata per versione (''groupBy=version'') e non per data storica:
  
 {{{
-http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=Administrate;groupBy=version&RawDataOutput=XMLOutput
+http://192.168.150.145:8998/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=GetDateTimes&DataInputs=source=nuovo;token=(administrate);groupBy=version&RawDataOutput=XMLOutput
 }}}
 
 che ritorna:
