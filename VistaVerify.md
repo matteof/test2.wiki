@@ -1,6 +1,7 @@
-= Algoritmo VistaVerify per la Turchia =
+= Algoritm specifici per la Turchia =
 [[TOC]]
 
+== VistaVerify ==
 L'algoritmo di calcolo verifica la sovrapposizione longitudinale e trasversale, al fine di valutare la bontà del piano di volo. Le foto che violano i requisiti di sovrapposizione devono venire notificate.
 
 [[Image(photo_overlaps.jpg)]]
@@ -140,10 +141,23 @@ esempio di remap :
 Il servizio '''ImportShapeToTable''' carica files :
 * shapefiles
 * file textuali 
-nella tabella designata. Gli attributi dei record nel file vengono copiati ne gli attributi con lo stesso nome sulla tabella destinazione.
-Nel caso Il formato dei file testuali ammessi e' il seguente:
+nella tabella designata. Gli attributi dei record nel file vengono copiati negli attributi con lo stesso nome sulla tabella destinazione.
+Il file di testo puo' acvere una riga di header, che viene saltata.
+La separazione delle colonne e' data dallo tabulazione oppure dalla virgola.
+
+Il formato dei file testuali ammessi e' il seguente:
 {{{IMAGEID X Y ELLIHEIGHT OMEGA PHI KAPPA}}}
-dove:
+
+Il campo IMAGEID preso dalla colonna 0, puo' essere nelle seguenti forme:
+   * blocco(carattere+cifra)_camera(2cifre)_strip(3cifre)_numerofoto(5cifre)
+   * blocco(carattere+cifra)camera(2cifre)strip(3cifre)numerofoto(5cifre)
+   * camera(2cifre)strip(3cifre)numerofoto(5cifre)
+
+La x e la y della geometria, ottenute dalle colonne 1 e 2, vengono scritte oltre che nella geometria, nelle colonne della tabella destinazione, se presenti:
+ * X,Y
+ * LONGITUDE,LATITUDE (se minori in valore assoluto di 360 e 180 rispettivamente )
+
+I valori OMEGA, PHI, KAPPA (presi dalle colonne 4,5,6 ) vengono scritti nei campi ROLL, PITCH, HEADING.
 
 {{{
 http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ImportShapeToTable&DataInputs=flightPlanId=mio_block_id;source=F:\I4_EO.txt;destTable=AERIAL_PHOTOS&rawdataoutput=rawsuccess
