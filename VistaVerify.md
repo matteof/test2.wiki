@@ -158,7 +158,7 @@ Questa stringa viene scritta nel campo IMAGEID della tabella destinazione.
 
 La x e la y della geometria, ottenute dalle colonne 1 e 2, vengono scritte oltre che nella geometria, nelle colonne della tabella destinazione, se presenti:
  * X,Y
- * LONGITUDE,LATITUDE (se minori in valore assoluto di 360 e 180 rispettivamente )
+ * LONGITUDE,LATITUDE (vengono considerati in gradi e scritti se minori in valore assoluto di 360 e 180 rispettivamente )
 
 La Z e' presa dalla colonna 3 e viene scritta nell'attributo ELLIHEIGHT ( che contiene l'altezza ellissoidica ).
 I valori OMEGA, PHI, KAPPA (presi dalle colonne 4,5,6 ) vengono scritti nei campi ROLL, PITCH, HEADING.
