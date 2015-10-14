@@ -140,10 +140,10 @@ esempio di remap :
 Il servizio '''ImportShapeToTable''' carica files :
 * shapefiles
 * file textuali 
-nella tabella designata.
-
-Il formato dei file textuali e' il seguente:
-{{{IMAGEIDX	Y	ELLIHEIGHT	OMEGA	PHI	KAPPA}}}
+nella tabella designata. Gli attributi dei record nel file vengono copiati ne gli attributi con lo stesso nome sulla tabella destinazione.
+Nel caso Il formato dei file testuali ammessi e' il seguente:
+{{{IMAGEID X Y ELLIHEIGHT OMEGA PHI KAPPA}}}
+dove:
 
 {{{
 http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ImportShapeToTable&DataInputs=flightPlanId=mio_block_id;source=F:\I4_EO.txt;destTable=AERIAL_PHOTOS&rawdataoutput=rawsuccess
