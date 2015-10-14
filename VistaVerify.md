@@ -135,7 +135,7 @@ esempio di remap :
 }}}
 
 
-= Servizio di Importazione '''ImportShapeToTable''' =
+== Servizio di Importazione '''ImportShapeToTable''' ==
 
 Il servizio '''ImportShapeToTable''' carica files :
 * shapefiles
