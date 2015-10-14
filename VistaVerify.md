@@ -149,15 +149,20 @@ Il formato dei file testuali ammessi e' il seguente:
 {{{IMAGEID X Y ELLIHEIGHT OMEGA PHI KAPPA}}}
 
 Il campo IMAGEID preso dalla colonna 0, puo' essere nelle seguenti forme:
-   * blocco(carattere+cifra)_camera(2cifre)_strip(3cifre)_numerofoto(5cifre)
-   * blocco(carattere+cifra)camera(2cifre)strip(3cifre)numerofoto(5cifre)
-   * camera(2cifre)strip(3cifre)numerofoto(5cifre)
+   * blocco(carattere+cifra)_camera(2cifre)_strip(3cifre)_numerofoto(5cifre), dove il sepratore e' l'underscore;
+   * blocco(carattere+cifra)camera(2cifre)strip(3cifre)immagineId(5cifre) senza separatore;
+   * camera(2cifre)strip(3cifre)numerofoto(5cifre) senza separtaore.
+
+Esso viene tradotto nella stringa di dieci caratteri di formato seguente CCSSSIIIII, ossia camera(2cifre)strip(3cifre)immagineId(5cifre).
+Questa stringa viene scritta nel campo IMAGEID della tabella destinazione.
 
 La x e la y della geometria, ottenute dalle colonne 1 e 2, vengono scritte oltre che nella geometria, nelle colonne della tabella destinazione, se presenti:
  * X,Y
  * LONGITUDE,LATITUDE (se minori in valore assoluto di 360 e 180 rispettivamente )
 
 I valori OMEGA, PHI, KAPPA (presi dalle colonne 4,5,6 ) vengono scritti nei campi ROLL, PITCH, HEADING.
+Il valore del parametro ''flightPlanId'' viene scritto come attributo FLIGHT_PLAN_ID  in tutti i record importati nella tabella destinazione. Se non valorizzato, viene assegnato il valore del nome del file importato (che viene anche scritto nell campo PREFIX).
+Si ricorda che ''flightPlanId'' e' il campo da utilizzare per filtrare i blocchi durante il calcolo '''Vistaverify'''.
 
 {{{
 http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ImportShapeToTable&DataInputs=flightPlanId=mio_block_id;source=F:\I4_EO.txt;destTable=AERIAL_PHOTOS&rawdataoutput=rawsuccess
@@ -166,3 +171,6 @@ http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&RE
 {{{
 File: I4_EO imported : 4801
 }}}
+
+== Servizio di Importazione '''ImportShapesToTable''' ==
+Opzionalmente e' possibile importare una intera directory di shapefiles in una tabella destinazione, in tal caso il PREFIX e il FLIGHT_PLAN_ID coincidono con il nome del file importato. Inoltre non e' possibile importare files di testo.
