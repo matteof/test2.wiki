@@ -1,7 +1,7 @@
-= Algoritm specifici per la Turchia =
+= Algoritm specifici per la !Turchia =
 [[TOC]]
 
-== Servbzio di calcolo '''VistaVerify''' ==
+== Servbzio di calcolo '''!VistaVerify''' ==
 L'algoritmo di calcolo verifica la sovrapposizione longitudinale e trasversale, al fine di valutare la bontà del piano di volo. Le foto che violano i requisiti di sovrapposizione devono venire notificate.
 
 [[Image(photo_overlaps.jpg)]]
@@ -136,7 +136,7 @@ esempio di remap :
 }}}
 
 
-== Servizio di Importazione '''ImportShapeToTable''' ==
+== Servizio di Importazione '''!ImportShapeToTable''' ==
 
 Il servizio '''ImportShapeToTable''' carica files :
 * shapefiles
@@ -173,5 +173,5 @@ http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&RE
 File: I4_EO imported : 4801
 }}}
 
-== Servizio di Importazione '''ImportShapesToTable''' ==
+== Servizio di Importazione '''!ImportShapesToTable''' ==
 Opzionalmente e' possibile importare una intera directory di shapefiles in una tabella destinazione, in tal caso il PREFIX e il FLIGHT_PLAN_ID coincidono con il nome del file importato. Inoltre non e' possibile importare files di testo.
