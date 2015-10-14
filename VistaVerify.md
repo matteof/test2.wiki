@@ -142,7 +142,7 @@ Il servizio '''ImportShapeToTable''' carica files :
 * shapefiles
 * file textuali 
 nella tabella designata. Gli attributi dei record nel file vengono copiati negli attributi con lo stesso nome sulla tabella destinazione.
-Il file di testo puo' acvere una riga di header, che viene saltata.
+Il file di testo puo' avere una riga di header (ossia al piu' una riga non parsabile), che viene saltata se presente.
 La separazione delle colonne e' data dallo tabulazione oppure dalla virgola.
 
 Il formato dei file testuali ammessi e' il seguente:
