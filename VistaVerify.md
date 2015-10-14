@@ -164,6 +164,27 @@ La Z e' presa dalla colonna 3 e viene scritta nell'attributo ELLIHEIGHT ( che co
 I valori OMEGA, PHI, KAPPA (presi dalle colonne 4,5,6 ) vengono scritti nei campi ROLL, PITCH, HEADING.
 Il valore del parametro ''flightPlanId'' viene scritto come attributo FLIGHT_PLAN_ID  in tutti i record importati nella tabella destinazione. Se non valorizzato, viene assegnato il valore del nome del file importato (che viene anche scritto nell campo PREFIX).
 Si ricorda che ''flightPlanId'' e' il campo da utilizzare per filtrare i blocchi durante il calcolo '''Vistaverify'''.
+===Esempio ====
+Un possibile esempio e' il seguente ( si noti che in tal caso le colonne sono separate da comma (,) ):
+{{{
+I4_04_01_00001,502305.682,4316475.912,6157.065,0.0629,0.2806,179.3157                       
+I4_04_01_00002,500945.680,4316465.415,6123.414,0.0417,0.2784,179.7107                              
+I4_04_01_00003,499585.227,4316482.864,6120.676,0.0633,0.2870,177.5122                      
+I4_04_01_00004,498238.609,4316515.660,6129.197,0.0683,0.2739,178.7671                      
+I4_04_01_00005,496903.004,4316523.918,6131.985,0.0457,0.2778,179.8167                       
+I4_04_01_00006,495566.901,4316492.938,6159.971,-0.5713,-0.5704,-179.9053              
+I4_04_01_00007,494222.196,4316522.851,6153.833,0.0561,0.2803,177.2931                               
+I4_04_01_00008,492877.342,4316556.943,6151.378,0.0635,0.2882,178.2094                      
+I4_04_01_00009,491468.194,4316586.684,6137.364,0.0669,0.2911,178.9096                       
+I4_04_01_00010,490049.621,4316592.368,6142.968,0.0592,0.2850,179.4058                      
+I4_04_01_00011,488654.383,4316586.623,6144.690,0.0707,0.2768,179.5255                       
+I4_04_01_00012,487280.993,4316588.167,6145.457,0.0360,0.2977,179.3488                              
+I4_04_01_00013,485911.184,4316602.605,6145.820,0.0637,0.2844,178.0896                       
+I4_04_01_00014,484542.825,4316633.021,6145.436,0.0692,0.2733,177.9569                       
+I4_04_01_00015,483146.838,4316658.313,6147.365,0.0658,0.2775,179.2265         
+}}}
+
+Una richiesta di importazione puo' essere la seguente, dove all'attributo FLIGHT_PLAN_ID viene assegnato il valore "mio_blockid":
 
 {{{
 http://localhost:8084/3draster_deegree-wps/services?VERSION=1.0.0&SERVICE=WPS&REQUEST=Execute&Identifier=ImportShapeToTable&DataInputs=flightPlanId=mio_block_id;source=F:\I4_EO.txt;destTable=AERIAL_PHOTOS&rawdataoutput=rawsuccess
