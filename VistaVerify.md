@@ -1,4 +1,4 @@
-= Algoritmi specifici per la !Turchia =
+= Algoritmi specifici per la Turchia =
 [[TOC]]
 
 == Servizio di calcolo '''!VistaVerify''' ==
