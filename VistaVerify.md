@@ -161,7 +161,8 @@ La Z (oosia la colonna ELLIHEIGHT) e' presa dalla colonna 3 e viene scritta nell
 I valori OMEGA, PHI, KAPPA (presi dalle colonne 4,5,6 ) vengono scritti nei campi ROLL, PITCH, HEADING.
 Il valore del parametro ''flightPlanId'' viene scritto come attributo FLIGHT_PLAN_ID  in tutti i record importati nella tabella destinazione. Se non valorizzato, viene assegnato il valore del nome del file importato (che viene anche scritto nell campo PREFIX).
 Si ricorda che ''flightPlanId'' e' il campo da utilizzare per filtrare i blocchi durante il calcolo '''Vistaverify'''.
-===Esempio ====
+
+=== Esempio ===
 Un possibile esempio e' il seguente ( si noti che in tal caso le colonne sono separate da comma (,) ):
 {{{
 I4_04_01_00001,502305.682,4316475.912,6157.065,0.0629,0.2806,179.3157                       
