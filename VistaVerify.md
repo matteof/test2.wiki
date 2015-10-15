@@ -157,8 +157,8 @@ La x e la y della geometria, ottenute dalle colonne 1 e 2, vengono scritte oltre
  * X,Y
  * LONGITUDE,LATITUDE (vengono considerati in gradi e scritti nella tabella destinazione solo se minori in valore assoluto di 360 e 180 rispettivamente )
 
-La Z (oosia la colonna ELLIHEIGHT) e' presa dalla colonna 3 e viene scritta nell'attributo ELLIHEIGHT della tabella destinazione ( che contiene l'altezza ellissoidica ).
-I valori OMEGA, PHI, KAPPA (presi dalle colonne 4,5,6 ) vengono scritti nei campi ROLL, PITCH, HEADING.
+La Z (oosia la colonna ELLIHEIGHT) e' presa dalla colonna 3 e viene scritta nell'attributo ELLIHEIGHT se esiste e/o nell'attributo HEIGHT se esiste della tabella destinazione ( che contiene l'altezza ellissoidica ).
+I valori OMEGA, PHI, KAPPA (presi dalle colonne 4,5,6 ) vengono scritti nei campi della tabella destinazione ROLL, PITCH, HEADING se esistono e/o OMEA,PHi,KAPPA se esistono.
 Il valore del parametro ''flightPlanId'' viene scritto come attributo FLIGHT_PLAN_ID  in tutti i record importati nella tabella destinazione. Se non valorizzato, viene assegnato il valore del nome del file importato (che viene anche scritto nell campo PREFIX).
 Si ricorda che ''flightPlanId'' e' il campo da utilizzare per filtrare i blocchi durante il calcolo '''Vistaverify'''.
 
