@@ -138,10 +138,7 @@ esempio di remap :
 
 == Servizio di Importazione '''!ImportShapeToTable''' ==
 
-Il servizio '''ImportShapeToTable''' carica files :
-* shapefiles
-* file textuali 
-nella tabella designata. Gli attributi dei record nel file vengono copiati negli attributi con lo stesso nome sulla tabella destinazione.
+Il servizio '''ImportShapeToTable''' ha lo scopo di caricare un file di tipo shapefile oppure di tipo testuale CSV in una tabella designata in modo da poterla utilizzare con '''VistaVerify'''. Gli attributi dei record nel file vengono copiati negli attributi con lo stesso nome sulla tabella destinazione.
 Il file di testo puo' avere una riga di header (ossia al piu' una riga non parsabile), che viene saltata se presente.
 La separazione delle colonne e' data dallo tabulazione oppure dalla virgola.
 
