@@ -19,8 +19,11 @@ L'operazione di verifica produrrà in output:
     * un attributo geometrico (multipoint) contenente i punti che non rispettano il vincolo di sovrapposizione;
     * Id delle foto A;
     * Id della foto B;
-    * tipo della verifica di sovrapposizione (longitudinale/trasversale).
-
+    * tipo della verifica di sovrapposizione fallita:
+      * "l" : anomalia di mancata sovrapposizione longitudinale;
+      * "t" : anomalia di mancata sovrapposizione trasversale;
+      * "tb" : anomalia trasversale di bordo, ossia anomalia di sovarpposizione trasversale che occorre per i punti di verifica nelle parti non coperte delle immagini al bordo del blocco;
+      * "s" : anomalia di strip, ossia una foto risulta avere una orientamento eccessivamente angolato rispetto alla direzione media della strip;
 
 == Parametri ==
  * '''source''' : identificativo della DEM da utilizzare nel calcolo; deve essere definito nel workspace;
