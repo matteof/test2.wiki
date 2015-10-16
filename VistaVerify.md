@@ -113,6 +113,19 @@ Supponendo utilizzare tabella di punti di input aventi nei campi "EASTING" e "NO
 ...
 }}}
 
+analogamente se i campi fossero X e Y in coordinate Tmxx si avrebbe :
+
+{{{
+...
+    <Field name="cameralon" remap="0"/>
+    <Field name="cameralat" remap="0"/>
+    <Field name="camerax" remap="X"/>
+    <Field name="cameray" remap="Y"/>
+...
+}}}
+
+
+
 
 === Remap per utilizzare punti in ingresso lat/long ===
 Se si desidera utilizzare punti in input in EPSG 4326 il frammento risulta essere il seguente:
