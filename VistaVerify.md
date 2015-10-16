@@ -101,7 +101,7 @@ esempio di remap :
 }}}
 
 
-=== Esempio ===
+=== Esempio di file vista_config.xml ===
 {{{
 <?xml version="1.0" encoding="UTF-8"?>
 <VistaConfig>
@@ -135,8 +135,14 @@ esempio di remap :
 	<Field name="alt" remap="elliheight"/>
 	<Field name="gid" remap="imageid"/>
 </VistaConfig>
-
 }}}
+
+=== Esempio di calcolo ===
+[[Image(esempio_B6.jpg)]]
+[[Image(fp_B6.jpg)]]
+[[Image(strips.png)]]
+[[Image(union.png)]]
+[[Image(uncheckeds.png)]]
 
 
 == Servizio di Importazione '''!ImportShapeToTable''' ==
