@@ -194,3 +194,16 @@ File: I4_EO imported : 4801
 
 == Servizio di Importazione '''!ImportShapesToTable''' ==
 Opzionalmente e' possibile importare una intera directory di shapefiles in una tabella destinazione, in tal caso il PREFIX e il FLIGHT_PLAN_ID coincidono con il nome del file importato. Inoltre non e' possibile importare files di testo.
+
+== Appendice : associazione blocchi fusi Turef ==
+
+{{{
+block    zone
+AB    27
+CD    30
+EF    33
+GH    36
+IJ    39
+KL    42
+M     45
+}}}
