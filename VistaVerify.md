@@ -197,7 +197,7 @@ Opzionalmente e' possibile importare una intera directory di shapefiles in una t
 
 == Appendice : associazione blocchi/ fusi Turef ==
 
-|| =Block= || ==Turef Zone== ||
+||= '''Block''' =||= '''Turef Zone''' =||
 ||AB  ||  27 	||
 ||CD  ||  30    ||
 ||EF  ||  33    ||
