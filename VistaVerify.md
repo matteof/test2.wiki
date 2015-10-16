@@ -156,7 +156,7 @@ Unione del blocco
 
 [[Image(uncheckeds.png, 512px)]]
 
-Segnalazione di foto eccessivamente orientate (si noti la piccola strip orientata circa ad angolo retto). In tali casi il check trasversale non viene effettuato e viene segnalato il centroide del segmento che congiunge i centri delle foto eccessivamente angolate, inoltre ad esso viene associato l'id delle due foto. In tal modo l'ubicazione del mancato check e' approssimativamente riconoscibile per ispezione visiva.
+Segnalazione di foto eccessivamente orientate (si noti la piccola strip orientata circa ad angolo retto rispetto alle altre). In tali casi il check trasversale non viene effettuato e viene segnalato il centroide del segmento che congiunge i centri delle foto eccessivamente angolate, inoltre ad esso viene associato l'id delle due foto. In tal modo l'ubicazione del mancato check e' approssimativamente riconoscibile per ispezione visiva.
 
 [[Image(anomalies.jpg, 512px)]]
 
