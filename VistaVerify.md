@@ -146,7 +146,7 @@ Il formato dei file testuali ammessi e' il seguente:
 {{{IMAGEID X Y ELLIHEIGHT OMEGA PHI KAPPA}}}
 
 Il campo IMAGEID preso dalla colonna 0, puo' essere nelle seguenti forme:
-   * blocco(carattere+cifra)_camera(2cifre)_strip(3cifre)_numerofoto(5cifre), dove il sepratore e' l'underscore;
+   * blocco(carattere+cifra)_camera(2cifre)_strip(3cifre)_numerofoto(5cifre), dove il separatore e' l'underscore;
    * blocco(carattere+cifra)camera(2cifre)strip(3cifre)immagineId(5cifre) senza separatore;
    * camera(2cifre)strip(3cifre)numerofoto(5cifre) senza separtaore.
 
