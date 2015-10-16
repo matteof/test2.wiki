@@ -20,10 +20,10 @@ L'operazione di verifica produrrà in output:
     * Id delle foto A;
     * Id della foto B;
     * tipo della anomalia (verifica di sovrapposizione fallita, angolazioni eccessive):
-      * "l" : anomalia di insufficiente sovrapposizione longitudinale;
-      * "t" : anomalia di insufficiente sovrapposizione trasversale;
+      * "l" : anomalia di insufficiente sovrapposizione longitudinale ( parametro coinvolto: '''LongitudinalThreshold''' );
+      * "t" : anomalia di insufficiente sovrapposizione trasversale  ( parametro coinvolto: '''TransversalThreshold''' );
       * "tb" : anomalia trasversale di bordo, ossia anomalia di sovarpposizione trasversale che occorre per i punti di verifica nelle parti non coperte delle immagini al bordo del blocco; puo' non indicare una vera patologia se il punto e' sul bordo del footprint del blocco;
-      * "s" : anomalia di strip, ossia una foto risulta avere una orientamento eccessivamente angolato rispetto alla direzione media della strip;
+      * "s" : anomalia di strip, ossia una foto risulta avere una orientamento eccessivamente angolato rispetto alla direzione media della strip ( parametro coinvolto: '''StripBearingTolerance''' );;
 
 == Parametri ==
  * '''source''' : identificativo della DEM da utilizzare nel calcolo; deve essere definito nel workspace;
