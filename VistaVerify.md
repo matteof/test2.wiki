@@ -139,7 +139,7 @@ esempio di remap :
 
 === Esempio di calcolo ===
 [[Image(esempio_B6.jpg, 512px)]]
-[[Image(fp_B6.jpg, 512px)]]
+[[Image(fp_b6.jpg, 512px)]]
 [[Image(strips.png, 512px)]]
 [[Image(union.png, 512px)]]
 [[Image(uncheckeds.png, 512px)]]
