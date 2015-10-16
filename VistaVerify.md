@@ -138,11 +138,11 @@ esempio di remap :
 }}}
 
 === Esempio di calcolo ===
-[[Image(esempio_B6.jpg, 120px)]]
-[[Image(fp_B6.jpg, 120px)]]
-[[Image(strips.png, 120px)]]
-[[Image(union.png, 120px)]]
-[[Image(uncheckeds.png, 120px)]]
+[[Image(esempio_B6.jpg, 512px)]]
+[[Image(fp_B6.jpg, 512px)]]
+[[Image(strips.png, 512px)]]
+[[Image(union.png, 512px)]]
+[[Image(uncheckeds.png, 512px)]]
 
 
 == Servizio di Importazione '''!ImportShapeToTable''' ==
