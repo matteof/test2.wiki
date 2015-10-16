@@ -101,6 +101,31 @@ esempio di remap :
 }}}
 
 
+=== Remap per utilizzare punti in ingresso in coordinate TMxx ===
+
+Supponendo utilizzare tabella di punti di input aventi nei campi "EASTING" e "NORTHING" la x e la y in coordinate nello stesso sistema della DEM di calcolo dei punti, il frammento di configurazione del remap sarebbe:
+{{{
+...
+    <Field name="cameralon" remap="0"/>
+    <Field name="cameralat" remap="0"/>
+    <Field name="camerax" remap="EASTING"/>
+    <Field name="cameray" remap="NORTHING"/>
+...
+}}}
+
+
+=== Remap per utilizzare punti in ingresso lat/long ===
+Se si desidera utilizzare punti in input in EPSG 4326 il frammento risulta essere il seguente:
+
+{{{
+...
+    <Field name="cameralon" remap="cameralon"/>
+    <Field name="cameralat" remap="cameralat"/>
+...
+}}}
+
+In ogni caso i punti in ingresso verrebbero riproiettati nel sistema TMxx della DEM e i calcoli produrrebero risultati nello stesso sistema di coordinate Tmxx nelle tabelle di output AERIAL_******_TMxx.
+
 === Esempio di file vista_config.xml ===
 {{{
 <?xml version="1.0" encoding="UTF-8"?>
