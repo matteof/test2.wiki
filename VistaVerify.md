@@ -13,9 +13,9 @@ Le verifiche consistono in:
 
 
 L'operazione di verifica produrrà in output:
-  * tabella dei footprint: contiene per ciascuna foto il footprint  cartografico calcolato e l'id della foto; durante la verifica trasversale,  per ciascuna foto di una strisciata si cercano in tale tabella le foto limitrofe della strisciata adiacente;
-  * tabella delle intersezioni: contiene le intersezioni geometriche dei footprint delle foto contigue e delle foto di strip adiacenti;
-  * tabella delle anomalie: vi vengono segnalati i casi di mancato match tra due foto A e b, siano esse contigue oppure tra foto di strip adiacenti; ogni record e' composto da: 
+  * '''tabella dei footprint''': contiene per ciascuna foto il footprint  cartografico calcolato e l'id della foto; durante la verifica trasversale,  per ciascuna foto di una strisciata si cercano in tale tabella le foto limitrofe della strisciata adiacente; inoltre nella tabella dei footprint viene anche registrata la '''Ground Sample Distance''' calcolata sul footprint;
+  * '''tabella delle intersezioni''': contiene le intersezioni geometriche dei footprint delle foto contigue e delle foto di strip adiacenti;
+  * '''tabella delle anomalie''': vi vengono segnalati i casi di mancato match tra due foto A e b, siano esse contigue oppure tra foto di strip adiacenti; ogni record e' composto da: 
     * un attributo geometrico (multipoint) contenente i punti che non rispettano il vincolo di sovrapposizione;
     * Id delle foto A;
     * Id della foto B;
@@ -69,7 +69,7 @@ nel seguito verranno enumerati e descritti
  * '''!TableIntersections''' : tabella di output contenente le intersezioni tra i footprint;
  * '''!TableAnomalies''' : tabella di output contenente le anomalie trovate nelle operazioni di verifica longitudinale e trasversale;
  * '''!TableUncheckeds''' : tabella delle intersezioni non effettuate a causa dell' angolo eccessivo (superiore alla soglia angolare definita da '''StripBearingTolerance''', vedi sotto) tra le strips;
-=== Parametri per il calcolo ===
+=== Parametri per il calcolo nel file vista_config.xml ===
 
  * '''!LongitudinalThreshold''' : soglia di sovrapposizione longitudinale (percentuale);
  * '''!TransversalThreshold''' : soglia di sovrapposizione trasversale (percentuale);
