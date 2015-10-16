@@ -124,9 +124,6 @@ analogamente se i campi fossero X e Y in coordinate Tmxx si avrebbe :
 ...
 }}}
 
-
-
-
 === Remap per utilizzare punti in ingresso lat/long ===
 Se si desidera utilizzare punti in input in EPSG 4326 il frammento risulta essere il seguente:
 
@@ -137,7 +134,14 @@ Se si desidera utilizzare punti in input in EPSG 4326 il frammento risulta esser
 ...
 }}}
 
-In ogni caso i punti in ingresso verrebbero riproiettati nel sistema TMxx della DEM e i calcoli produrrebero risultati nello stesso sistema di coordinate Tmxx nelle tabelle di output AERIAL_******_TMxx.
+In ogni caso i punti in ingresso verrebbero riproiettati nel sistema TMxx della DEM e i calcoli produrrebero risultati nello stesso sistema di coordinate Tmxx nelle tabelle di output :
+
+ * AERIAL_INTERSECTIONS_TM42
+ * AERIAL_ANOMALIES_TM42
+ * AERIAL_FOOTPRINTS_TM42
+ * AERIAL_STRIPS_TM42
+ * AERIAL_FLIGHTPLANS_TM42
+ * AERIAL_UNCHECKEDS_TM42 
 
 === Esempio di file vista_config.xml ===
 {{{
