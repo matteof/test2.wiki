@@ -140,28 +140,28 @@ esempio di remap :
 === Esempio di calcolo ===
 [[Image(esempio_B6.jpg, 512px)]]
 
-Punti di camera delle foto del volo effettuato B6_EO
+Punti di camera delle foto del volo effettuato B6_EO : tabella di input AERIAL_PHOTOS
 
 [[Image(fp_b6.jpg, 512px)]]
 
-Footprint ricavati dai parametri camera e dai punti B6_EO
+Footprint ricavati dai parametri camera e dai punti B6_EO  : tabella di input AERIAL_FOOTPRINTS
 
 [[Image(strips.png, 512px)]]
 
-Strips ricavate dai footprints
+Strips ricavate dai footprints :  : tabella di input AERIAL_STRIPS
 
 [[Image(union.png, 512px)]]
 
-Unione del blocco
+Unione del blocco : : tabella di input AERIAL_FLIGHTPLAN
 
 [[Image(uncheckeds.png, 512px)]]
 
-Segnalazione di foto eccessivamente orientate (si noti la piccola strip orientata circa ad angolo retto rispetto alle altre). In tali casi il check trasversale non viene effettuato e viene segnalato il centroide del segmento che congiunge i centri delle foto eccessivamente angolate, inoltre ad esso viene associato l'id delle due foto. In tal modo l'ubicazione del mancato check e' approssimativamente riconoscibile per ispezione visiva.
+Segnalazione di foto eccessivamente orientate (si noti la piccola strip orientata circa ad angolo retto rispetto alle altre). In tali casi il check trasversale non viene effettuato e viene segnalato il centroide del segmento che congiunge i centri delle foto eccessivamente angolate, inoltre ad esso viene associato l'id delle due foto. In tal modo l'ubicazione del mancato check e' approssimativamente riconoscibile per ispezione visiva. Tabella di input AERIAL_UNCHECKEDS
 
 [[Image(anomalies.jpg, 512px)]]
 
-Anomalie segnalate di tipo "l" e "tb"
-
+Anomalie segnalate di tipo "l" e "tb" :  : tabella di input AERIAL_ANOMALIES
+ 
 == Servizio di Importazione '''!ImportShapeToTable''' ==
 
 Il servizio '''!ImportShapeToTable''' ha lo scopo di caricare un file di tipo shapefile oppure di tipo testuale CSV in una tabella designata in modo da poterla utilizzare con '''VistaVerify'''. Gli attributi dei record nel file vengono copiati negli attributi con lo stesso nome sulla tabella destinazione.
