@@ -151,7 +151,7 @@ Strips ricavate dai footprints
 Unione del blocco
 
 [[Image(uncheckeds.png, 512px)]]
-Segnalzione di strips ececssivamente orientate (si noti la piccola strip orientata circa ad angolo retto) rispetto alle altre
+Segnalazione di strips eccessivamente orientate (si noti la piccola strip orientata circa ad angolo retto) rispetto alle altre
 
 
 == Servizio di Importazione '''!ImportShapeToTable''' ==
