@@ -139,10 +139,19 @@ esempio di remap :
 
 === Esempio di calcolo ===
 [[Image(esempio_B6.jpg, 512px)]]
+Punti di camera delle foto del volo effettuato B6_EO
+
 [[Image(fp_b6.jpg, 512px)]]
+Footprint ricavati dai parametri camera e dai punti B6_EO
+
 [[Image(strips.png, 512px)]]
+Strips ricavate dai footprints
+
 [[Image(union.png, 512px)]]
+Unione del blocco
+
 [[Image(uncheckeds.png, 512px)]]
+Segnalzione di strips ececssivamente orientate (si noti la piccola strip orientata circa ad angolo retto) rispetto alle altre
 
 
 == Servizio di Importazione '''!ImportShapeToTable''' ==
