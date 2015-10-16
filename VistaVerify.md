@@ -144,15 +144,19 @@ Punti di camera delle foto del volo effettuato B6_EO : tabella di input AERIAL_P
 
 [[Image(fp_b6.jpg, 512px)]]
 
-Footprint ricavati dai parametri camera e dai punti B6_EO  : tabella di input AERIAL_FOOTPRINTS
+Footprint ricavati dai parametri camera e dai punti B6_EO  : tabella di output AERIAL_FOOTPRINTS
+
+[[Image(intersections.jpg, 512px)]]
+
+Intersezioni dei Footprint adiacenti : tabella di output AERIAL_INTERSECTIONS
 
 [[Image(strips.png, 512px)]]
 
-Strips ricavate dai footprints :  : tabella di input AERIAL_STRIPS
+Strips ricavate dai footprints :  : tabella di output AERIAL_STRIPS
 
 [[Image(union.png, 512px)]]
 
-Unione del blocco : : tabella di input AERIAL_FLIGHTPLAN
+Unione del blocco : : tabella di output AERIAL_FLIGHTPLAN
 
 [[Image(uncheckeds.png, 512px)]]
 
@@ -160,7 +164,7 @@ Segnalazione di foto eccessivamente orientate (si noti la piccola strip orientat
 
 [[Image(anomalies.jpg, 512px)]]
 
-Anomalie segnalate di tipo "l" e "tb" :  : tabella di input AERIAL_ANOMALIES
+Anomalie segnalate di tipo "l" e "tb" :  : tabella di output AERIAL_ANOMALIES
  
 == Servizio di Importazione '''!ImportShapeToTable''' ==
 
