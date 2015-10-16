@@ -20,8 +20,8 @@ L'operazione di verifica produrrà in output:
     * Id delle foto A;
     * Id della foto B;
     * tipo della anomalia (verifica di sovrapposizione fallita, angolazioni eccessive):
-      * "l" : anomalia di mancata sovrapposizione longitudinale;
-      * "t" : anomalia di mancata sovrapposizione trasversale;
+      * "l" : anomalia di insufficiente sovrapposizione longitudinale;
+      * "t" : anomalia di insufficiente sovrapposizione trasversale;
       * "tb" : anomalia trasversale di bordo, ossia anomalia di sovarpposizione trasversale che occorre per i punti di verifica nelle parti non coperte delle immagini al bordo del blocco; puo' non indicare una vera patologia se il punto e' sul bordo del footprint del blocco;
       * "s" : anomalia di strip, ossia una foto risulta avere una orientamento eccessivamente angolato rispetto alla direzione media della strip;
 
