@@ -1,0 +1,807 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ProceduralTextureDefs version="1.0.0">
+	<Resources>
+		<Texture2D id="Farmland0028_23_S_2cm" path="Farmland0028_23_S_2cm.jpg"/>
+		<Texture2D id="forest_01_10cm" path="forest_01_10cm.jpg"/>
+		<Texture2D id="forest0062_1_5cm_1024" path="forest0062_1_5cm_1024.jpg"/>
+		<Texture2D id="grass_short_1cm_2048" path="grass_short_1cm_2048.jpg"/>
+		<Texture2D id="grass_short_1cm_1024" path="grass_short_1cm_1024.jpg"/>
+		<Texture2D id="line_spatter_mask" path="line_spatter_mask.jpg"/>
+		<Texture2D id="round_dark_leaves_2cm" path="round_dark_leaves_2cm.jpg"/>
+		<Texture2D id="lines_shade_5" path="lines_spatter_88-40_shade_5.jpg"/>
+		<Texture2D id="dry_farmland_0004_9_512" path="dry_farmland_0004_9_512.jpg"/>
+		<Texture2D id="overgrown_grass_2cm_256" path="overgrown_grass_2cm_256.jpg"/>
+		<Texture2D id="plowed_512" path="plowed_512.jpg"/>
+		<Texture2D id="plowed_016_Offset" path="plowed/plowed_016_Offset.jpg"/>
+		<Texture2D id="plowed_001_Offset" path="plowed/plowed_001_Offset.jpg"/>
+		<Texture2D id="Farmland0028_001" path="Farmland0028_23_S_2cm/Farmland0028_001.jpg"/>
+		<Texture2D id="Farmland0028_008" path="Farmland0028_23_S_2cm/Farmland0028_008.jpg"/>
+		<Texture2D id="Farmland0038_23_S__001" path="Farmland0038_23_S/Farmland0038_23_S__001.jpg"/>
+		<Texture2D id="Farmland0038_23_S__008" path="Farmland0038_23_S/Farmland0038_23_S__008.jpg"/>
+		<Texture2D id="AsphaltCloseups0081_3_S_002" path="AsphaltCloseups0081_3_S/AsphaltCloseups0081_3_S_002.jpg"/>
+		<Texture2D id="Farmland0043_15_S__001b" path="Farmland0043_15_S/Farmland0043_15_S__001b.jpg"/>
+		<Texture2D id="Farmland0043_15_S__008b" path="Farmland0043_15_S/Farmland0043_15_S__008b.jpg"/>
+		<Texture2D id="grass01" path="grass01.jpg"/>
+		<Texture2D id="FloorHerringbone1_1" path="FloorHerringbone0090_1_S/FloorHerringbone0090_1_S.jpg"/>
+		<Texture2D id="FloorHerringbone1_16" path="FloorHerringbone0090_1_S/FloorHerringbone0090_1_S_0.0625.jpg"/>
+		<Texture2D id="bbb008_01.43" path="GrassMultires_Bing/bbb008_01.43.jpg"/>
+		<Texture2D id="bbb001_00.18" path="GrassMultires_Bing/bbb001_00.18.jpg"/>
+		<Texture2D id="ccc-032_00.03125" path="GrassMultires_Bing/ccc-032_00.03125.jpg"/>
+		<Texture2D id="Grass0197_13_S__00.125" path="GrassMultires_Bing/Grass0197_13_S__00.125.jpg"/>
+		<Texture2D id="GrassDead0132_5_S__001" path="GrassDead0132_5_S/GrassDead0132_5_S__001.jpg"/>
+		<Texture2D id="GrassDead0132_5_S__008" path="GrassDead0132_5_S/GrassDead0132_5_S__008.jpg"/>
+	</Resources>
+	<Procedures>
+		<Procedure clamp="1" id="farmland_1" class="MyProcedureTest" externalBorder="0.5">
+			<ModulateLayer clamp="1">
+				<SymplexNoise name="mod_noise" clamp="1" colorScale="0.1" colorOffset="0.9" wavelengths="200" amplitudes="1" extraSeed="0"/>
+				<Texture2DLayer clamp="1">
+					<Transform trans="0,0" rot="0" scale="0.0625,0.0625"/>
+					<Texture2D id="Farmland0028_23_S_2cm"/>
+				</Texture2DLayer>
+			</ModulateLayer>
+		</Procedure>
+		<Procedure clamp="1" id="GRAS_DEAD" class="MyProcedureTest" internalBorder="1.5" externalBorder="0.5">
+			<BrtSatContr clamp="1" brightness="1" saturation="1.55" contrast="1.2">
+				<SumLayer clamp="0">
+					<SymplexNoise clamp="0" colorScale="0.06" colorOffset="0" wavelengths="13,2.5,1,0.15" amplitudes="0.2,0.1,0.12,0.22" extraSeed="0">
+						<Transform trans="-1,0" rot="0" scale="3,1"/>
+					</SymplexNoise>
+          <MixLayer clamp="0">
+						<RgbLayer clamp="0" rgb="151,124,82"/>
+						<Texture2DLayer name="LO-RES" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="100">
+							<Transform trans="0.04,0.04" rot="0" scale="0.08,0.08"/>
+							<Texture2D id="GrassDead0132_5_S__008"/>
+						</Texture2DLayer>
+						<GrayLayer clamp="0" gray="200"/>
+					</MixLayer>
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0.005,0.005" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="GrassDead0132_5_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="5" mipmapClampMax="10">
+						<Transform trans="0.005,0.005" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="GrassDead0132_5_S__001"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0" scale="20,20"/>
+				</SumLayer>
+			</BrtSatContr>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+		</Procedure>
+		<Procedure clamp="1" id="GRASSMULTIRES_BING_004" class="MyProcedureTest" internalBorder="1.5" externalBorder="0.5">
+			<SumLayer clamp="0">
+				<RgbLayer name="BASE COLOR" clamp="1" rgb="125,135,73"/>
+				<SumLayer clamp="0" colorScale="0.5" colorOffset="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="4,4" rot="0" scale="8,8"/>
+						<Texture2D id="bbb008_01.43"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="9" mipmapClampMax="10">
+						<Transform trans="4,4" rot="0" scale="8,8"/>
+						<Texture2D id="bbb008_01.43"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="2" scale="15,2.5"/>
+				</SumLayer>
+				<SumLayer clamp="0" colorScale="1.2" colorOffset="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="4,4" rot="0" scale="8,8"/>
+						<Texture2D id="bbb008_01.43"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="9" mipmapClampMax="10">
+						<Transform trans="4,4" rot="0" scale="8,8"/>
+						<Texture2D id="bbb008_01.43"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0.2" scale="10,0.4"/>
+				</SumLayer>
+				<SumLayer clamp="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="Grass0197_13_S__00.125"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="5" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="Grass0197_13_S__00.125"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SumLayer clamp="0" colorScale="0.8" colorOffset="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="ccc-032_00.03125"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="ccc-032_00.03125"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0" scale="0.25,0.25"/>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.045" colorOffset="0" wavelengths="530,1000,200,3500,45" amplitudes="0.15,0.22,0.2,0.35,0.4" extraSeed="1">
+					<Transform trans="0,0" rot="0" scale="1.5,1"/>
+				</SymplexNoise>
+				<Transform trans="0,0" rot="0" scale="0.125,0.125"/>
+			</SumLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+			<Transform trans="0,0" rot="0" scale="1.7,1.7"/>
+		</Procedure>
+		<Procedure clamp="1" id="GRASSMULTIRES_BING_003" class="MyProcedureTest" internalBorder="1.5" externalBorder="0.5">
+			<SumLayer clamp="0">
+				<RgbLayer name="BASE COLOR" clamp="1" rgb="65,92,80"/>
+				<SumLayer clamp="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="4,4" rot="0" scale="8,8"/>
+						<Texture2D id="bbb008_01.43"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="9" mipmapClampMax="10">
+						<Transform trans="4,4" rot="0" scale="8,8"/>
+						<Texture2D id="bbb008_01.43"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0" scale="1.2,1"/>
+				</SumLayer>
+				<SumLayer clamp="0" colorScale="0.8" colorOffset="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="1" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="bbb001_00.18"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="4" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="bbb001_00.18"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0" scale="2,1"/>
+				</SumLayer>
+				<SumLayer clamp="0" colorScale="0.8" colorOffset="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="ccc-032_00.03125"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="5" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="ccc-032_00.03125"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0" scale="0.25,0.25"/>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.02" colorOffset="0" wavelengths="9000,3000,2000" amplitudes="0.5,0.25,0.12" extraSeed="1"/>
+				<Transform trans="0,0" rot="0" scale="0.35,0.35"/>
+			</SumLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+			<Transform trans="0,0" rot="0" scale="0.7,0.7"/>
+		</Procedure>
+		<Procedure clamp="1" id="GRASSMULTIRES_BING_002" class="MyProcedureTest" internalBorder="1.5" externalBorder="0.5">
+			<SumLayer clamp="0">
+				<RgbLayer name="BASE COLOR" clamp="1" rgb="85,105,56"/>
+				<SumLayer clamp="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="4,4" rot="0" scale="8,8"/>
+						<Texture2D id="bbb008_01.43"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="9" mipmapClampMax="10">
+						<Transform trans="4,4" rot="0" scale="8,8"/>
+						<Texture2D id="bbb008_01.43"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0" scale="1.2,1"/>
+				</SumLayer>
+				<SumLayer clamp="0" colorScale="0.8" colorOffset="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="1" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="bbb001_00.18"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="4" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="bbb001_00.18"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0" scale="2,1"/>
+				</SumLayer>
+				<SumLayer clamp="0" colorScale="0.8" colorOffset="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="ccc-032_00.03125"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="5" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="ccc-032_00.03125"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0" scale="0.25,0.25"/>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.06" colorOffset="0" wavelengths="600,1100,150,3300,14" amplitudes="0.15,0.05,0.12,0.1,0.3" extraSeed="2"/>
+				<Transform trans="0,0" rot="0" scale="0.35,0.35"/>
+			</SumLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+			<Transform trans="0,0" rot="0" scale="0.7,0.7"/>
+		</Procedure>
+		<Procedure clamp="1" id="GRASSMULTIRES_BING_001" class="MyProcedureTest" internalBorder="1.5" externalBorder="0.5">
+			<SumLayer clamp="0">
+				<RgbLayer name="BASE COLOR" clamp="1" rgb="93,124,64"/>
+				<SumLayer clamp="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="4,4" rot="0" scale="8,8"/>
+						<Texture2D id="bbb008_01.43"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="9" mipmapClampMax="10">
+						<Transform trans="4,4" rot="0" scale="8,8"/>
+						<Texture2D id="bbb008_01.43"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0" scale="1.2,1"/>
+				</SumLayer>
+				<SumLayer clamp="0" colorScale="0.8" colorOffset="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="1" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="bbb001_00.18"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="4" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="bbb001_00.18"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0" scale="2,1"/>
+				</SumLayer>
+				<SumLayer clamp="0" colorScale="0.8" colorOffset="0">
+					<Texture2DLayer name="PLUS" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="ccc-032_00.03125"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="MINUS" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="5" mipmapClampMax="10">
+						<Transform trans="0.5,0.5" rot="0" scale="1,1"/>
+						<Texture2D id="ccc-032_00.03125"/>
+					</Texture2DLayer>
+					<Transform trans="0,0" rot="0" scale="0.25,0.25"/>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.04" colorOffset="0" wavelengths="500,800,200,2200,7" amplitudes="0.2,0.3,0.2,0.2,0.5" extraSeed="1">
+					<Transform trans="0,0" rot="0" scale="1.2,1"/>
+				</SymplexNoise>
+				<Transform trans="0,0" rot="0" scale="0.35,0.35"/>
+			</SumLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+			<Transform trans="0,0" rot="0" scale="0.7,0.7"/>
+		</Procedure>
+		<Procedure clamp="1" id="RED" class="MyProcedureTest" internalBorder="3" internalBorderContrast="10">
+			<RgbLayer clamp="1" rgb="255,0,0"/>
+			<RgbLayer name="bordo blu" clamp="1" rgb="85,0,255"/>
+		</Procedure>
+		<Procedure clamp="1" id="plowed_1" class="MyProcedureTest" externalBorder="0.5">
+			<ModulateLayer clamp="1">
+				<SymplexNoise name="mod_noise" clamp="1" colorScale="0.1" colorOffset="0.9" wavelengths="150" amplitudes="1" extraSeed="0"/>
+				<Texture2DLayer clamp="1">
+					<Transform trans="0,0" rot="35" scale="0.05,0.05"/>
+					<Texture2D id="plowed_512"/>
+				</Texture2DLayer>
+			</ModulateLayer>
+		</Procedure>
+		<Procedure clamp="1" id="dry_farmland_1" class="MyProcedureTest">
+			<ModulateLayer clamp="1">
+				<SymplexNoise name="mod_noise" clamp="1" colorScale="0.1" colorOffset="0.9" wavelengths="100,33" amplitudes="0.9,0.45" extraSeed="0"/>
+				<Texture2DLayer clamp="1">
+					<Transform trans="0,0" rot="15" scale="0.03125,0.03125"/>
+					<Texture2D id="dry_farmland_0004_9_512"/>
+				</Texture2DLayer>
+			</ModulateLayer>
+		</Procedure>
+		<Procedure clamp="1" id="VITE" class="MyProcedureTest" internalBorder="4" internalBorderContrast="1.85" externalBorder="0.4">
+			<MixLayer clamp="1">
+				<ModulateLayer clamp="1">
+					<SymplexNoise name="mod_noise" clamp="1" colorScale="0.15" colorOffset="0.85" wavelengths="100" amplitudes="1" extraSeed="0"/>
+					<Texture2DLayer clamp="1">
+						<Transform trans="0,0" rot="0" scale="0.03125,0.03125"/>
+						<Texture2D id="grass_short_1cm_1024"/>
+					</Texture2DLayer>
+					<Texture2DLayer clamp="1" colorScale="0.5" colorOffset="0.5">
+						<Transform trans="-11,0" rot="90" scale="0.25,0.25"/>
+						<Shadow height="1" maxOffsetModule="2"/>
+						<Texture2D id="lines_shade_5"/>
+					</Texture2DLayer>
+				</ModulateLayer>
+				<ModulateLayer clamp="1">
+					<SymplexNoise name="mod_noise" clamp="1" colorScale="0.08" colorOffset="0.92" wavelengths="20" amplitudes="1" extraSeed="0"/>
+					<Texture2DLayer clamp="1">
+						<Transform trans="0,0" rot="0" scale="0.0625,0.0625"/>
+						<Texture2D id="round_dark_leaves_2cm"/>
+					</Texture2DLayer>
+				</ModulateLayer>
+				<Texture2DLayer clamp="1">
+					<Transform trans="0,0" rot="90" scale="0.0625,0.0625"/>
+					<Texture2D id="line_spatter_mask"/>
+				</Texture2DLayer>
+			</MixLayer>
+			<ModulateLayer clamp="1">
+				<SymplexNoise name="mod_noise" clamp="1" colorScale="0.15" colorOffset="0.85" wavelengths="100" amplitudes="1" extraSeed="0"/>
+				<Texture2DLayer clamp="1">
+					<Transform trans="0,0" rot="0" scale="0.03125,0.03125"/>
+					<Texture2D id="grass_short_1cm_1024"/>
+				</Texture2DLayer>
+			</ModulateLayer>
+		</Procedure>
+		<Procedure clamp="1" id="GRASS" class="MyProcedureTest" internalBorder="1.5" externalBorder="0.5">
+			<ModulateLayer clamp="1">
+				<SymplexNoise name="mod_noise" clamp="0" colorScale="0.05" colorOffset="0.95" wavelengths="195,80" amplitudes="1,0.5" extraSeed="0"/>
+				<MixLayer clamp="1">
+					<Texture2DLayer clamp="1">
+						<Transform trans="0,0" rot="0" scale="0.03125,0.03125"/>
+						<Texture2D id="grass_short_1cm_1024"/>
+					</Texture2DLayer>
+					<BrtSatContr clamp="0" brightness="1.17" saturation="1" contrast="1">
+						<Texture2DLayer clamp="1">
+							<Transform trans="0,0" rot="30" scale="0.033,0.033"/>
+							<Texture2D id="grass_short_1cm_2048"/>
+						</Texture2DLayer>
+					</BrtSatContr>
+					<SymplexNoise name="mix_noise" clamp="1" wavelengths="50" amplitudes="1" extraSeed="0"/>
+				</MixLayer>
+			</ModulateLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+		</Procedure>
+		<Procedure clamp="1" id="ARBORETO_CONSOCIABILE" class="MyProcedureTest" externalBorder="0.5">
+			<MixLayer clamp="1">
+				<RgbLayer clamp="1" rgb="102,120,97"/>
+				<RgbLayer clamp="1" rgb="118,138,117"/>
+				<BrtSatContr clamp="1" brightness="1" saturation="1" contrast="1">
+					<MixLayer clamp="1">
+						<SymplexNoise clamp="1" colorScale="1" colorOffset="0.5" wavelengths="200" amplitudes="1" extraSeed="3"/>
+						<SymplexNoise clamp="1" colorScale="1" colorOffset="0.5" wavelengths="-1,5" amplitudes="1,1" extraSeed="3"/>
+						<GrayLayer clamp="1" gray="123"/>
+					</MixLayer>
+				</BrtSatContr>
+			</MixLayer>
+		</Procedure>
+		<Procedure clamp="1" id="COLTIVAZIONI_ARBOREE_SPECIALIZZATE" class="MyProcedureTest" externalBorder="0.5">
+			<ModulateLayer clamp="1">
+				<SymplexNoise name="mod_noise" clamp="1" colorScale="0.1" colorOffset="0.9" wavelengths="100,33" amplitudes="0.9,0.45" extraSeed="0"/>
+				<Texture2DLayer clamp="1">
+					<Transform trans="0,0" rot="15" scale="0.1,0.1"/>
+					<Texture2D id="forest_01_10cm"/>
+				</Texture2DLayer>
+			</ModulateLayer>
+		</Procedure>
+		<Procedure clamp="1" id="ERBA_INCOLTA" class="MyProcedureTest" internalBorder="1" externalBorder="0.4">
+			<ModulateLayer clamp="1">
+				<SymplexNoise name="mod_noise" clamp="1" colorScale="0.1" colorOffset="0.9" wavelengths="33,15" amplitudes="0.9,0.45" extraSeed="0"/>
+				<BrtSatContr clamp="1" brightness="1" saturation="1" contrast="1">
+					<Texture2DLayer clamp="1">
+						<Transform trans="0,0" rot="0" scale="0.05,0.05"/>
+						<Texture2D id="overgrown_grass_2cm_256"/>
+					</Texture2DLayer>
+				</BrtSatContr>
+			</ModulateLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+		</Procedure>
+		<Procedure clamp="1" id="Boschi_1" class="MyProcedureTest" externalBorder="0.5">
+			<ModulateLayer clamp="1">
+				<SymplexNoise name="mod_noise" clamp="1" colorScale="0.1" colorOffset="0.9" wavelengths="83,15" amplitudes="1,0.3" extraSeed="0"/>
+				<BrtSatContr clamp="1" brightness="1" saturation="1" contrast="1">
+					<Texture2DLayer clamp="1">
+						<Transform trans="0,0" rot="0" scale="0.1,0.1"/>
+						<Texture2D id="forest0062_1_5cm_1024"/>
+					</Texture2DLayer>
+				</BrtSatContr>
+			</ModulateLayer>
+		</Procedure>
+		<Procedure clamp="1" id="farmland_1mr" class="MyProcedureTest" internalBorder="4" externalBorder="0.5">
+			<ModulateLayer clamp="1">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="32 pix" clamp="0">
+						<Transform trans="0,2" rot="0" scale="0.5,0.5"/>
+						<Texture2D id="Farmland0028_008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="mipmap 10-0" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="333,0" rot="0" scale="0.0625,0.0625"/>
+						<Texture2D id="Farmland0028_001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="mipmap 10-1" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="333,0" rot="0" scale="0.0625,0.0625"/>
+						<Texture2D id="Farmland0028_001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<BrtSatContr clamp="0" brightness="1" saturation="1" contrast="1">
+					<SymplexNoise clamp="0" colorScale="0.07" colorOffset="0.99" wavelengths="633,250" amplitudes="0.5,0.5" extraSeed="0"/>
+				</BrtSatContr>
+			</ModulateLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+		</Procedure>
+		<Procedure clamp="1" id="farmland_2mr" class="MyProcedureTest" internalBorder="4" externalBorder="0.5">
+			<ModulateLayer clamp="0">
+				<BrtSatContr clamp="0" brightness="1" saturation="1.06" contrast="1.05">
+					<SumLayer name="DIFF 1-0" clamp="0">
+						<Texture2DLayer name="32 pix" clamp="0">
+							<Transform trans="0,2" rot="0" scale="0.5,0.5"/>
+							<Texture2D id="Farmland0028_008"/>
+						</Texture2DLayer>
+						<Texture2DLayer name="mipmap 10-0" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+							<Transform trans="333,0" rot="0" scale="0.0625,0.0625"/>
+							<Texture2D id="Farmland0028_001"/>
+						</Texture2DLayer>
+						<Texture2DLayer name="mipmap 10-1" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+							<Transform trans="333,0" rot="0" scale="0.0625,0.0625"/>
+							<Texture2D id="Farmland0028_001"/>
+						</Texture2DLayer>
+					</SumLayer>
+				</BrtSatContr>
+				<SymplexNoise clamp="0" colorScale="0.07" colorOffset="0.99" wavelengths="633,250,100,40,6" amplitudes="0.4,0.25,0.2,0.3,0.5" extraSeed="0"/>
+			</ModulateLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+		</Procedure>
+		<Procedure clamp="1" id="plowed_1mr" class="MyProcedureTest" internalBorder="4" externalBorder="0.5">
+			<ModulateLayer clamp="1">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="32 pix" clamp="0">
+						<Transform trans="0,0" rot="0" scale="0.8,0.8"/>
+						<Texture2D id="plowed_016_Offset"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="mipmap 10-1" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.05,0.05"/>
+						<Texture2D id="plowed_001_Offset"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="mipmap 10-0" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="4" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.05,0.05"/>
+						<Texture2D id="plowed_001_Offset"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<BrtSatContr clamp="0" brightness="1" saturation="1" contrast="1">
+					<SymplexNoise clamp="0" colorScale="0.07" colorOffset="0.97" wavelengths="233,500" amplitudes="0.5,0.5" extraSeed="0"/>
+				</BrtSatContr>
+			</ModulateLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+		</Procedure>
+		<Procedure clamp="1" id="plowed_2mr" class="MyProcedureTest" internalBorder="4" externalBorder="0.5">
+			<ModulateLayer clamp="1">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="32 pix" clamp="0">
+						<Transform trans="0,0" rot="0" scale="0.8,0.8"/>
+						<Texture2D id="plowed_016_Offset"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="mipmap 10-1" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.05,0.05"/>
+						<Texture2D id="plowed_001_Offset"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="mipmap 10-0" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="4" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.05,0.05"/>
+						<Texture2D id="plowed_001_Offset"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<BrtSatContr clamp="0" brightness="1" saturation="1" contrast="1">
+					<SymplexNoise clamp="0" colorScale="0.075" colorOffset="0.97" wavelengths="233,500,78,9" amplitudes="0.4,0.4,0.25,0.2" extraSeed="0"/>
+				</BrtSatContr>
+			</ModulateLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+		</Procedure>
+		<Procedure clamp="1" id="plowed2_mr" class="MyProcedureTest" internalBorder="4" externalBorder="0.5">
+			<ModulateLayer clamp="1">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="32 pix" clamp="0">
+						<Transform trans="0,0" rot="0" scale="0.8,0.8"/>
+						<Texture2D id="plowed_016_Offset"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="mipmap 10-1" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.05,0.05"/>
+						<Texture2D id="plowed_001_Offset"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="mipmap 10-0" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="4" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.05,0.05"/>
+						<Texture2D id="plowed_001_Offset"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<BrtSatContr clamp="0" brightness="1" saturation="1" contrast="1">
+					<SymplexNoise clamp="0" colorScale="0.07" colorOffset="0.97" wavelengths="233,500" amplitudes="0.5,0.5" extraSeed="0"/>
+				</BrtSatContr>
+			</ModulateLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+			<Transform trans="0,1" rot="0" scale="5,6"/>
+		</Procedure>
+		<Procedure clamp="1" id="plowed2_2mr" class="MyProcedureTest" internalBorder="4" externalBorder="0.5">
+			<ModulateLayer clamp="1">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="32 pix" clamp="0">
+						<Transform trans="0,0" rot="0" scale="0.8,0.8"/>
+						<Texture2D id="plowed_016_Offset"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="mipmap 10-1" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.05,0.05"/>
+						<Texture2D id="plowed_001_Offset"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="mipmap 10-0" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="4" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.05,0.05"/>
+						<Texture2D id="plowed_001_Offset"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<BrtSatContr clamp="0" brightness="1" saturation="1" contrast="1">
+					<SymplexNoise clamp="0" colorScale="0.11" colorOffset="0.98" wavelengths="133,500" amplitudes="0.5,0.5" extraSeed="0"/>
+				</BrtSatContr>
+			</ModulateLayer>
+			<SumLayer clamp="0">
+				<SumLayer name="DIFF 1-0" clamp="0">
+					<Texture2DLayer name="LO-RES" clamp="0">
+						<Transform trans="1.7,1.66" rot="0" scale="0.081,0.081"/>
+						<Texture2D id="Farmland0038_23_S__008"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES ALL" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+					<Texture2DLayer name="HI-RES Minus" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="3" mipmapClampMax="10">
+						<Transform trans="0,0" rot="0" scale="0.01,0.01"/>
+						<Texture2D id="Farmland0038_23_S__001"/>
+					</Texture2DLayer>
+				</SumLayer>
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="1566,21,12" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+			</SumLayer>
+			<Transform trans="0,1" rot="0" scale="5,6"/>
+		</Procedure>
+		<Procedure clamp="1" id="Asphalt" class="MyProcedureTest" externalBorder="0.5">
+			<SumLayer clamp="1">
+				<GrayLayer clamp="1" gray="85"/>
+				<Texture2DLayer name="mipmap 10-1" clamp="0" mipmapClamp="1" mipmapClampMin="0" mipmapClampMax="10">
+					<Texture2D id="AsphaltCloseups0081_3_S_002"/>
+				</Texture2DLayer>
+				<Texture2DLayer name="mipmap 10-0" clamp="0" colorScale="-1" colorOffset="0" mipmapClamp="1" mipmapClampMin="5" mipmapClampMax="10">
+					<Texture2D id="AsphaltCloseups0081_3_S_002"/>
+				</Texture2DLayer>
+				<BrtSatContr clamp="0" brightness="1" saturation="1" contrast="1">
+					<SymplexNoise clamp="0" colorScale="0.029" colorOffset="0" wavelengths="133,8300,17600" amplitudes="0.25,0.25,0.25" extraSeed="0"/>
+				</BrtSatContr>
+			</SumLayer>
+			<Transform trans="0,0" rot="0" scale="0.02,0.02"/>
+		</Procedure>
+		<Procedure clamp="1" id="Acqua" class="MyProcedureTest" externalBorder="0.5">
+			<RgbLayer clamp="0" rgb="101,142,168"/>
+		</Procedure>
+		<Procedure clamp="1" id="Acqua2" class="MyProcedureTest" internalBorder="6.5" externalBorder="1">
+			<SumLayer clamp="0">
+				<SymplexNoise clamp="0" colorScale="0.01" colorOffset="0" wavelengths="0.9,0.4" amplitudes="0.6,1" extraSeed="0"/>
+				<RgbLayer clamp="0" rgb="40,76,77"/>
+			</SumLayer>
+			<SumLayer clamp="0">
+				<RgbLayer name="bordo" clamp="1" rgb="118,129,109"/>
+				<SymplexNoise clamp="0" colorScale="0.1" colorOffset="-0.015" wavelengths="25,200" amplitudes="0.4,0.8" extraSeed="0"/>
+			</SumLayer>
+		</Procedure>
+	</Procedures>
+</ProceduralTextureDefs>
+<ProceduralVegetationTxtDefs version="1.0.0">
+	<Resources>
+		<Texture2D id="abete" path="abete.png" tileSize="256"/>
+		<Texture2D id="abete_shadow" path="abete_shadow.jpg"/>
+		<Texture2D id="tree_shadow" path="tree_shadow.jpg"/>
+	</Resources>
+	<VegetationProcedures>
+		<VegetationProcedure id="VegProcTest" distance="13,10" varDistance="1,1" height="6" varHeight="1.5" size="8" varSize="0" tileRotation="0" varTileRotation="0" extraSeed="0" foliageWithin="1">
+			<Foliage id="abete">
+				<Shadow id="abete_shadow"/>
+			</Foliage>
+		</VegetationProcedure>
+		<VegetationProcedure id="frut" distance="8,11" varDistance="1.4,1" height="6" varHeight="1.5" size="8" varSize="1.4" tileRotation="0" varTileRotation="7" extraSeed="0" foliageWithin="1">
+			<Foliage id="abete">
+				<Shadow id="tree_shadow"/>
+			</Foliage>
+		</VegetationProcedure>
+		<VegetationProcedure id="bosco" distance="5.5,5.5" varDistance="2.5,2.5" height="10" varHeight="3" size="12" varSize="3.5" tileRotation="0" varTileRotation="7" extraSeed="0" foliageWithin="0">
+			<Foliage id="abete">
+				<Shadow id="tree_shadow"/>
+			</Foliage>
+		</VegetationProcedure>
+		<VegetationProcedure id="bosco3" distance="10,10" varDistance="2.5,2.5" height="16" varHeight="3" size="20" varSize="10" tileRotation="0" varTileRotation="7" extraSeed="0" foliageWithin="1">
+			<Foliage id="abete">
+				<Shadow id="tree_shadow"/>
+			</Foliage>
+		</VegetationProcedure>
+		<VegetationProcedure id="bosco2" distance="8,8" varDistance="4,4" height="10" varHeight="2" size="13" varSize="2.5" tileRotation="0" varTileRotation="7" extraSeed="2" foliageWithin="0">
+			<Foliage id="abete">
+				<Shadow id="tree_shadow"/>
+			</Foliage>
+		</VegetationProcedure>
+	</VegetationProcedures>
+</ProceduralVegetationTxtDefs>
+<ProceduralBuildingsTxtDefs version="1.0.0">
+	<Resources>
+		<Texture2D id="RooftilesCeramic" path="RooftilesCeramic.jpg"/>
+		<Texture2D id="RooftilesCeramic0047_2_S" path="RooftilesCeramic0047_2_S.jpg"/>
+		<Texture2D id="RooftilesCeramic0058_2_S" path="RooftilesCeramic0058_2_S.jpg"/>
+		<Texture2D id="ConcreteBare0003_5_S_border" path="ConcreteBare0003_5_S/ConcreteBare0003_5_S_border.png"/>
+		<Texture2D id="ConcreteBare0003_5_S" path="ConcreteBare0003_5_S/ConcreteBare0003_5_S.jpg"/>
+		<Texture2D id="ConcreteBare0003_5_S_tar" path="ConcreteBare0003_5_S/ConcreteBare0003_5_S_tar.jpg"/>
+	</Resources>
+	<BuildingsProcedures>
+		<BuildingsProcedure id="redRoof" extraSeed="0" height="6" varHeight="1.5" scale="0.02" flatRoof="0">
+			<Roof id="RooftilesCeramic"/>
+		</BuildingsProcedure>
+		<BuildingsProcedure id="redRoof2" extraSeed="0" height="6" varHeight="1.5" scale="0.02" flatRoof="0">
+			<Roof id="RooftilesCeramic0047_2_S"/>
+		</BuildingsProcedure>
+		<BuildingsProcedure id="redRoof3" extraSeed="0" height="6" varHeight="1.5" scale="0.02" flatRoof="0">
+			<Roof id="RooftilesCeramic0058_2_S"/>
+		</BuildingsProcedure>
+		<BuildingsProcedure id="flatRoof1" extraSeed="0" height="6" varHeight="1.5" scale="0.01" flatRoof="1" flatRoofBorderSize="3">
+			<Roof id="ConcreteBare0003_5_S"/>
+			<Border id="ConcreteBare0003_5_S_border"/>
+		</BuildingsProcedure>
+		<BuildingsProcedure id="flatRoof2" extraSeed="0" height="6" varHeight="1.5" scale="0.01" flatRoof="1" flatRoofBorderSize="3">
+			<Roof id="ConcreteBare0003_5_S_tar"/>
+			<Border id="ConcreteBare0003_5_S_border"/>
+		</BuildingsProcedure>
+	</BuildingsProcedures>
+</ProceduralBuildingsTxtDefs>
