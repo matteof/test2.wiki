@@ -1,97 +1,119 @@
-'''''Copyright Notice'''. 
-All information contained in this site is privileged, confidential, reserved and subject to copyright. [[BR]]
-If you have reached this site in error, please notify the webadmin immediately and leave the site.[[BR]]
-Any unauthorized use of the contents of this site is prohibited.''[[BR]][[BR]]
+**''Copyright Notice**. 
+All information contained in this site is privileged, confidential, reserved and subject to copyright. (XXX macro: "BR")
+If you have reached this site in error, please notify the webadmin immediately and leave the site.(XXX macro: "BR")
+Any unauthorized use of the contents of this site is prohibited.''(XXX macro: "BR")(XXX macro: "BR")
 
-[[TOC]]
-== 3D Raster Server ==
+(XXX macro: "TOC")
+## 3D Raster Server
 
-Questa è la pagina di ingresso al '''3D Raster Server'''. [[BR]]
+Questa è la pagina di ingresso al **3D Raster Server**. (XXX macro: "BR")
 
-[wiki:3dRasterServerChangeLog " >ChangeLog"]
+[" >[[ChangeLog]]"](3dRasterServerChangeLog)
 
-[wiki:3dRasterServerSpec "> Specifiche generali e documenti"] di planning del progetto 3D Raster Server.
+["> Specifiche generali e documenti"](3dRasterServerSpec) di planning del progetto 3D Raster Server.
 
-[wiki:3dRasterServerLibs "> Le librerie"] del 3D Raster Server.
+["> Le librerie"](3dRasterServerLibs) del 3D Raster Server.
 
-[wiki:3dRasterServerInstall "> Istruzioni di installazione windows"] e [wiki:3dRasterServerInstallLinux " linux"]
+["> Istruzioni di installazione windows"](3dRasterServerInstall) e [" linux"](3dRasterServerInstallLinux)
 
-[wiki:CsProcessletIntoDegreeTre "> Ambiente per debug del codice"]
+["> Ambiente per debug del codice"](CsProcessletIntoDegreeTre)
 
-[wiki:Config "> Parametri generali di configurazione ."]
+["> Parametri generali di configurazione ."](Config)
 
-[wiki:Workspace "> Configurazione dello workspace."]
+["> Configurazione dello workspace."](Workspace)
 
-=== Funzionalita' 3D Raster Server ===
-[wiki:ProcTxt "> Generazione procedurale di Coverage Textures."]
+### Funzionalita' 3D Raster Server
+["> Generazione procedurale di Coverage Textures."](ProcTxt)
 
-[wiki:Rvr "> Raster a risoluzione variabile."] 
+["> Raster a risoluzione variabile."](Rvr) 
 
-[wiki:GetFullMesh "> Generazione al volo di mesh da DEM senza semplificazione (GetFullMesh) ."] 
+["> Generazione al volo di mesh da DEM senza semplificazione ([[GetFullMesh]]) ."](GetFullMesh) 
 
-[wiki:DemAnalysis "> Funzioni di misurazione della dem mediate su poligono (GetAverageHeight, GetAverageSlope, GetAverageAzimuth) ."] 
+["> Funzioni di misurazione della dem mediate su poligono ([[GetAverageHeight]], [[GetAverageSlope]], [[GetAverageAzimuth]]) ."](DemAnalysis) 
 
-[wiki:Hydrology "> Funzioni per l'idrografia esondazione, linea di deflusso, bacino della diga(ComputeFlood, CalcFlowLine, CalcDikeBasin) ."] 
+["> Funzioni per l'idrografia esondazione, linea di deflusso, bacino della diga(ComputeFlood, [[CalcFlowLine]], [[CalcDikeBasin]]) ."](Hydrology) 
 
-[wiki:GcpCopyMap "> Interfaccia client Web DbMAP CsWps per la copia su DEM con e senza Ground Control Point ."]
+["> Interfaccia client Web DbMAP [[CsWps]] per la copia su DEM con e senza Ground Control Point ."](GcpCopyMap)
 
-[wiki:GcpCopyMap2 "> API WEB/WPS per la copia su DEM con e senza Ground Control Point ."]
+["> API WEB/WPS per la copia su DEM con e senza Ground Control Point ."](GcpCopyMap2)
 
-[wiki:RasterizeMesh "> API WEB/WPS per la copia su DEM di porzioni di mesh."] 
+["> API WEB/WPS per la copia su DEM di porzioni di mesh."](RasterizeMesh) 
 
-[wiki:VolumeDifference " > Differenza di volume su DEM tra istanti diversi."] 
+[" > Differenza di volume su DEM tra istanti diversi."](VolumeDifference) 
 
-[wiki:DemMerge "> Merging tra DEM con smoothing sui bordi."]
+["> Merging tra DEM con smoothing sui bordi."](DemMerge)
 
-[wiki:AsynchronousAndProgress " > Progress feedback, cancellazione, richieste asincrone. "]
+[" > Progress feedback, cancellazione, richieste asincrone. "](AsynchronousAndProgress)
 
-[wiki:Hydrology#CalcOutletBasin " > Calcolo del bacino di drenaggio. "] 
+[" > Calcolo del bacino di drenaggio. "](Hydrology#CalcOutletBasin) 
 
-[wiki:DemAnalysis#CalcViewShedMap " > Calcolo della mappa di visibilita'. "]
+[" > Calcolo della mappa di visibilita'. "](DemAnalysis#CalcViewShedMap)
 
-[wiki:Hydrology#CalcFlowFill " > Calcolo dei bacini generati da uno sversamento a volume fissato. "] 
+[" > Calcolo dei bacini generati da uno sversamento a volume fissato. "](Hydrology#CalcFlowFill) 
 
-[wiki:DemAnalysis#LineOfSightTest " > Visibilita' tra due posizioni. "]
+[" > Visibilita' tra due posizioni. "](DemAnalysis#LineOfSightTest)
 
-[wiki:DemAnalysis#CalcContours " > Calcolo delle curve di livello su DEM"]
+[" > Calcolo delle curve di livello su DEM"](DemAnalysis#CalcContours)
 
-[wiki:DemAnalysis#CalcHeightArea " > Calcolo della parte di DEM di altezza compresa in un intervallo. "]
+[" > Calcolo della parte di DEM di altezza compresa in un intervallo. "](DemAnalysis#CalcHeightArea)
 
-[wiki:DemAnalysis#CalcSlopeArea " > Calcolo della parte di DEM di pendenza compresa in un intervallo. "]
+[" > Calcolo della parte di DEM di pendenza compresa in un intervallo. "](DemAnalysis#CalcSlopeArea)
 
-[wiki:DemAnalysis#CalcStats " > Calcolo di statistiche sulla DEM. "]
+[" > Calcolo di statistiche sulla DEM. "](DemAnalysis#CalcStats)
 
-[wiki:Administrate " > Amministrazione "]
+[" > Amministrazione "](Administrate)
 
-[wiki:Administrate#identifierConfigProcView " > Amministrazione del sottosistema Visualizzazione Procedurale"]
+[" > Amministrazione del sottosistema Visualizzazione Procedurale"](Administrate#identifierConfigProcView)
 
-[wiki:3drfConnPool " > Pool di connessioni 3drf "]
+[" > Pool di connessioni 3drf "](3drfConnPool)
 
-[wiki:VistaLib " >Calcolo Footprint immagini con DEM "]
+[" >Calcolo Footprint immagini con DEM "](VistaLib)
 
-[wiki:GeoImageLib " >API per accesso a formato GBR "]
+[" >API per accesso a formato GBR "](GeoImageLib)
 
-[wiki:ImportLibAndGeoGbrTools " >API e tool per caricamento coverage "]
+[" >API e tool per caricamento coverage "](ImportLibAndGeoGbrTools)
 
-[wiki:ProceduralDbGisService " > Driver procedurale verso servizi DbGis "]
+[" > Driver procedurale verso servizi [[DbGis]] "](ProceduralDbGisService)
 
-[[BR]]
-[[BR]]
+(XXX macro: "BR")
+(XXX macro: "BR")
 
-=== Computing Server: Design ===
+### Computing Server: Design
 
-Questa sezione contiene documentazione di design del progetto '''Computing Server''' e di tutte le librerie che lo compongono. [[BR]]
+Questa sezione contiene documentazione di design del progetto **Computing Server** e di tutte le librerie che lo compongono. (XXX macro: "BR")
 
-- [wiki:MinutesOfMeetings "> Minutes of Meetings"]
+- ["> Minutes of Meetings"](MinutesOfMeetings)
 
-- [wiki:GeoRasterLib "> GeoRasterLib"]: contiene documenti di design e altra documentazione utile per la libreria !GeoRasterLib e le relative librerie di supporto (!RasterLib, !ProjectionLib). 
+- ["> [[GeoRasterLib]]"](GeoRasterLib): contiene documenti di design e altra documentazione utile per la libreria GeoRasterLib e le relative librerie di supporto (RasterLib, ProjectionLib). 
 
-- [wiki:DbMAP3DRaster "> DbMAP3D Raster"] format. 
+- ["> DbMAP3D Raster"](DbMAP3DRaster) format. 
 
-- [wiki:Processor "> Processor and Algos DLLs"].
+- ["> Processor and Algos DLLs"](Processor).
 
-- [wiki:ParallelEditing "> Raster parallel editing"].
-[[BR]]
+- ["> Raster parallel editing"](ParallelEditing).
+(XXX macro: "BR")
 
-== RasterizerLib ==
+## [[RasterizerLib]]
 
+* [DataAccess.edg](attachments/Home/DataAccess.edg)
+* [rasterlib_open.edg](attachments/Home/rasterlib_open.edg)
+* [tilecallback_exploded.edg](attachments/Home/tilecallback_exploded.edg)
+* [tilecallback.edg](attachments/Home/tilecallback.edg)
+* [mxgetbuffer.edg](attachments/Home/mxgetbuffer.edg)
+* [tilebuffer.edg](attachments/Home/tilebuffer.edg)
+* [tilecallback_very_exploded.edg](attachments/Home/tilecallback_very_exploded.edg)
+* [new_tilecallback_exploded.edg](attachments/Home/new_tilecallback_exploded.edg)
+* [new_tilecallback_veryexploded.edg](attachments/Home/new_tilecallback_veryexploded.edg)
+* [checkfreememory.edg](attachments/Home/checkfreememory.edg)
+* [savetilebuffer.edg](attachments/Home/savetilebuffer.edg)
+* [gettilebuffer.edg](attachments/Home/gettilebuffer.edg)
+* [drivermanager.edg](attachments/Home/drivermanager.edg)
+* [gwclient_processing.png](attachments/Home/gwclient_processing.png)
+* [wmslike-processing.png](attachments/Home/wmslike-processing.png)
+* [wmslike-processing.edg](attachments/Home/wmslike-processing.edg)
+* [gwclient_processing.edg](attachments/Home/gwclient_processing.edg)
+* [checkfreememory.png](attachments/Home/checkfreememory.png)
+* [drivermanager.png](attachments/Home/drivermanager.png)
+* [rasterlib_open.png](attachments/Home/rasterlib_open.png)
+* [new_tilecallback_veryexploded.png](attachments/Home/new_tilecallback_veryexploded.png)
+* [sdk.png](attachments/Home/sdk.png)
