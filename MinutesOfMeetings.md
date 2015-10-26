@@ -1,52 +1,52 @@
-= Minutes of Meetings =
+# Minutes of Meetings
 
-[[TOC]]
+(XXX macro: "TOC")
 
-This section contains the minutes of meetings for the development of this project.[[BR]]
+This section contains the minutes of meetings for the development of this project.(XXX macro: "BR")
 Every minute must follow the same scheme.
-[[BR]]
-[[BR]]
+(XXX macro: "BR")
+(XXX macro: "BR")
 
 
 
-== [wiki:minute110202 "Data: 02 Feb 2011"] ==
-Orario: 9:30 - 11.30[[BR]]
-'''Oggetto: introdurre le principali questioni riguardo il progetto Computing Server.'''[[BR]]
-Presenti: Oreste, Matteo, Marco, Giorgio. [wiki:minute110202 >] 
-[[BR]]
-[[BR]]
+## ["Data: 02 Feb 2011"](minute110202)
+Orario: 9:30 - 11.30(XXX macro: "BR")
+**Oggetto: introdurre le principali questioni riguardo il progetto Computing Server.**(XXX macro: "BR")
+Presenti: Oreste, Matteo, Marco, Giorgio. [>](minute110202) 
+(XXX macro: "BR")
+(XXX macro: "BR")
 
-== [wiki:minute110203 "Data: 03 Feb 2011"] ==
-Orario: 10:15 - 12.30[[BR]]
-'''Oggetto: impostazione del progetto Computing Server.'''[[BR]]
-Presenti: Oreste, Marco, Giorgio, Matteo (parzialmente). [wiki:minute110203 >] [[BR]]
+## ["Data: 03 Feb 2011"](minute110203)
+Orario: 10:15 - 12.30(XXX macro: "BR")
+**Oggetto: impostazione del progetto Computing Server.**(XXX macro: "BR")
+Presenti: Oreste, Marco, Giorgio, Matteo (parzialmente). [>](minute110203) (XXX macro: "BR")
 
-== [wiki:minute110207 "Data: 07 Feb 2011"] ==
-Orario: 17:00 - 18:30[[BR]]
-'''Oggetto: Discussione aspetti concernenti Accesso ai Dati.'''[[BR]]
-Presenti: Oreste, Matteo, Marco, Giorgio. [wiki:minute110207 >] 
-[[BR]]
-[[BR]]
+## ["Data: 07 Feb 2011"](minute110207)
+Orario: 17:00 - 18:30(XXX macro: "BR")
+**Oggetto: Discussione aspetti concernenti Accesso ai Dati.**(XXX macro: "BR")
+Presenti: Oreste, Matteo, Marco, Giorgio. [>](minute110207) 
+(XXX macro: "BR")
+(XXX macro: "BR")
 
-== [wiki:minute110208 "Data: 08 Feb 2011"] ==
-Orario: 09:45-13:00, 15:15-15:45 [[BR]]
-'''Oggetto: Design di base della libreria !RasterLib e !GeoRasterLib (Accesso ai dati).'''[[BR]]
-Presenti: Oreste, Marco, Giorgio. [wiki:minute110208 >] 
-[[BR]]
-[[BR]]
+## ["Data: 08 Feb 2011"](minute110208)
+Orario: 09:45-13:00, 15:15-15:45 (XXX macro: "BR")
+**Oggetto: Design di base della libreria RasterLib e GeoRasterLib (Accesso ai dati).**(XXX macro: "BR")
+Presenti: Oreste, Marco, Giorgio. [>](minute110208) 
+(XXX macro: "BR")
+(XXX macro: "BR")
 
-== [wiki:minute110224 "Data: 24 Feb 2011"] ==
-Orario: 16:30-19:30 [[BR]]
-'''Oggetto: Disussione circa: algoritmi/richieste/rasterLib .'''[[BR]]
-Presenti: Oreste, Marco, Giorgio. [wiki:minute110224 >] 
-[[BR]]
-[[BR]]
+## ["Data: 24 Feb 2011"](minute110224)
+Orario: 16:30-19:30 (XXX macro: "BR")
+**Oggetto: Disussione circa: algoritmi/richieste/rasterLib .**(XXX macro: "BR")
+Presenti: Oreste, Marco, Giorgio. [>](minute110224) 
+(XXX macro: "BR")
+(XXX macro: "BR")
 
-== Data: 07 Set 2011 ==
-Orario: 15:00-17:50 [[BR]]
-'''Oggetto: Discussione circa: file di configurazione risorse disponibili, risorse di processo, etc .'''[[BR]]
-Presenti: Oreste, Marco, Giorgio, Matteo. [[BR]] [[BR]]
-Riassunto generale[wiki:minute110907gen >] [[BR]]
-Descrizione formati [wiki:minute110907for >] [[BR]]
-[[BR]]
-[[BR]]
+## Data: 07 Set 2011
+Orario: 15:00-17:50 (XXX macro: "BR")
+**Oggetto: Discussione circa: file di configurazione risorse disponibili, risorse di processo, etc .**(XXX macro: "BR")
+Presenti: Oreste, Marco, Giorgio, Matteo. (XXX macro: "BR") (XXX macro: "BR")
+Riassunto generale[>](minute110907gen) (XXX macro: "BR")
+Descrizione formati [>](minute110907for) (XXX macro: "BR")
+(XXX macro: "BR")
+(XXX macro: "BR")
