@@ -1,0 +1,6 @@
+<Project>
+  <Workspace>
+    <DataStore id="sardegna3drf" url="postgres/password@PG:127.0.0.1:5432/Raster_Format?name=sardegna;pkId=7" name="Sardegna 32m" format="3drf" />
+    <DataStore id="sardegna3drf_4" url="postgres/password@PG:127.0.0.1:5432/Raster_Format?name=sardegna3drf_4;pkId=48" name="Sardegna 4m" format="3drf" />
+  </Workspace>
+</Project>
