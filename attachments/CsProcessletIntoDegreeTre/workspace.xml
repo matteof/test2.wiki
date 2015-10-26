@@ -1,0 +1,6 @@
+<Project>
+  <Workspace>
+	<DataStore id="toscana" url="D:/GEODATA/REGIONE_TOSCANA/DEM - Toscana 32m.tif" />
+	<DataStore id="sardegna" url="D:/GEODATA/SARDEGNA/dem_4m_GB_new.gbr" />
+  </Workspace>
+</Project>
