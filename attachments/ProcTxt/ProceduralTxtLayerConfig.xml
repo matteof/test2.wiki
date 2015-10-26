@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProceduralTextureLayerConfig>
+
+	<DatabaseResources>
+		<Database id="ProcTxtDb" format="Postgis" host="192.168.211.101" databaseName="ProcTxtDb" port="5432" user="postgres" password="password" />
+	</DatabaseResources>
+
+	<VectorDataSources>
+		<VectorSource id="REF_COMU_D403" databaseId="ProcTxtDb" tableName="ref_comu_d403" srid="3003">
+			<!--UnionFilterString id="SEMINATIVO_DA_FOTOINTERPRETAZIONE" filterString="cod_variet=666"/>
+			<UnionFilterString id="ARBORETO_CONSOCIABILE" filterString="cod_variet=655"/>
+			<UnionFilterString id="OLIVI" filterString="cod_variet=420"/-->	
+		</VectorSource>						
+		<VectorSource__ id="TEST_CURVE" databaseId="ProcTxtDb" tableName="newlayer" filterString="" srid="3003"/>	
+	 </VectorDataSources>
+	
+	<Background color="128,128,128,255" lightDirection="-1,1,1.4" shadowOpacity="0.33"/>
+	
+	<CoverageDefinitions>
+		<Coverage class="ProceduralTexture" id="SEMINATIVO_DA_FOTOINTERPRETAZIONE" 			vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=666" seedMode="random" rotationMode="maxLenSegm">
+			<ProcTextureId_ id="farmland_1"/>
+			<ProcTextureId id="GRASS"/>			
+			<ProcTextureId id="farmland_1mr"/>
+			<ProcTextureId id="plowed_1mr"/>
+			<ProcTextureId_ id="plowed_1"/>
+			<ProcTextureId_ id="dry_farmland_1"/>
+		</Coverage>
+		<Coverage class="ProceduralTexture" id="ARBORETO_CONSOCIABILE" 							vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=655" procTxtId="ARBORETO_CONSOCIABILE" seedMode="random" rotationMode="maxLenSegm"/>
+		<Coverage class="ProceduralTexture" id="OLIVI" 													vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=420" procTxtId="plowed2_mr" seedMode="random" rotationMode="maxLenSegm"/>
+		<Coverage class="ProceduralTexture" id="VITE" 													vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=410" procTxtId="VITE" seedMode="random" rotationMode="maxLenSegm"/>	
+		<Coverage class="ProceduralTexture" id="ERBA_INCOLTA" 										vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=782" procTxtId="ERBA_INCOLTA" seedMode="random"/>					
+		<Coverage class="ProceduralTexture" id="PASCOLO" 												vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=638" procTxtId="GRASS" seedMode="random"/>	
+		<Coverage class="ProceduralTexture" id="BOSCHI_LATIFOGLIE" 									vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=300" procTxtId="Boschi_1" seedMode="random"/>
+		<Coverage class="ProceduralTexture" id="BOSCHI_LATIFOGLIE2" 								vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=351" procTxtId="Boschi_1" seedMode="random"/>
+		<Coverage class="ProceduralTexture" id="INFRASTRUTTURE_DI_TRASPORTO" 					vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=321" procTxtId="Asphalt" seedMode="random"/>
+		<Coverage class="ProceduralTexture" id="TESSUTO_URBANO_RESIDENZIALE" 					vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=316" procTxtId="Asphalt" seedMode="random"/>
+		<Coverage class="ProceduralTexture" id="AREE_INDUSTRIALI_E_COMMERCIALI" 				vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=320" procTxtId="Asphalt" seedMode="random"/>
+		<Coverage class="ProceduralTexture" id="COLTIVAZIONI_ARBOREE_SPECIALIZZATE" 			vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=651" procTxtId="plowed2_mr" seedMode="random" rotationMode="maxLenSegm"/>
+		<!--Coverage class="ProceduralTexture"  vectorLayerId="FABBRICATI_ISOLATI" procTxtId="Asphalt" seedMode="random"/-->
+		<!--Coverage class="ProceduralTexture"  vectorLayerId="STALLE_E_FABBRICATI_AD_USO_ZOOTECNICO" procTxtId="Asphalt" seedMode="random"/-->
+		<Coverage class="ProceduralTexture" id="AREE_A_VEGETAZIONE_BOSCHIVA_ED_ARBUSTIVA" 	vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=354" procTxtId="dry_farmland_1" seedMode="random" />		
+		<Coverage class="ProceduralTexture" id="GRUPPO_DI_ALBERI" 									vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=347" procTxtId="dry_farmland_1" seedMode="random" />		
+		<Coverage class="ProceduralTexture" id="CANTIERI" 												vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=326" procTxtId="Asphalt" seedMode="random"/>		
+		<Coverage class="ProceduralTexture" id="CORSI_D_ACQUA" 										vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=329" procTxtId="Acqua" seedMode="local"/>		
+		<Coverage class="ProceduralTexture" id="SIEPI_E_FILARI" 										vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=781" procTxtId="GRASS" seedMode="local"/>		
+		<Coverage class="ProceduralTexture" id="COLTIVAZIONI_ARBOREE_PROMISCUE" 				vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=685" procTxtId="farmland_1mr" seedMode="random" rotationMode="maxLenSegm"/>		
+	</CoverageDefinitions>
+	
+	<AboveGroundDefinitions>
+		<Vegetation class="ProceduralVegTexture"  id="OLIVI" 											vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=420" procTxtId="frut" rotationMode="maxLenSegm" distance="-1,-1" varDistance="-1,-1" height="-1" varHeight="-1"/>		
+		<Vegetation class="ProceduralVegTexture"  id="BOSCHI_LATIFOGLIE" 							vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=300" procTxtId="bosco" />	
+		<Vegetation class="ProceduralVegTexture"  id="BOSCHI_LATIFOGLIE2" 						vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=351" procTxtId="bosco" />	
+		<Vegetation class="ProceduralVegTexture"  id="COLTIVAZIONI_ARBOREE_SPECIALIZZATE" 	vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=651" procTxtId="frut" rotationMode="maxLenSegm" distance="-1,-1" varDistance="-1,-1" height="-1" varHeight="-1"/>
+		<Vegetation class="ProceduralVegTexture"  id="AREE_A_VEGETAZIONE_BOSCHIVA_ED_ARBUSTIVA" vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=354" procTxtId="bosco2" />			
+		<Vegetation class="ProceduralVegTexture"  id="GRUPPO_DI_ALBERI" 							vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=347" procTxtId="bosco2" />	
+		<Vegetation class="ProceduralVegTexture"  id="SIEPI_E_FILARI" 								vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=781" procTxtId="bosco2" />			
+		<!--Vegetation class="ProceduralVegTexture"  id="SIEPI_E_FILARI_CURVE" 						vectorLayerId="TEST_CURVE" 	overrideFilterString=""					  procTxtId="bosco" /-->		
+		<Buildings  class="ProceduralBldTexture"  id="FABBRICATI_ISOLATI" 						vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=318" height="9" varHeight="9">
+			<ProcTextureId id="redRoof3"/>
+			<ProcTextureId id="redRoof2"/>
+			<ProcTextureId id="redRoof"/>
+		</Buildings>
+		<Buildings  class="ProceduralBldTexture"  id="STALLE_E_FABBRICATI_AD_USO_ZOOTECNICO" vectorLayerId="REF_COMU_D403" overrideFilterString="cod_variet=319" height="9" varHeight="9">
+			<ProcTextureId id="flatRoof1"/>
+			<ProcTextureId id="flatRoof2"/>
+		</Buildings>			
+	</AboveGroundDefinitions>
+	
+</ProceduralTextureLayerConfig>
+
